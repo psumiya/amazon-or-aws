@@ -4,6 +4,20 @@
  "role": "launches",
  "items": [
   {
+   "title": "Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/influxdb-heterogeneous-cluster/",
+   "published": "2026-11-27T22:30:00+00:00",
+   "summary": "Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters, which let you assign a different instance size to each node role in an InfluxDB 3 Enterprise cluster. You can size the writer, reader, and compactor roles independently. You set the size for each role when you…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon CloudWatch announces basic OpenTelemetry enrichment at no additional cost",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-opentelemetry-enrichment/",
+   "published": "2026-11-27T21:03:00+00:00",
+   "summary": "Amazon CloudWatch now offers basic OpenTelemetry enrichment for AWS service metrics at no additional cost. Basic enrichment turns the metrics that AWS services publish to CloudWatch into OpenTelemetry data points you can query with PromQL. It covers metrics that identify a…",
+   "thumbnail": null
+  },
+  {
    "title": "Amazon Neptune introduces Neptune Graph Sessions, smaller graphs designed for agents that scale to zero and resume automatically",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available",
    "published": "2026-11-27T19:00:00+00:00",
@@ -43,6 +57,13 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-m9gd-asiapacific-seoul/",
    "published": "2026-11-25T17:10:00+00:00",
    "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) M9gd instances are available in the Asia Pacific (Seoul) region. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price performance for a broad…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon OpenSearch Service optimised engine now publishes data to Amazon S3 Tables",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-service-publish-s3-tables",
+   "published": "2026-11-25T17:00:00+00:00",
+   "summary": "The optimized engine for observability in Amazon OpenSearch Service now lets customers who send observability data directly to OpenSearch publish that data to Amazon S3 Tables. These customers can search and analyze data in OpenSearch, but reusing it with other analytics and AI…",
    "thumbnail": null
   },
   {
@@ -190,27 +211,6 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-waf-introduces-simplified-pricing/",
    "published": "2026-11-23T18:51:00+00:00",
    "summary": "AWS WAF now offers simplified pricing that follows what you protect instead of how you configure it. Previously, you paid separate charges for each web ACL, rule, rule group subscription, and capacity tier, making every security decision a billing calculation. Now, your bill…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS WAF announces automated discovery and protection for LLM, MCP, and A2A endpoints using Amazon Bedrock Guardrails",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/waf-ai-endpoint-discovery-protection/",
-   "published": "2026-11-23T18:47:00+00:00",
-   "summary": "Automated AI endpoint discovery and protection are now generally available, enabling you to discover language model (LLM), Model Context Protocol (MCP), and Agent2Agent (A2A) endpoints behind Amazon API Gateway, Application Load Balancers, and Amazon CloudFront across your AWS…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Connect Customer launches the ability to force logout agents directly from the analytics dashboard",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-force-logout/",
-   "published": "2026-11-23T18:35:00+00:00",
-   "summary": "Amazon Connect Customer now allows supervisors to force logout agents directly from the real-time analytics dashboard, eliminating the need to manually contact agents to end their sessions. Force logout ends all active agent sessions and records the logout event in the…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Connect Customer now lets you test AI model version upgrades for automated evaluations",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-test-ai-model-version-upgrades-automated-evaluations",
-   "published": "2026-11-23T18:00:00+00:00",
-   "summary": "Amazon Connect Customer now enables managers to test new AI model versions for automated evaluations before switching, so evaluation scores remain consistent through model upgrades. When a new version becomes available, managers can test how it would score the same contacts…",
    "thumbnail": null
   }
  ]
