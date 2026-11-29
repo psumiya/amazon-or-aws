@@ -4,6 +4,13 @@
  "role": "videos",
  "items": [
   {
+   "title": "How AI Agents Build a Business Plan: Visionary Lab Demo on AWS",
+   "url": "https://www.youtube.com/watch?v=JtLptIL3vM0",
+   "published": "2026-11-29T17:08:00+00:00",
+   "summary": "Visionary Lab on AWS is an interactive demo where multiple AI agents, built on Amazon Bedrock AgentCore, turn a business idea into a brand name, competitor research, a sourcing plan, a staffing plan, and a downloadable website. How it works: describe your business or product…",
+   "thumbnail": "https://i3.ytimg.com/vi/JtLptIL3vM0/hqdefault.jpg"
+  },
+  {
    "title": "How Marsh put AI into production in weeks with AWS Forward Deployed Engineering",
    "url": "https://www.youtube.com/watch?v=8B9cMyM3D-c",
    "published": "2026-11-24T18:09:27+00:00",
@@ -100,13 +107,6 @@
    "published": "2026-11-19T08:18:18+00:00",
    "summary": "Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect with an expert: https://go.aws/contact Explore more: https://go.aws/more Next steps: Explore on AWS in Analyst Research…",
    "thumbnail": "https://i1.ytimg.com/vi/0S3NB-EajJY/hqdefault.jpg"
-  },
-  {
-   "title": "Set your AWS Lambda timeout inside your Amazon API Gateway timeout",
-   "url": "https://www.youtube.com/shorts/-rEm31DFFCM",
-   "published": "2026-11-18T17:53:52+00:00",
-   "summary": "An Amazon API Gateway REST API waits up to 29 seconds for its integration by default. Set your AWS Lambda function timeout shorter than that, so your function returns its result or its own error while API Gateway is still waiting. 📖 Learn more…",
-   "thumbnail": "https://i2.ytimg.com/vi/-rEm31DFFCM/hqdefault.jpg"
   }
  ]
 }
