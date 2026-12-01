@@ -4,6 +4,13 @@
  "role": "river",
  "items": [
   {
+   "title": "AWS builds new paths from idea to app for developers",
+   "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+   "published": "2026-12-01T03:30:48+00:00",
+   "summary": "AWS makes it easier for developers and their coding agents to go from idea to app, with the new AWS Amplify for modern web app deployment, shared Kiro Crew for teams, AWS Emulator, Lambda Web Functions, and more.",
+   "thumbnail": null
+  },
+  {
    "title": "AWS Weekly Roundup: Local Zone in Bogotá, 30-minute Lambda timeout, and more (November 24, 2026)",
    "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026/",
    "published": "2026-11-24T15:39:59+00:00",
@@ -134,13 +141,6 @@
    "url": "https://aws.amazon.com/blogs/aws/amazon-s3-tables-now-support-all-apache-iceberg-v3-data-types/",
    "published": "2026-09-30T22:10:00+00:00",
    "summary": "Amazon S3 Tables now support all data types in the Apache Iceberg V3 spec, along with column default values, deletion vectors, and row lineage. Upgrade existing V2 tables or create new V3 tables with built-in compaction, maintenance, and engine compatibility.",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon S3 Vectors now supports metadata pre-filtering for higher recall on filtered searches",
-   "url": "https://aws.amazon.com/blogs/aws/amazon-s3-vectors-now-supports-metadata-pre-filtering-for-higher-recall-on-filtered-searches/",
-   "published": "2026-09-30T20:03:34+00:00",
-   "summary": "Amazon S3 Vectors now supports metadata pre filtering, delivering up to 5x higher recall on filtered searches. Filters evaluate before similarity search so scoped queries return more relevant results. Ideal for RAG, agentic apps, and document search.",
    "thumbnail": null
   }
  ]

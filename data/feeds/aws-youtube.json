@@ -4,10 +4,94 @@
  "role": "videos",
  "items": [
   {
+   "title": "Introduction to EBS multi-AZ volumes | Amazon Web Services",
+   "url": "https://www.youtube.com/watch?v=RAkEDBYq6gk",
+   "published": "2026-12-01T03:16:17+00:00",
+   "summary": "Amazon EBS multi-AZ volumes: Higher availability and durability for your business-critical applications. When a business-critical application goes down, the impact reaches well beyond IT. Customers can't complete transactions, employees can't do their work, and every minute of…",
+   "thumbnail": "https://i3.ytimg.com/vi/RAkEDBYq6gk/hqdefault.jpg"
+  },
+  {
+   "title": "Introduction to EBS Adaptive Volumes | Amazon Web Services",
+   "url": "https://www.youtube.com/watch?v=r4HupGq4rGo",
+   "published": "2026-12-01T03:15:33+00:00",
+   "summary": "Amazon EBS Adaptive Volumes: Plan for growth. Pay for the data you store. Amazon EBS Adaptive Volumes are SSD-backed volumes that charge for the data you store, not the full volume size, so you can take the guesswork out of sizing. They're available for both the Amazon EBS…",
+   "thumbnail": "https://i3.ytimg.com/vi/r4HupGq4rGo/hqdefault.jpg"
+  },
+  {
+   "title": "Technical Innovations Keynote | AWS re:Invent 2026",
+   "url": "https://www.youtube.com/watch?v=21BVC7VKge8",
+   "published": "2026-11-30T22:06:04+00:00",
+   "summary": "Get an under-the-hood look at AWS infrastructure, from silicon to storage, built to adapt to unpredictable agentic workloads. Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect with an expert…",
+   "thumbnail": "https://i3.ytimg.com/vi/21BVC7VKge8/hqdefault.jpg"
+  },
+  {
+   "title": "Partner Keynote | AWS re:Invent 2026",
+   "url": "https://www.youtube.com/watch?v=6zeHoRbGvp8",
+   "published": "2026-11-30T22:04:54+00:00",
+   "summary": "Find out where partners should invest and how to win in the agentic era, with simpler ways to co-sell and go to market. Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect with an expert…",
+   "thumbnail": "https://i3.ytimg.com/vi/6zeHoRbGvp8/hqdefault.jpg"
+  },
+  {
+   "title": "Data & AI Keynote | AWS re:Invent 2026",
+   "url": "https://www.youtube.com/watch?v=ELLEbQ2o83M",
+   "published": "2026-11-30T22:03:00+00:00",
+   "summary": "Learn how to get agents into production with rethought databases and analytics, plus a new building block called context. Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect with an expert…",
+   "thumbnail": "https://i2.ytimg.com/vi/ELLEbQ2o83M/hqdefault.jpg"
+  },
+  {
+   "title": "CEO Keynote | AWS re:Invent 2026",
+   "url": "https://www.youtube.com/watch?v=QIuhcK_r9MQ",
+   "published": "2026-11-30T22:01:41+00:00",
+   "summary": "AWS CEO Matt Garman shares new launches and the innovations powering the agentic era, from AI infrastructure to agents. Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect with an expert…",
+   "thumbnail": "https://i2.ytimg.com/vi/QIuhcK_r9MQ/hqdefault.jpg"
+  },
+  {
+   "title": "Developer Keynote | AWS re:Invent 2026",
+   "url": "https://www.youtube.com/watch?v=E6VivmCVVi8",
+   "published": "2026-11-30T21:58:02+00:00",
+   "summary": "Kick off re:Invent 2026 with our Developer Keynote. Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect with an expert: https://go.aws/contact Explore more: https://go.aws/more Do you have…",
+   "thumbnail": "https://i2.ytimg.com/vi/E6VivmCVVi8/hqdefault.jpg"
+  },
+  {
+   "title": "AWS Quick for industries: An AI workspace that knows your industry",
+   "url": "https://www.youtube.com/watch?v=-BF2-EIoPgI",
+   "published": "2026-11-30T19:38:08+00:00",
+   "summary": "AWS Quick brings specialized agents tuned to your field, including financial services, oil and gas, power and utilities, telco, life sciences, automotive, and legal. Explore an industries catalog of plugins, connectors, agents, and skills that help your teams find answers, take…",
+   "thumbnail": "https://i2.ytimg.com/vi/-BF2-EIoPgI/hqdefault.jpg"
+  },
+  {
+   "title": "Meet AWS Quick, the AI workspace built only for work",
+   "url": "https://www.youtube.com/watch?v=-RXS0C9nrKU",
+   "published": "2026-11-30T06:45:56+00:00",
+   "summary": "Meet AWS Quick, the AI workspace built only for work. See how Quick helps you delegate the research, the deliverables, and the follow-through to an AI workspace that already knows your priorities, your team, and your data. Your team and your agents create AI-native documents…",
+   "thumbnail": "https://i2.ytimg.com/vi/-RXS0C9nrKU/hqdefault.jpg"
+  },
+  {
+   "title": "Give AI agents a secure work environment with Amazon WorkSpaces | Amazon Web Services",
+   "url": "https://www.youtube.com/watch?v=OJ1MPxOIUko",
+   "published": "2026-11-29T22:54:32+00:00",
+   "summary": "Amazon WorkSpaces is a secure cloud work environment where humans and AI agents can work together. Your team can work from any device and any location, with an environment that is ready on day one. AI agents operate under the same enterprise controls as your people, with no…",
+   "thumbnail": "https://i4.ytimg.com/vi/OJ1MPxOIUko/hqdefault.jpg"
+  },
+  {
+   "title": "Cloud work environments for people and agents with Amazon WorkSpaces | Amazon Web Services",
+   "url": "https://www.youtube.com/watch?v=z4D7qg283rg",
+   "published": "2026-11-29T22:54:01+00:00",
+   "summary": "Amazon WorkSpaces is a secure cloud work environment where humans and AI agents can work together. Your team can work from any device and any location, with an environment that is ready on day one. AI agents operate under the same enterprise controls as your people, with no…",
+   "thumbnail": "https://i3.ytimg.com/vi/z4D7qg283rg/hqdefault.jpg"
+  },
+  {
+   "title": "AWS Backup for on-premises and self-managed workloads | Amazon Web Services",
+   "url": "https://www.youtube.com/watch?v=BL-vx2z7vqE",
+   "published": "2026-11-29T22:53:36+00:00",
+   "summary": "AWS Backup protects on-premises and self-managed workloads, so you can manage data protection across AWS and on-premises environments from one service. A backup appliance, built with Cohesity, runs in your data center or on Amazon EC2 and pairs with AWS Backup. Your on-premises…",
+   "thumbnail": "https://i3.ytimg.com/vi/BL-vx2z7vqE/hqdefault.jpg"
+  },
+  {
    "title": "How AI Agents Build a Business Plan: Visionary Lab Demo on AWS",
    "url": "https://www.youtube.com/watch?v=JtLptIL3vM0",
    "published": "2026-11-29T17:08:00+00:00",
-   "summary": "Visionary Lab on AWS is an interactive demo where multiple AI agents, built on Amazon Bedrock AgentCore, turn a business idea into a brand name, competitor research, a sourcing plan, a staffing plan, and a downloadable website. How it works: describe your business or product…",
+   "summary": "Visionary Lab on AWS is an interactive demo where multiple AI agents, built on Amazon Bedrock AgentCore, turn a business idea into a brand name, competitor research, a sourcing plan, a staffing plan, and a downloadable website. Try it: https://go.aws/4zPgVJy How it works…",
    "thumbnail": "https://i3.ytimg.com/vi/JtLptIL3vM0/hqdefault.jpg"
   },
   {
@@ -18,95 +102,11 @@
    "thumbnail": "https://i1.ytimg.com/vi/8B9cMyM3D-c/hqdefault.jpg"
   },
   {
-   "title": "How do you migrate on-premises SQL Server & Oracle databases to Amazon RDS? | Amazon Web Services",
-   "url": "https://www.youtube.com/watch?v=Yrg2CpqDgVo",
-   "published": "2026-11-23T19:54:32+00:00",
-   "summary": "You can move your SQL Server and Oracle databases to Amazon RDS with minimal to no code changes. AWS manages the infrastructure underneath, so your team no longer has to. AWS Migration Competency Partners lead every step of the migration. Partners assess your environment and…",
-   "thumbnail": "https://i2.ytimg.com/vi/Yrg2CpqDgVo/hqdefault.jpg"
-  },
-  {
-   "title": "AWS: AI Answered How to keep control of an AI agent when I give it real work? | Amazon Web Services",
-   "url": "https://www.youtube.com/shorts/AkXw1abJfrE",
-   "published": "2026-11-23T19:13:35+00:00",
-   "summary": "How do I keep control of an AI agent when I give it real work? When an AI agent can move money, change infrastructure, or ship code, the hard part is not getting it to act. It is trusting it to stay inside the lines while it does the work that matters most. The shift is to stop…",
-   "thumbnail": "https://i2.ytimg.com/vi/AkXw1abJfrE/hqdefault.jpg"
-  },
-  {
-   "title": "AWS: AI Answered How to keep control of an AI agent when I give it real work? | Amazon Web Services",
-   "url": "https://www.youtube.com/shorts/PRghzZPtLos",
-   "published": "2026-11-23T19:13:32+00:00",
-   "summary": "How do I keep control of an AI agent when I give it real work? When an AI agent can move money, change infrastructure, or ship code, the hard part is not getting it to act. It is trusting it to stay inside the lines while it does the work that matters most. The shift is to stop…",
-   "thumbnail": "https://i1.ytimg.com/vi/PRghzZPtLos/hqdefault.jpg"
-  },
-  {
-   "title": "AWS: AI Answered How to keep control of an AI agent when I give it real work? | Amazon Web Services",
-   "url": "https://www.youtube.com/watch?v=gsIDY5fch2Q",
-   "published": "2026-11-23T19:13:23+00:00",
-   "summary": "How do I keep control of an AI agent when I give it real work? When an AI agent can move money, change infrastructure, or ship code, the hard part is not getting it to act. It is trusting it to stay inside the lines while it does the work that matters most. The shift is to stop…",
-   "thumbnail": "https://i4.ytimg.com/vi/gsIDY5fch2Q/hqdefault.jpg"
-  },
-  {
-   "title": "Barracuda Builds a Data Foundation on AWS to Power AI Threat Protection | Amazon Web Services",
-   "url": "https://www.youtube.com/watch?v=snmVFrr3lkc",
-   "published": "2026-11-23T19:02:12+00:00",
-   "summary": "Learn how Barracuda uses OpenSearch Serverless to scale threat detection across billions of daily objects and protect nearly 200,000 businesses worldwide. Key highlights: Protects almost 200,000 businesses globally from threats to applications, networks, email, and identity…",
-   "thumbnail": "https://i4.ytimg.com/vi/snmVFrr3lkc/hqdefault.jpg"
-  },
-  {
-   "title": "How do I connect to my Amazon EC2 instance if I lose my SSH key pair?",
-   "url": "https://www.youtube.com/watch?v=18vAVPzVn6c",
-   "published": "2026-11-23T19:00:39+00:00",
-   "summary": "Lost the SSH key pair for your Amazon EC2 instance? Shiva Prasad walks through several ways to get back in: a new key pair with user data, Systems Manager, EC2 Instance Connect, the EC2 Serial Console, and a rescue instance. 0:00 Introduction 0:29 Create a new key pair 0:56 Get…",
-   "thumbnail": "https://i2.ytimg.com/vi/18vAVPzVn6c/hqdefault.jpg"
-  },
-  {
-   "title": "Halloween Theme Park Edition | GameDay Rapid Replay",
-   "url": "https://www.youtube.com/watch?v=fexlVhT7BKI",
-   "published": "2026-11-23T18:09:14+00:00",
-   "summary": "Join the GameDay team as they try to open the first ever theme park from Unicorn.Rentals! Halloween will never be the same as we work through getting the gates open by squashing bugs in our all Serverless architecture that powers the frightful and fabulous attractions at…",
-   "thumbnail": "https://i3.ytimg.com/vi/fexlVhT7BKI/hqdefault.jpg"
-  },
-  {
-   "title": "How do I securely access the Amazon EKS cluster API server endpoint from within a VPC or peered VPC?",
-   "url": "https://www.youtube.com/watch?v=rNDILlKxrzg",
-   "published": "2026-11-21T19:00:18+00:00",
-   "summary": "Want to keep your Amazon EKS API server off the public internet? Harpreet shows how to switch your cluster to private endpoint access so you can reach it only from within your VPC or a peered VPC. 0:00 Introduction 0:20 Before you turn on private access 0:53 Change endpoint…",
-   "thumbnail": "https://i3.ytimg.com/vi/rNDILlKxrzg/hqdefault.jpg"
-  },
-  {
-   "title": "Level Up Before You Graduate",
-   "url": "https://www.youtube.com/watch?v=0VpAGa2yWec",
-   "published": "2026-11-21T06:14:07+00:00",
-   "summary": "We’re showing students how to get start building for free",
-   "thumbnail": "https://i1.ytimg.com/vi/0VpAGa2yWec/hqdefault.jpg"
-  },
-  {
-   "title": "How do I resolve an AWS STS security token error when I use the AWS CLI to assume an IAM role?",
-   "url": "https://www.youtube.com/watch?v=VFzG81EfB0Y",
-   "published": "2026-11-20T19:00:07+00:00",
-   "summary": "Getting the \"security token included in the request is expired\" error when you assume an IAM role with the AWS CLI? Kevin shows how to check your system clock and profiles, set up automatic credential refresh, and manually assume the role. 0:00 Introduction 0:18 Why the token…",
-   "thumbnail": "https://i3.ytimg.com/vi/VFzG81EfB0Y/hqdefault.jpg"
-  },
-  {
-   "title": "Amazon MSK: In-Place Upgrade from Standard to Express Broker | Amazon Web Services",
-   "url": "https://www.youtube.com/watch?v=kyWIT7O-8UI",
-   "published": "2026-11-19T22:58:43+00:00",
-   "summary": "Learn how to seamlessly upgrade your Amazon MSK cluster from Standard to Express brokers — without downtime or data migration. In this hands-on demo, we walk you through the in-place upgrade process, showing you how to unlock the powerful performance benefits of MSK Express…",
-   "thumbnail": "https://i4.ytimg.com/vi/kyWIT7O-8UI/hqdefault.jpg"
-  },
-  {
-   "title": "Amazon Bedrock で Anthropic Claude モデルにアクセスする方法を教えてください。",
-   "url": "https://www.youtube.com/watch?v=Z9eG21TL4aE",
-   "published": "2026-11-19T19:00:32+00:00",
-   "summary": "Yuki さんは、Amazon Bedrock で Anthropic Claude モデルにアクセスする方法をご紹介します。 Getting an \"Access denied\" error when you call Anthropic Claude models on Amazon Bedrock? Yuki shows how to set up the right permissions so you can access the models. For more information, see the Knowledge Center…",
-   "thumbnail": "https://i3.ytimg.com/vi/Z9eG21TL4aE/hqdefault.jpg"
-  },
-  {
-   "title": "AI Agent BUSTED After Reading Secret Data",
-   "url": "https://www.youtube.com/watch?v=0S3NB-EajJY",
-   "published": "2026-11-19T08:18:18+00:00",
-   "summary": "Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect with an expert: https://go.aws/contact Explore more: https://go.aws/more Next steps: Explore on AWS in Analyst Research…",
-   "thumbnail": "https://i1.ytimg.com/vi/0S3NB-EajJY/hqdefault.jpg"
+   "title": "Resolutions: Close Cases Faster on Amazon Connect Customer | Amazon Web Services",
+   "url": "https://www.youtube.com/watch?v=sizdonfxBQI",
+   "published": "2026-11-23T22:22:56+00:00",
+   "summary": "Resolutions in Amazon Connect Customer closes cases in minutes, not days. Learn more: https://aws.amazon.com/products/connect/customer/resolutions/ A customer calls, and the case needs help from another department. Every handoff adds delay, and every delay puts that customer at…",
+   "thumbnail": "https://i4.ytimg.com/vi/sizdonfxBQI/hqdefault.jpg"
   }
  ]
 }
