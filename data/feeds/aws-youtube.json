@@ -4,6 +4,83 @@
  "role": "videos",
  "items": [
   {
+   "title": "AWS re:Invent 2026 - CEO Keynote with Matt Garman",
+   "url": "https://www.youtube.com/watch?v=Q4zmoZfJdEs",
+   "published": "2026-12-02T02:41:23+00:00",
+   "summary": "AWS re:Invent 2026 CEO Keynote with Matt Garman: New AI announcements for the agentic era. Join AWS CEO Matt Garman at re:Invent 2026 for the latest AWS launches and innovations powering the agentic era. Matt covers the full stack: ⚡ AI infrastructure and inference 📊 Data built…",
+   "thumbnail": "https://i2.ytimg.com/vi/Q4zmoZfJdEs/hqdefault.jpg"
+  },
+  {
+   "title": "Cloud Report | LIVE from re:Invent 2026 Day 1",
+   "url": "https://www.youtube.com/watch?v=dcG9cTJogsQ",
+   "published": "2026-12-02T01:39:34+00:00",
+   "summary": "Tune in LIVE from Vegas as Cloud Report brings you all the latest announcements, demos, and exclusive interviews from re:Invent 2026. Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect with an…",
+   "thumbnail": "https://i1.ytimg.com/vi/dcG9cTJogsQ/hqdefault.jpg"
+  },
+  {
+   "title": "Build a React game, from core logic to UI with Amazon Ergo",
+   "url": "https://www.youtube.com/watch?v=k-Nb5y3y324",
+   "published": "2026-12-01T20:30:44+00:00",
+   "summary": "Build a React life simulation game from a detailed prompt. The demo combines core game logic, character progression, and a visual UI where players make choices about education, careers, and daily life. See how Amazon Ergo connects application behavior and interface design in a…",
+   "thumbnail": "https://i4.ytimg.com/vi/k-Nb5y3y324/hqdefault.jpg"
+  },
+  {
+   "title": "Create an interactive gravity simulation with Amazon Ergo",
+   "url": "https://www.youtube.com/watch?v=4PK_H86JxQY",
+   "published": "2026-12-01T20:27:36+00:00",
+   "summary": "Build your next idea faster, create an interactive gravity simulation from a natural-language prompt. Built in a single HTML file, the demo features a central star, orbiting planets, and visible motion trails. See how Amazon Ergo translates a description of the desired behavior…",
+   "thumbnail": "https://i1.ytimg.com/vi/4PK_H86JxQY/hqdefault.jpg"
+  },
+  {
+   "title": "Watch Amazon Ergo implements a ray tracer in a single Python file",
+   "url": "https://www.youtube.com/watch?v=9LalJIkSiC4",
+   "published": "2026-12-01T20:27:08+00:00",
+   "summary": "Build your next idea faster, implement a ray tracer from a detailed specification using only Python’s standard library. The program fits in a single Python file and renders a scene based on camera, lighting, and geometry instructions. This demo highlights Amazon Ergo’s ability…",
+   "thumbnail": "https://i2.ytimg.com/vi/9LalJIkSiC4/hqdefault.jpg"
+  },
+  {
+   "title": "Amazon Athena, now powered by DuckDB",
+   "url": "https://www.youtube.com/watch?v=y4364hkJLz4",
+   "published": "2026-12-01T20:26:05+00:00",
+   "summary": "Amazon Athena is now powered by DuckDB, available in preview. Run queries up to 2x faster and query large datasets for up to 50% less. Write DuckDB SQL on your laptop, then run the same queries on Athena to scale, with no changes and no infrastructure to manage. Athena returns…",
+   "thumbnail": "https://i2.ytimg.com/vi/y4364hkJLz4/hqdefault.jpg"
+  },
+  {
+   "title": "AWS Greenlight - Trust agents for your most complex tasks",
+   "url": "https://www.youtube.com/watch?v=nbVJU3Egxbc",
+   "published": "2026-12-01T20:24:18+00:00",
+   "summary": "Your agent works, but it runs on a short leash, with a person approving every action. Each tool call it makes can be valid on its own, but in a sequence nobody anticipated, those calls can still break your rules. AWS Greenlight is a new automated reasoning service that keeps AI…",
+   "thumbnail": "https://i3.ytimg.com/vi/nbVJU3Egxbc/hqdefault.jpg"
+  },
+  {
+   "title": "Cloud Report | LIVE from re:Invent 2026 Day 3",
+   "url": "https://www.youtube.com/watch?v=gx7plRDFPCM",
+   "published": "2026-12-01T17:55:34+00:00",
+   "summary": "Tune in LIVE from Vegas as Cloud Report brings you all the latest announcements, demos, and exclusive interviews from re:Invent 2026 Day 3. Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect…",
+   "thumbnail": "https://i4.ytimg.com/vi/gx7plRDFPCM/hqdefault.jpg"
+  },
+  {
+   "title": "Cloud Report | LIVE from re:Invent 2026 Day 2",
+   "url": "https://www.youtube.com/watch?v=9veA7yyX3q4",
+   "published": "2026-12-01T17:54:18+00:00",
+   "summary": "Tune in LIVE from Vegas as Cloud Report brings you all the latest announcements, demos, and exclusive interviews from re:Invent 2026 Day 2. Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect…",
+   "thumbnail": "https://i2.ytimg.com/vi/9veA7yyX3q4/hqdefault.jpg"
+  },
+  {
+   "title": "Introducing Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances",
+   "url": "https://www.youtube.com/watch?v=sl_TER_HIio",
+   "published": "2026-12-01T17:49:54+00:00",
+   "summary": "Introducing Amazon EC2 P7-VeraRubin UltraServers and and Amazon EC2 P7-Rubin instances: NVIDIA's Rubin GPUs with the security and reliability that AWS is trusted for. When deployed as standalone UltraServers, P7-VeraRubin UltraServers are ideal for serving…",
+   "thumbnail": "https://i4.ytimg.com/vi/sl_TER_HIio/hqdefault.jpg"
+  },
+  {
+   "title": "Announcing AWS Trainium3SR: Purpose-built system for LLM inference decode",
+   "url": "https://www.youtube.com/watch?v=KyLTb1H4Fwk",
+   "published": "2026-12-01T17:47:45+00:00",
+   "summary": "Coming soon: AWS Trainium3SR, a purpose-built system for decode. Decode is the step where an LLM generates its response, token by token. AWS Trainium3SR system speeds up that step for faster LLM inference. It pairs with AWS Trainium3, which handles prefill, so each stage runs on…",
+   "thumbnail": "https://i4.ytimg.com/vi/KyLTb1H4Fwk/hqdefault.jpg"
+  },
+  {
    "title": "Introduction to EBS multi-AZ volumes | Amazon Web Services",
    "url": "https://www.youtube.com/watch?v=RAkEDBYq6gk",
    "published": "2026-12-01T03:16:17+00:00",
@@ -30,83 +107,6 @@
    "published": "2026-11-30T22:04:54+00:00",
    "summary": "Find out where partners should invest and how to win in the agentic era, with simpler ways to co-sell and go to market. Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect with an expert…",
    "thumbnail": "https://i3.ytimg.com/vi/6zeHoRbGvp8/hqdefault.jpg"
-  },
-  {
-   "title": "Data & AI Keynote | AWS re:Invent 2026",
-   "url": "https://www.youtube.com/watch?v=ELLEbQ2o83M",
-   "published": "2026-11-30T22:03:00+00:00",
-   "summary": "Learn how to get agents into production with rethought databases and analytics, plus a new building block called context. Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect with an expert…",
-   "thumbnail": "https://i2.ytimg.com/vi/ELLEbQ2o83M/hqdefault.jpg"
-  },
-  {
-   "title": "CEO Keynote | AWS re:Invent 2026",
-   "url": "https://www.youtube.com/watch?v=QIuhcK_r9MQ",
-   "published": "2026-11-30T22:01:41+00:00",
-   "summary": "AWS CEO Matt Garman shares new launches and the innovations powering the agentic era, from AI infrastructure to agents. Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect with an expert…",
-   "thumbnail": "https://i2.ytimg.com/vi/QIuhcK_r9MQ/hqdefault.jpg"
-  },
-  {
-   "title": "Developer Keynote | AWS re:Invent 2026",
-   "url": "https://www.youtube.com/watch?v=E6VivmCVVi8",
-   "published": "2026-11-30T21:58:02+00:00",
-   "summary": "Kick off re:Invent 2026 with our Developer Keynote. Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect with an expert: https://go.aws/contact Explore more: https://go.aws/more Do you have…",
-   "thumbnail": "https://i2.ytimg.com/vi/E6VivmCVVi8/hqdefault.jpg"
-  },
-  {
-   "title": "AWS Quick for industries: An AI workspace that knows your industry",
-   "url": "https://www.youtube.com/watch?v=-BF2-EIoPgI",
-   "published": "2026-11-30T19:38:08+00:00",
-   "summary": "AWS Quick brings specialized agents tuned to your field, including financial services, oil and gas, power and utilities, telco, life sciences, automotive, and legal. Explore an industries catalog of plugins, connectors, agents, and skills that help your teams find answers, take…",
-   "thumbnail": "https://i2.ytimg.com/vi/-BF2-EIoPgI/hqdefault.jpg"
-  },
-  {
-   "title": "Meet AWS Quick, the AI workspace built only for work",
-   "url": "https://www.youtube.com/watch?v=-RXS0C9nrKU",
-   "published": "2026-11-30T06:45:56+00:00",
-   "summary": "Meet AWS Quick, the AI workspace built only for work. See how Quick helps you delegate the research, the deliverables, and the follow-through to an AI workspace that already knows your priorities, your team, and your data. Your team and your agents create AI-native documents…",
-   "thumbnail": "https://i2.ytimg.com/vi/-RXS0C9nrKU/hqdefault.jpg"
-  },
-  {
-   "title": "Give AI agents a secure work environment with Amazon WorkSpaces | Amazon Web Services",
-   "url": "https://www.youtube.com/watch?v=OJ1MPxOIUko",
-   "published": "2026-11-29T22:54:32+00:00",
-   "summary": "Amazon WorkSpaces is a secure cloud work environment where humans and AI agents can work together. Your team can work from any device and any location, with an environment that is ready on day one. AI agents operate under the same enterprise controls as your people, with no…",
-   "thumbnail": "https://i4.ytimg.com/vi/OJ1MPxOIUko/hqdefault.jpg"
-  },
-  {
-   "title": "Cloud work environments for people and agents with Amazon WorkSpaces | Amazon Web Services",
-   "url": "https://www.youtube.com/watch?v=z4D7qg283rg",
-   "published": "2026-11-29T22:54:01+00:00",
-   "summary": "Amazon WorkSpaces is a secure cloud work environment where humans and AI agents can work together. Your team can work from any device and any location, with an environment that is ready on day one. AI agents operate under the same enterprise controls as your people, with no…",
-   "thumbnail": "https://i3.ytimg.com/vi/z4D7qg283rg/hqdefault.jpg"
-  },
-  {
-   "title": "AWS Backup for on-premises and self-managed workloads | Amazon Web Services",
-   "url": "https://www.youtube.com/watch?v=BL-vx2z7vqE",
-   "published": "2026-11-29T22:53:36+00:00",
-   "summary": "AWS Backup protects on-premises and self-managed workloads, so you can manage data protection across AWS and on-premises environments from one service. A backup appliance, built with Cohesity, runs in your data center or on Amazon EC2 and pairs with AWS Backup. Your on-premises…",
-   "thumbnail": "https://i3.ytimg.com/vi/BL-vx2z7vqE/hqdefault.jpg"
-  },
-  {
-   "title": "How AI Agents Build a Business Plan: Visionary Lab Demo on AWS",
-   "url": "https://www.youtube.com/watch?v=JtLptIL3vM0",
-   "published": "2026-11-29T17:08:00+00:00",
-   "summary": "Visionary Lab on AWS is an interactive demo where multiple AI agents, built on Amazon Bedrock AgentCore, turn a business idea into a brand name, competitor research, a sourcing plan, a staffing plan, and a downloadable website. Try it: https://go.aws/4zPgVJy How it works…",
-   "thumbnail": "https://i3.ytimg.com/vi/JtLptIL3vM0/hqdefault.jpg"
-  },
-  {
-   "title": "How Marsh put AI into production in weeks with AWS Forward Deployed Engineering",
-   "url": "https://www.youtube.com/watch?v=8B9cMyM3D-c",
-   "published": "2026-11-24T18:09:27+00:00",
-   "summary": "Marsh set out to change how its highest-volume operations work, end to end, inside its own environment. After evaluating a wide range of firms, Marsh chose AWS Forward Deployed Engineering (FDE). AWS FDE engineers worked inside Marsh’s teams, infrastructure and platform. They…",
-   "thumbnail": "https://i1.ytimg.com/vi/8B9cMyM3D-c/hqdefault.jpg"
-  },
-  {
-   "title": "Resolutions: Close Cases Faster on Amazon Connect Customer | Amazon Web Services",
-   "url": "https://www.youtube.com/watch?v=sizdonfxBQI",
-   "published": "2026-11-23T22:22:56+00:00",
-   "summary": "Resolutions in Amazon Connect Customer closes cases in minutes, not days. Learn more: https://aws.amazon.com/products/connect/customer/resolutions/ A customer calls, and the case needs help from another department. Every handoff adds delay, and every delay puts that customer at…",
-   "thumbnail": "https://i4.ytimg.com/vi/sizdonfxBQI/hqdefault.jpg"
   }
  ]
 }

@@ -25,13 +25,6 @@
    "thumbnail": null
   },
   {
-   "title": "Aderant modernizes analytics data pipeline with Apache Iceberg and AWS Lambda",
-   "url": "https://aws.amazon.com/blogs/architecture/aderant-modernizes-analytics-data-pipeline-with-apache-iceberg-and-aws-lambda/",
-   "published": "2026-11-19T00:36:23+00:00",
-   "summary": "Learn how Aderant modernized the data pipeline behind its Stridyn legal analytics platform with Apache Iceberg, AWS Lambda, and AWS Glue, moving from 15-minute batch cycles to an event-driven medallion architecture that processes change data capture events in single-digit…",
-   "thumbnail": null
-  },
-  {
    "title": "How United Airlines streams database changes to Apache Iceberg with Amazon Data Firehose",
    "url": "https://aws.amazon.com/blogs/architecture/how-united-airlines-streams-database-changes-to-apache-iceberg-with-amazon-data-firehose/",
    "published": "2026-11-18T20:37:39+00:00",
@@ -141,6 +134,13 @@
    "url": "https://aws.amazon.com/blogs/architecture/how-to-run-a-dr-readiness-engagement/",
    "published": "2026-11-02T17:26:49+00:00",
    "summary": "This final post turns the DR framework into a repeatable engagement: a five-step sequence from kickoff and gap assessment through progressive validation to an updated recovery commitment, with a real before-and-after example and ways to compress the timeline from months to…",
+   "thumbnail": null
+  },
+  {
+   "title": "Validating your DR commitment: From controlled test to real-world readiness",
+   "url": "https://aws.amazon.com/blogs/architecture/validating-your-dr-commitment-from-controlled-test-to-real-world-readiness/",
+   "published": "2026-11-02T17:26:33+00:00",
+   "summary": "After you define your DR targets, testing tells you whether they hold. This post walks through a four-level progressive validation model (tabletop, planned failover, surprise drill, and game day) and shows how each level surfaces a different class of recovery gap that feeds back…",
    "thumbnail": null
   }
  ]

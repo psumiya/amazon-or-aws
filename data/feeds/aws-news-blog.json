@@ -4,6 +4,20 @@
  "role": "river",
  "items": [
   {
+   "title": "AWS builds for more ambitious agents",
+   "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+   "published": "2026-12-01T17:52:24+00:00",
+   "summary": "At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control.",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS is making a higher standard of security possible",
+   "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+   "published": "2026-12-01T16:32:44+00:00",
+   "summary": "At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF and Certificate Manager features, helping security teams use AI to set a higher standard of security.",
+   "thumbnail": null
+  },
+  {
    "title": "AWS builds new paths from idea to app for developers",
    "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
    "published": "2026-12-01T03:30:48+00:00",
@@ -127,20 +141,6 @@
    "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-amazon-bedrock-managed-agents-powered-by-openai-q3-service-availability-updates-kiro-workflows-and-more-october-5-2026/",
    "published": "2026-10-05T15:41:19+00:00",
    "summary": "Last week, we announced a public preview of Amazon Bedrock Managed Agents powered by OpenAI, built on a customized version of OpenAI’s Agents API engineered to be AWS-native and integrated with AWS resources. You can now build agents optimized for OpenAI models that run entirely…",
-   "thumbnail": null
-  },
-  {
-   "title": "Announcing AWS Well-Architected Agent, an AI-powered intelligence to optimize your cloud environment (preview)",
-   "url": "https://aws.amazon.com/blogs/aws/announcing-aws-well-architected-agent-an-ai-powered-intelligence-to-optimize-your-cloud-environment-preview/",
-   "published": "2026-10-01T20:04:04+00:00",
-   "summary": "Introducing the public preview of AWS Well-Architected Agent, an AI-powered service that analyzes your AWS environment to deliver targeted, contextual recommendations for improving your applications' cost, security, performance, and resilience—with ready-to-implement fixes…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon S3 Tables now support all Apache Iceberg V3 data types",
-   "url": "https://aws.amazon.com/blogs/aws/amazon-s3-tables-now-support-all-apache-iceberg-v3-data-types/",
-   "published": "2026-09-30T22:10:00+00:00",
-   "summary": "Amazon S3 Tables now support all data types in the Apache Iceberg V3 spec, along with column default values, deletion vectors, and row lineage. Upgrade existing V2 tables or create new V3 tables with built-in compaction, maintenance, and engine compatibility.",
    "thumbnail": null
   }
  ]
