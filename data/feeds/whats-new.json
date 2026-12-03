@@ -4,6 +4,97 @@
  "role": "launches",
  "items": [
   {
+   "title": "AWS Ops Agent code change risk analysis is now generally available",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
+   "published": "2026-12-02T16:00:00+00:00",
+   "summary": "AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and application topology that AWS Ops Agent learns from your connected repositories and…",
+   "thumbnail": null
+  },
+  {
+   "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+   "published": "2026-12-02T16:00:00+00:00",
+   "summary": "Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them. With branching, every developer, agent, and pull request can get its own…",
+   "thumbnail": null
+  },
+  {
+   "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/",
+   "published": "2026-12-02T12:00:00+00:00",
+   "summary": "Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve network resiliency across all your accounts and Regions. It quickly gives you…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/",
+   "published": "2026-12-02T08:24:00+00:00",
+   "summary": "AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions and runs recurring cost reports for FinOps and finance teams. You can now set up one agent for your whole AWS Organization from your management account or a delegated administrator account. It…",
+   "thumbnail": null
+  },
+  {
+   "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
+   "published": "2026-12-02T08:00:00+00:00",
+   "summary": "Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clusters. With database…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
+   "published": "2026-12-02T08:00:00+00:00",
+   "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, and improvements, without separate tools or setup. For networking (preview), AWS…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Ops Agent adds constellations for cross-team incident response",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/",
+   "published": "2026-12-02T08:00:00+00:00",
+   "summary": "AWS Ops Agent (formerly known as AWS DevOps Agent) now supports constellations for cross-team incident management. With constellations, AWS Ops Agent coordinates investigations across your teams and applications. It learns relationships between team-specific Agent Spaces and…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Ops Agent integrates with Well-Architected optimization",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
+   "published": "2026-12-02T08:00:00+00:00",
+   "summary": "AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance. It prioritizes recommendations based on your business goals, impact, and effort…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
+   "published": "2026-12-02T08:00:00+00:00",
+   "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. Finding the root cause is only part of incident response. You still need to act on it safely. With…",
+   "thumbnail": null
+  },
+  {
+   "title": "Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/",
+   "published": "2026-12-02T08:00:00+00:00",
+   "summary": "Today, AWS announces the preview of data groups for Amazon Aurora PostgreSQL, giving multi-tenant application developers control over individual tenants' data within a shared Aurora cluster. Data groups make multi-tenant architectures easier to manage and more cost-efficient to…",
+   "thumbnail": null
+  },
+  {
+   "title": "Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/",
+   "published": "2026-12-02T08:00:00+00:00",
+   "summary": "Amazon Aurora PostgreSQL integration with Amazon S3 Tables is now available in preview. The integration is fully managed and continuously replicates operational data from Aurora PostgreSQL into S3 Tables as Apache Iceberg tables within minutes. You simply select an Aurora…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+   "published": "2026-12-02T08:00:00+00:00",
+   "summary": "AWS AI Factories now offer Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers. With…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
+   "published": "2026-12-02T08:00:00+00:00",
+   "summary": "Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This gives your email better inbox placement and deliverability that scales with your…",
+   "thumbnail": null
+  },
+  {
    "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
    "published": "2026-12-01T17:00:00+00:00",
@@ -25,17 +116,10 @@
    "thumbnail": null
   },
   {
-   "title": "AWS Agent Registry now includes fleet view for centralized agent governance",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
+   "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
    "published": "2026-12-01T16:00:00+00:00",
-   "summary": "AWS Agent Registry now includes new capabilities for fleet view, which gives platform administrators one view of every agent running across their AWS organization, with risk signals, one-click quarantine and discovery policies. Registry already finds agents automatically on…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Bedrock AgentCore runtime now supports Strands Box",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
-   "published": "2026-12-01T16:00:00+00:00",
-   "summary": "Today, Amazon Bedrock AgentCore runtime announces support for Strands Box, the open source sandbox that confines AI agents and governs their actions with policies written in Dogwood, an open source policy language for agents. Until now, running Strands Box in the cloud meant…",
+   "summary": "Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the…",
    "thumbnail": null
   },
   {
@@ -53,10 +137,17 @@
    "thumbnail": null
   },
   {
-   "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+   "title": "AWS Agent Registry now includes fleet view for centralized agent governance",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
    "published": "2026-12-01T16:00:00+00:00",
-   "summary": "Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the…",
+   "summary": "AWS Agent Registry now includes new capabilities for fleet view, which gives platform administrators one view of every agent running across their AWS organization, with risk signals, one-click quarantine and discovery policies. Registry already finds agents automatically on…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Bedrock AgentCore runtime now supports Strands Box",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
+   "published": "2026-12-01T16:00:00+00:00",
+   "summary": "Today, Amazon Bedrock AgentCore runtime announces support for Strands Box, the open source sandbox that confines AI agents and governs their actions with policies written in Dogwood, an open source policy language for agents. Until now, running Strands Box in the cloud meant…",
    "thumbnail": null
   },
   {
@@ -120,97 +211,6 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/high-frequency-graviton5-ec2-x9gdz/",
    "published": "2026-12-01T08:08:00+00:00",
    "summary": "AWS is announcing the preview of Amazon EC2 X9gdz instances, the fastest instances in AWS for electronic design automation (EDA) workloads and the highest-frequency Graviton-based instances available. X9gdz instances are powered by a high-frequency variant of AWS Graviton5…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Quick Now Consumes Agent Context from AWS Context",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-in-aws-quick/",
-   "published": "2026-12-01T08:07:00+00:00",
-   "summary": "AWS Quick can now consume agent context from AWS Context, enhancing agentic interactions in Quick with all of your enterprise knowledge. Most organizations use their own terms, phrases, and acronyms that are scattered across internal resources and not known to foundation AI…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/",
-   "published": "2026-12-01T08:00:00+00:00",
-   "summary": "Today, AWS announces that AWS Continuum for code vulnerabilities integrates with OpenAI Daybreak. Continuum validates and prioritizes Daybreak findings against your AWS environment, so developers can fix the vulnerabilities that matter without leaving Codex. A vulnerability can…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Greenlight (Preview)",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview",
-   "published": "2026-12-01T08:00:00+00:00",
-   "summary": "Today, AWS announced the preview of AWS Greenlight, a new automated reasoning service that keeps your agent within bounds and on task, so you can trust it with complex work. It's for builders who want their agents to do more without a person approving every step. The rules an…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Context is now generally available",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
-   "published": "2026-12-01T08:00:00+00:00",
-   "summary": "Today, AWS announces the general availability of AWS Context, a new service that gives your agents a shared understanding of how your business works, so they provide answers and actions you can validate and rely on. AWS Context connects to your data and knowledge where they…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Bedrock Gateway and smart routing are now available in gated preview",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
-   "published": "2026-12-01T08:00:00+00:00",
-   "summary": "Amazon Bedrock Gateway is a fully managed capability that helps organizations control model access, enforce spending limits, and monitor inference across Amazon Bedrock and supported external model providers. Smart routing in Amazon Bedrock sends each request to the best-fit…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon EKS announces support for agent and workload identity (Preview)",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-supports-iam-for-agents-preview/",
-   "published": "2026-12-01T08:00:00+00:00",
-   "summary": "Today, Amazon Elastic Kubernetes Service (Amazon EKS) announces support for agent and workload identity from AWS Identity and Access Management (IAM) , in preview. An IAM role controls what a pod can access in AWS. Now Amazon EKS Pod Identity also gives each agent or workload…",
-   "thumbnail": null
-  },
-  {
-   "title": "Introducing AWS Continuum web app (Gated Preview)",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-web-app-gated-preview/",
-   "published": "2026-12-01T08:00:00+00:00",
-   "summary": "Today, AWS announces the gated preview of the AWS Continuum web app, a unified agentic experience that brings your security findings and Continuum actions together. It gives security teams one interface to engage with Continuum, investigate security findings, and respond to…",
-   "thumbnail": null
-  },
-  {
-   "title": "​​​​Amazon EC2 M6 and Amazon EC2 M5 Pro Mac instances now in preview​​​",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m6-m5-pro-mac-preview/",
-   "published": "2026-12-01T08:00:00+00:00",
-   "summary": "​​​​​​​Amazon EC2 M6 and Amazon EC2 M5 Pro Mac instances are now available in preview for iOS and macOS developers. These instances, built on Apple M6 and M5 Pro chips, deliver performance improvements for application builds, testing, CI/CD pipelines, and AI coding agents.​​​​​​…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances are now generally available",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
-   "published": "2026-12-01T08:00:00+00:00",
-   "summary": "Today, AWS announces the general availability of Amazon Elastic Compute Cloud (Amazon EC2) P7-VeraRubin UltraServers, accelerated by NVIDIA Vera Rubin NVL72, and Amazon EC2 P7-Rubin instances, accelerated by NVIDIA Rubin GPUs. Together, they offer the highest GPU performance in…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
-   "published": "2026-12-01T08:00:00+00:00",
-   "summary": "Today, AWS Identity and Access Management (IAM) announces support for verifiable AI agent and workload identities, now in preview. Each agent or workload (a non-human caller, such as an application, service, or automated workflow) gets its own identity that builds on your…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon CloudWatch Omni now includes agent experiments, agent cost, and SLOs",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-omni-agent-observability-v2/",
-   "published": "2026-12-01T08:00:00+00:00",
-   "summary": "Amazon CloudWatch Omni now includes agent experiments, agent cost visibility (in preview), Service Level Objectives (SLOs). With these features, teams can catch agent quality regressions before release, understand agent costs, measure their applications' reliability goals over…",
-   "thumbnail": null
-  },
-  {
-   "title": "Introducing storage-optimized Amazon EC2 I9g and I9ge instances",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-i9g-and-i9ge-instances/",
-   "published": "2026-12-01T08:00:00+00:00",
-   "summary": "Announcing the general availability of Amazon EC2 I9g and I9ge, the next generation of storage optimized instances powered by AWS Graviton5 processors and 3rd generation AWS Nitro SSDs. Both I9g and I9ge instances offer up to 25% better compute performance over prior generation…",
-   "thumbnail": null
-  },
-  {
-   "title": "​Introducing AWS Continuum for threats (Gated Preview)",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview/",
-   "published": "2026-12-01T08:00:00+00:00",
-   "summary": "​Today, AWS announces the gated preview of Continuum for threats, a capability of AWS Continuum that autonomously detects, investigates, and responds to threats in your AWS environment. It combines security findings with your infrastructure context to deliver high-fidelity…",
    "thumbnail": null
   }
  ]
