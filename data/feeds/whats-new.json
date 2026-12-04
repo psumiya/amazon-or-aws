@@ -4,6 +4,13 @@
  "role": "launches",
  "items": [
   {
+   "title": "AWS Cloud WAN now supports Policy Dry Run",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/",
+   "published": "2026-12-02T20:00:00+00:00",
+   "summary": "AWS Cloud WAN now supports Policy Dry Run. You can preview the impact of a core network policy change before it goes live. As global networks grow across Regions, segments, and hybrid connections, one policy update can affect connectivity everywhere. Dry Run lets you validate…",
+   "thumbnail": null
+  },
+  {
    "title": "AWS Ops Agent code change risk analysis is now generally available",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
    "published": "2026-12-02T16:00:00+00:00",
@@ -19,9 +26,9 @@
   },
   {
    "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/",
-   "published": "2026-12-02T12:00:00+00:00",
-   "summary": "Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve network resiliency across all your accounts and Regions. It quickly gives you…",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-aws-ops-agent-for-networking-preview/",
+   "published": "2026-12-02T15:00:00+00:00",
+   "summary": "Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve network resiliency across all your accounts and Regions. It gives you accurate…",
    "thumbnail": null
   },
   {
@@ -29,6 +36,13 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/",
    "published": "2026-12-02T08:24:00+00:00",
    "summary": "AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions and runs recurring cost reports for FinOps and finance teams. You can now set up one agent for your whole AWS Organization from your management account or a delegated administrator account. It…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Ops Agent integrates with Well-Architected optimization",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
+   "published": "2026-12-02T08:00:00+00:00",
+   "summary": "AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance. It prioritizes recommendations based on your business goals, impact, and effort…",
    "thumbnail": null
   },
   {
@@ -53,17 +67,17 @@
    "thumbnail": null
   },
   {
-   "title": "AWS Ops Agent integrates with Well-Architected optimization",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
+   "title": "AWS CodeDeploy agent now supports macOS",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-codedeploy-agent-now-supports-macos/",
    "published": "2026-12-02T08:00:00+00:00",
-   "summary": "AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance. It prioritizes recommendations based on your business goals, impact, and effort…",
+   "summary": "AWS CodeDeploy now supports macOS in CodeDeploy agent version 2.1.2 and later, extending deployment capabilities beyond Linux and Windows. CodeDeploy is a fully managed deployment service that automates software deployments to a variety of compute services: Amazon EC2…",
    "thumbnail": null
   },
   {
-   "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
+   "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
    "published": "2026-12-02T08:00:00+00:00",
-   "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. Finding the root cause is only part of incident response. You still need to act on it safely. With…",
+   "summary": "Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This gives your email better inbox placement and deliverability that scales with your…",
    "thumbnail": null
   },
   {
@@ -71,6 +85,13 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/",
    "published": "2026-12-02T08:00:00+00:00",
    "summary": "Today, AWS announces the preview of data groups for Amazon Aurora PostgreSQL, giving multi-tenant application developers control over individual tenants' data within a shared Aurora cluster. Data groups make multi-tenant architectures easier to manage and more cost-efficient to…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
+   "published": "2026-12-02T08:00:00+00:00",
+   "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. Finding the root cause is only part of incident response. You still need to act on it safely. With…",
    "thumbnail": null
   },
   {
@@ -85,13 +106,6 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
    "published": "2026-12-02T08:00:00+00:00",
    "summary": "AWS AI Factories now offer Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers. With…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
-   "published": "2026-12-02T08:00:00+00:00",
-   "summary": "Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This gives your email better inbox placement and deliverability that scales with your…",
    "thumbnail": null
   },
   {
@@ -116,20 +130,6 @@
    "thumbnail": null
   },
   {
-   "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
-   "published": "2026-12-01T16:00:00+00:00",
-   "summary": "Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
-   "published": "2026-12-01T16:00:00+00:00",
-   "summary": "Today at AWS re:Invent, AWS announced new cost visibility capabilities for Amazon Bedrock AgentCore, helping organizations monitor, allocate, and optimize AI agent spending at scale. Unlike traditional applications, AI agents dynamically select models, invoke tools, and execute…",
-   "thumbnail": null
-  },
-  {
    "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
    "published": "2026-12-01T16:00:00+00:00",
@@ -148,6 +148,20 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
    "published": "2026-12-01T16:00:00+00:00",
    "summary": "Today, Amazon Bedrock AgentCore runtime announces support for Strands Box, the open source sandbox that confines AI agents and governs their actions with policies written in Dogwood, an open source policy language for agents. Until now, running Strands Box in the cloud meant…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+   "published": "2026-12-01T16:00:00+00:00",
+   "summary": "Today at AWS re:Invent, AWS announced new cost visibility capabilities for Amazon Bedrock AgentCore, helping organizations monitor, allocate, and optimize AI agent spending at scale. Unlike traditional applications, AI agents dynamically select models, invoke tools, and execute…",
+   "thumbnail": null
+  },
+  {
+   "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+   "published": "2026-12-01T16:00:00+00:00",
+   "summary": "Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the…",
    "thumbnail": null
   },
   {
@@ -197,20 +211,6 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance/",
    "published": "2026-12-01T08:54:00+00:00",
    "summary": "AWS Billing and Cost Management now includes AI cost governance, a free capability that shows your AI spend across Amazon Bedrock, AWS Quick, and Kiro and gives you tools to alert when spend reaches a threshold you set. AI workloads grow faster and less predictably than…",
-   "thumbnail": null
-  },
-  {
-   "title": "Introducing AWS Continuum for agents (Gated Preview)",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/",
-   "published": "2026-12-01T08:19:00+00:00",
-   "summary": "Today, AWS announces the gated preview of Continuum for agents, a capability of AWS Continuum that finds the AI agents running across AWS, Microsoft Azure, and Google Cloud, including the shadow agents no one registered, and flags access that goes beyond each agent's intended…",
-   "thumbnail": null
-  },
-  {
-   "title": "Introducing High-Frequency Graviton5-based Amazon EC2 X9gdz instances",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/high-frequency-graviton5-ec2-x9gdz/",
-   "published": "2026-12-01T08:08:00+00:00",
-   "summary": "AWS is announcing the preview of Amazon EC2 X9gdz instances, the fastest instances in AWS for electronic design automation (EDA) workloads and the highest-frequency Graviton-based instances available. X9gdz instances are powered by a high-frequency variant of AWS Graviton5…",
    "thumbnail": null
   }
  ]
