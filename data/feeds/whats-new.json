@@ -4,6 +4,20 @@
  "role": "launches",
  "items": [
   {
+   "title": "AWS Interconnect - last mile is now generally available with Megaport",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
+   "published": "2026-12-04T22:55:00+00:00",
+   "summary": "Today, AWS announced the general availability of AWS Interconnect - last mile with Megaport. You can now connect your data center, branch office, or colocation facility to AWS through Megaport's network of more than 1,200 enabled data centers across 31 countries. AWS…",
+   "thumbnail": null
+  },
+  {
+   "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+   "published": "2026-12-04T21:43:00+00:00",
+   "summary": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games, creating videos, and designing 3D and mechanical models. Customers using GLM 5.4 on Amazon Bedrock get Z.ai's latest flagship model…",
+   "thumbnail": null
+  },
+  {
    "title": "AWS Cloud WAN now supports Policy Dry Run",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/",
    "published": "2026-12-02T20:00:00+00:00",
@@ -197,20 +211,6 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/",
    "published": "2026-12-01T14:00:00+00:00",
    "summary": "Amazon Redshift now offers a new Amazon Redshift Serverless express configuration experience that lets you start running SQL on your data in about 2 seconds, with no compute or networking setup required. Through a service-managed regional endpoint, you can query data registered…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Redshift extension for DuckDB brings warehouse scale to local SQL",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-redshift-duckdb-extension/",
-   "published": "2026-12-01T13:00:00+00:00",
-   "summary": "Amazon Redshift now offers the Redshift extension for DuckDB , an open source extension that lets you run Amazon Redshift SQL from a local DuckDB session. Query results come back as DuckDB relations, so you can join them with local Parquet and CSV files in the same statement…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS announces AI cost governance in AWS Billing and Cost Management",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance/",
-   "published": "2026-12-01T08:54:00+00:00",
-   "summary": "AWS Billing and Cost Management now includes AI cost governance, a free capability that shows your AI spend across Amazon Bedrock, AWS Quick, and Kiro and gives you tools to alert when spend reaches a threshold you set. AI workloads grow faster and less predictably than…",
    "thumbnail": null
   }
  ]
