@@ -53,13 +53,6 @@
    "thumbnail": null
   },
   {
-   "title": "AWS Ops Agent integrates with Well-Architected optimization",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
-   "published": "2026-12-02T08:00:00+00:00",
-   "summary": "AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance. It prioritizes recommendations based on your business goals, impact, and effort…",
-   "thumbnail": null
-  },
-  {
    "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
    "published": "2026-12-02T08:00:00+00:00",
@@ -71,6 +64,13 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
    "published": "2026-12-02T08:00:00+00:00",
    "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, and improvements, without separate tools or setup. For networking (preview), AWS…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Ops Agent integrates with Well-Architected optimization",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
+   "published": "2026-12-02T08:00:00+00:00",
+   "summary": "AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance. It prioritizes recommendations based on your business goals, impact, and effort…",
    "thumbnail": null
   },
   {
@@ -88,10 +88,10 @@
    "thumbnail": null
   },
   {
-   "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
+   "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
    "published": "2026-12-02T08:00:00+00:00",
-   "summary": "Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This gives your email better inbox placement and deliverability that scales with your…",
+   "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. Finding the root cause is only part of incident response. You still need to act on it safely. With…",
    "thumbnail": null
   },
   {
@@ -99,13 +99,6 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/",
    "published": "2026-12-02T08:00:00+00:00",
    "summary": "Today, AWS announces the preview of data groups for Amazon Aurora PostgreSQL, giving multi-tenant application developers control over individual tenants' data within a shared Aurora cluster. Data groups make multi-tenant architectures easier to manage and more cost-efficient to…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
-   "published": "2026-12-02T08:00:00+00:00",
-   "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. Finding the root cause is only part of incident response. You still need to act on it safely. With…",
    "thumbnail": null
   },
   {
@@ -120,6 +113,13 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
    "published": "2026-12-02T08:00:00+00:00",
    "summary": "AWS AI Factories now offer Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers. With…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
+   "published": "2026-12-02T08:00:00+00:00",
+   "summary": "Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This gives your email better inbox placement and deliverability that scales with your…",
    "thumbnail": null
   },
   {
@@ -144,6 +144,20 @@
    "thumbnail": null
   },
   {
+   "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+   "published": "2026-12-01T16:00:00+00:00",
+   "summary": "Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+   "published": "2026-12-01T16:00:00+00:00",
+   "summary": "Today at AWS re:Invent, AWS announced new cost visibility capabilities for Amazon Bedrock AgentCore, helping organizations monitor, allocate, and optimize AI agent spending at scale. Unlike traditional applications, AI agents dynamically select models, invoke tools, and execute…",
+   "thumbnail": null
+  },
+  {
    "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
    "published": "2026-12-01T16:00:00+00:00",
@@ -162,20 +176,6 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
    "published": "2026-12-01T16:00:00+00:00",
    "summary": "Today, Amazon Bedrock AgentCore runtime announces support for Strands Box, the open source sandbox that confines AI agents and governs their actions with policies written in Dogwood, an open source policy language for agents. Until now, running Strands Box in the cloud meant…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
-   "published": "2026-12-01T16:00:00+00:00",
-   "summary": "Today at AWS re:Invent, AWS announced new cost visibility capabilities for Amazon Bedrock AgentCore, helping organizations monitor, allocate, and optimize AI agent spending at scale. Unlike traditional applications, AI agents dynamically select models, invoke tools, and execute…",
-   "thumbnail": null
-  },
-  {
-   "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
-   "published": "2026-12-01T16:00:00+00:00",
-   "summary": "Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the…",
    "thumbnail": null
   },
   {
