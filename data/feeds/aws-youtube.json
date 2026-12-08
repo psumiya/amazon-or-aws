@@ -4,6 +4,13 @@
  "role": "videos",
  "items": [
   {
+   "title": "A Year of AI: The Ideas Shaping What Comes Next | Amazon Web Services",
+   "url": "https://www.youtube.com/watch?v=mCsCsnFgsSc",
+   "published": "2026-12-07T22:46:22+00:00",
+   "summary": "Across industries, AI is creating new opportunities to accelerate scientific discovery, transform healthcare, rethink leadership, preserve decades of institutional knowledge, and take on some of the world's most complex challenges. But realizing that potential requires more than…",
+   "thumbnail": "https://i2.ytimg.com/vi/mCsCsnFgsSc/hqdefault.jpg"
+  },
+  {
    "title": "Cloud Report | LIVE from re:Invent 2026 Day 3",
    "url": "https://www.youtube.com/watch?v=gx7plRDFPCM",
    "published": "2026-12-03T23:52:19+00:00",
@@ -100,13 +107,6 @@
    "published": "2026-12-01T17:47:45+00:00",
    "summary": "Coming soon: AWS Trainium3SR, a purpose-built system for decode. Decode is the step where an LLM generates its response, token by token. AWS Trainium3SR system speeds up that step for faster LLM inference. It pairs with AWS Trainium3, which handles prefill, so each stage runs on…",
    "thumbnail": "https://i4.ytimg.com/vi/KyLTb1H4Fwk/hqdefault.jpg"
-  },
-  {
-   "title": "Introduction to EBS multi-AZ volumes | Amazon Web Services",
-   "url": "https://www.youtube.com/watch?v=RAkEDBYq6gk",
-   "published": "2026-12-01T03:16:17+00:00",
-   "summary": "Amazon EBS multi-AZ volumes: Higher availability and durability for your business-critical applications. When a business-critical application goes down, the impact reaches well beyond IT. Customers can't complete transactions, employees can't do their work, and every minute of…",
-   "thumbnail": "https://i3.ytimg.com/vi/RAkEDBYq6gk/hqdefault.jpg"
   }
  ]
 }

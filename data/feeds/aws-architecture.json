@@ -4,6 +4,41 @@
  "role": "river",
  "items": [
   {
+   "title": "How IBM automated IAM access key governance at enterprise scale",
+   "url": "https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/",
+   "published": "2026-12-07T16:59:46+00:00",
+   "summary": "IBM's Hyperscaler Center of Excellence built an automated IAM access key governance lifecycle that brought compliance from 49.3% to 100% across more than 200 AWS accounts in 26 days, with over half of non-compliant keys rotated voluntarily before enforcement. Learn the…",
+   "thumbnail": null
+  },
+  {
+   "title": "How Bajaj General Insurance achieved sub-second log search with Amazon OpenSearch Service",
+   "url": "https://aws.amazon.com/blogs/architecture/how-bajaj-general-insurance-achieved-sub-second-log-search-with-amazon-opensearch-service/",
+   "published": "2026-12-07T16:11:10+00:00",
+   "summary": "Bajaj General Insurance modernized its centralized observability platform with Amazon OpenSearch Service, moving off a 15 TB PostgreSQL backend. Learn how tiered storage, Amazon ElastiCache for Redis, and OpenSearch Dashboards cut log search from tens of seconds to milliseconds…",
+   "thumbnail": null
+  },
+  {
+   "title": "How Meltwater boosted Elasticsearch performance with AWS Graviton4",
+   "url": "https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/",
+   "published": "2026-12-07T15:58:41+00:00",
+   "summary": "Meltwater migrated the warm tier of its 300+ node Elasticsearch cluster from Intel I3en to AWS Graviton4-based Amazon EC2 I8ge instances, achieving more than 2x performance with fewer nodes, lower cost, and zero code changes. Learn the migration approach, results, and lessons…",
+   "thumbnail": null
+  },
+  {
+   "title": "The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI",
+   "url": "https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/",
+   "published": "2026-12-07T15:55:42+00:00",
+   "summary": "Regulated industries in Türkiye must keep PII in-country, yet frontier AI models run only in nearby Regions. The Istanbul Bridge Pattern uses an AWS Local Zone as a PII firewall: it detects, tokenizes, and stores PII locally, sending only sanitized payloads to Amazon Bedrock in…",
+   "thumbnail": null
+  },
+  {
+   "title": "Retire your Kafka consumer loop with Amazon MSK and AWS Lambda",
+   "url": "https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/",
+   "published": "2026-12-07T14:43:57+00:00",
+   "summary": "Migrating a hand-built Kafka consumer loop to Amazon MSK and AWS Lambda moves polling, work claiming, retries, and dead-lettering from code you operate into configuration you set. This post shows which pieces become managed and which stay yours, plus three event source mapping…",
+   "thumbnail": null
+  },
+  {
    "title": "How Bee implemented Zero Operator Access for personal AI on AWS",
    "url": "https://aws.amazon.com/blogs/architecture/how-bee-implemented-zero-operator-access-for-personal-ai-on-aws/",
    "published": "2026-11-20T18:49:05+00:00",
@@ -106,41 +141,6 @@
    "url": "https://aws.amazon.com/blogs/architecture/transforming-fleet-analytics-for-novus-hi-tech-through-agentic-ai/",
    "published": "2026-11-09T20:34:35+00:00",
    "summary": "Learn how Novus Hi-Tech, with the AWS Prototyping and AI Customer Engineering (PACE) team, built FleetGPT, an agentic AI solution on Amazon Bedrock that turns fleet IoT data into real-time safety interventions through natural language querying, automated investigation, and…",
-   "thumbnail": null
-  },
-  {
-   "title": "How DeepL keeps closest-exit routing during maintenance with AWS Cloud WAN",
-   "url": "https://aws.amazon.com/blogs/architecture/how-deepl-keeps-closest-exit-routing-during-maintenance-with-aws-cloud-wan/",
-   "published": "2026-11-09T20:15:09+00:00",
-   "summary": "DeepL runs a multi-Region hybrid network across multiple AWS Regions and AWS Direct Connect locations. See how DeepL drains a single Direct Connect link for planned maintenance without packet loss or cross-Region rerouting, using AWS Cloud WAN and an on-premises AS_PATH prepend…",
-   "thumbnail": null
-  },
-  {
-   "title": "How OrderServ achieved up to 64% cost savings with multi-tenant ECS",
-   "url": "https://aws.amazon.com/blogs/architecture/how-orderserv-achieved-up-to-64-cost-savings-with-multi-tenant-ecs/",
-   "published": "2026-11-06T00:09:41+00:00",
-   "summary": "See how Cognizant and AWS Professional Services transformed the OrderServ food-ordering platform into a multi-tenant SaaS offering on shared Amazon ECS, cutting compute costs up to 64%, reducing scaling time from minutes to seconds, and lowering authentication costs by 80%.",
-   "thumbnail": null
-  },
-  {
-   "title": "How TUI scales threat modeling for 100+ teams with Amazon Bedrock",
-   "url": "https://aws.amazon.com/blogs/architecture/how-tui-scales-threat-modeling-for-100-teams-with-amazon-bedrock/",
-   "published": "2026-11-05T18:45:07+00:00",
-   "summary": "Learn how TUI, the world's leading tourism group, built an AI-powered threat modeling system on Amazon Bedrock and Amazon Bedrock AgentCore to scale security assessments across more than 100 product teams, cutting threat modeling time by up to 70% while applying security…",
-   "thumbnail": null
-  },
-  {
-   "title": "How to run a DR readiness engagement",
-   "url": "https://aws.amazon.com/blogs/architecture/how-to-run-a-dr-readiness-engagement/",
-   "published": "2026-11-02T17:26:49+00:00",
-   "summary": "This final post turns the DR framework into a repeatable engagement: a five-step sequence from kickoff and gap assessment through progressive validation to an updated recovery commitment, with a real before-and-after example and ways to compress the timeline from months to…",
-   "thumbnail": null
-  },
-  {
-   "title": "Validating your DR commitment: From controlled test to real-world readiness",
-   "url": "https://aws.amazon.com/blogs/architecture/validating-your-dr-commitment-from-controlled-test-to-real-world-readiness/",
-   "published": "2026-11-02T17:26:33+00:00",
-   "summary": "After you define your DR targets, testing tells you whether they hold. This post walks through a four-level progressive validation model (tabletop, planned failover, surprise drill, and game day) and shows how each level surfaces a different class of recovery gap that feeds back…",
    "thumbnail": null
   }
  ]

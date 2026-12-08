@@ -4,6 +4,104 @@
  "role": "launches",
  "items": [
   {
+   "title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
+   "published": "2026-12-07T22:21:00+00:00",
+   "summary": "Amazon Managed Streaming for Apache Kafka ( Amazon MSK ) now supports the DeleteRecords API on Express brokers. DeleteRecords API allows applications to delete records before a specified offset in a topic partition. This allows customers to reduce storage costs by removing data…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Direct Connect announces new location near Columbus, Ohio",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/",
+   "published": "2026-12-07T20:00:00+00:00",
+   "summary": "Today, AWS announced a new AWS Direct Connect location at the Edged data center near Columbus, Ohio. This is the second Direct Connect location in Ohio. From this location, you can establish private, direct network access to all public AWS Regions (except those in China), AWS…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Quick introduces usage datasets for organization-wide observability",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/",
+   "published": "2026-12-07T19:00:00+00:00",
+   "summary": "AWS Quick now provides usage datasets that help administrators monitor adoption and resource consumption across their organization. With usage datasets, administrators can understand who uses Quick, how usage compares across desktop and web, how agent hours are consumed by…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS HealthOmics now supports up to 60K run parameters",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference/",
+   "published": "2026-12-07T17:34:00+00:00",
+   "summary": "AWS HealthOmics now supports specifying run parameters by reference using a JSON file stored in Amazon S3, enabling you to start runs with up to 60,000 Amazon S3 URIs and 100 MiB in total. This lets you process large cohorts and population-scale studies in a single run, without…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS HealthOmics now supports runtime Nextflow configuration",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-runtime-nextflow-configuration/",
+   "published": "2026-12-07T17:30:00+00:00",
+   "summary": "AWS HealthOmics now supports Nextflow configuration for private workflows at run time, enabling you to customize settings such as task retry strategies, resource allocations, and process directives at run time. With runtime Nextflow configuration, you can iterate faster and…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS HealthOmics introduces custom S3 prefixes for run outputs",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-custom-output-prefixes/",
+   "published": "2026-12-07T17:00:00+00:00",
+   "summary": "Today, AWS HealthOmics adds custom output prefixes, giving you control over where run outputs land in Amazon S3. This simplifies integration of run outputs into downstream systems, eliminating the need to move files after a run completes. AWS HealthOmics is a HIPAA-eligible…",
+   "thumbnail": null
+  },
+  {
+   "title": "Introducing the new Amazon Bedrock console",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
+   "published": "2026-12-07T15:43:00+00:00",
+   "summary": "Today, Amazon Bedrock introduces a new console that helps you build, govern, and scale generative AI applications across your organization. Redesigned for the bedrock-runtime endpoint, the new console brings model discovery, testing, API access, and monitoring into one…",
+   "thumbnail": null
+  },
+  {
+   "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
+   "published": "2026-12-07T15:11:00+00:00",
+   "summary": "Today, Web Search on Amazon Bedrock is available on the bedrock-runtime endpoint for all OpenAI GPT frontier models supported on Bedrock. Web Search on Amazon Bedrock already works with the bedrock-mantle endpoint. You can now add web grounding to applications you run on…",
+   "thumbnail": null
+  },
+  {
+   "title": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/",
+   "published": "2026-12-07T14:35:00+00:00",
+   "summary": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. With durability, you can use ElastiCache for workloads that need microsecond read latency and can't tolerate data loss, while meeting the data residency…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Connect Customer now supports multilingual conversational analytics",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-multilingual-analytics/",
+   "published": "2026-12-07T08:00:00+00:00",
+   "summary": "Amazon Connect Customer now supports analytics for conversations in up to five different languages. The spoken language is automatically detected for each conversation turn, creating transcripts that follow language switches. Language-specific analytics, such as sentiment…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Connect Customer provides real-time conversational analytics for end-customer self-service experiences",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-real-time-analytics-self-service/",
+   "published": "2026-12-07T08:00:00+00:00",
+   "summary": "Amazon Connect Customer now provides real-time conversational analytics for end-customer self-service experiences. Analytics include customer sentiment throughout the call which helps identify opportunities to improve AI-driven experiences based on actual conversations…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS IoT Core now supports custom domain names for the AWS IoT credential provider",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-custom-domain-credentials/",
+   "published": "2026-12-07T08:00:00+00:00",
+   "summary": "AWS IoT Core now enables you to use configurable endpoints , including custom domain names, when your devices request temporary credentials from the AWS IoT credential provider to securely call other AWS services. Your devices can now use domains you own for both messaging and…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (New Zealand) region",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-new-zealand/",
+   "published": "2026-12-07T08:00:00+00:00",
+   "summary": "Amazon EC2 High Memory U7in-16TB instances (u7in-16tb.224xlarge) are now available in the AWS Asia Pacific (New Zealand) region. U7i instances are part of the AWS 7th generation and are powered by custom fourth generation Intel Xeon Scalable processors (Sapphire Rapids)…",
+   "thumbnail": null
+  },
+  {
+   "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
+   "published": "2026-12-07T08:00:00+00:00",
+   "summary": "Anthropic's Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference. Customers in Asia Pacific (Tokyo) and Asia Pacific (Osaka) can now use Claude Sonnet 5.5 while keeping inference processing within Japan. With the Japan geographic inference…",
+   "thumbnail": null
+  },
+  {
    "title": "AWS Interconnect - last mile is now generally available with Megaport",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
    "published": "2026-12-04T22:55:00+00:00",
@@ -88,10 +186,10 @@
    "thumbnail": null
   },
   {
-   "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
+   "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
    "published": "2026-12-02T08:00:00+00:00",
-   "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. Finding the root cause is only part of incident response. You still need to act on it safely. With…",
+   "summary": "Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This gives your email better inbox placement and deliverability that scales with your…",
    "thumbnail": null
   },
   {
@@ -102,115 +200,17 @@
    "thumbnail": null
   },
   {
+   "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
+   "published": "2026-12-02T08:00:00+00:00",
+   "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. Finding the root cause is only part of incident response. You still need to act on it safely. With…",
+   "thumbnail": null
+  },
+  {
    "title": "Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/",
    "published": "2026-12-02T08:00:00+00:00",
    "summary": "Amazon Aurora PostgreSQL integration with Amazon S3 Tables is now available in preview. The integration is fully managed and continuously replicates operational data from Aurora PostgreSQL into S3 Tables as Apache Iceberg tables within minutes. You simply select an Aurora…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
-   "published": "2026-12-02T08:00:00+00:00",
-   "summary": "AWS AI Factories now offer Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers. With…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
-   "published": "2026-12-02T08:00:00+00:00",
-   "summary": "Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This gives your email better inbox placement and deliverability that scales with your…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
-   "published": "2026-12-01T17:00:00+00:00",
-   "summary": "Today, the managed agent harness in AgentCore supports Ergo from Amazon, on Bedrock. Ergo is a fast, cost effective open weight reasoning model built for software engineering and agentic work. Developers can set amazon.ergo-1.0 as a harness default or switch to it for a single…",
-   "thumbnail": null
-  },
-  {
-   "title": "Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/",
-   "published": "2026-12-01T16:11:00+00:00",
-   "summary": "Today, AWS announces the general availability of AWS Assurance, an AI-powered compliance service that removes the manual toil of evidence collection and helps governance, risk, and compliance (GRC) teams stay audit-ready. AWS Assurance continuously discovers resources across…",
-   "thumbnail": null
-  },
-  {
-   "title": "Introducing AWS Continuum for software supply chain (Preview)",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
-   "published": "2026-12-01T16:00:00+00:00",
-   "summary": "Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public…",
-   "thumbnail": null
-  },
-  {
-   "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
-   "published": "2026-12-01T16:00:00+00:00",
-   "summary": "Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
-   "published": "2026-12-01T16:00:00+00:00",
-   "summary": "Today at AWS re:Invent, AWS announced new cost visibility capabilities for Amazon Bedrock AgentCore, helping organizations monitor, allocate, and optimize AI agent spending at scale. Unlike traditional applications, AI agents dynamically select models, invoke tools, and execute…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
-   "published": "2026-12-01T16:00:00+00:00",
-   "summary": "Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Agent Registry now includes fleet view for centralized agent governance",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
-   "published": "2026-12-01T16:00:00+00:00",
-   "summary": "AWS Agent Registry now includes new capabilities for fleet view, which gives platform administrators one view of every agent running across their AWS organization, with risk signals, one-click quarantine and discovery policies. Registry already finds agents automatically on…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Bedrock AgentCore runtime now supports Strands Box",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
-   "published": "2026-12-01T16:00:00+00:00",
-   "summary": "Today, Amazon Bedrock AgentCore runtime announces support for Strands Box, the open source sandbox that confines AI agents and governs their actions with policies written in Dogwood, an open source policy language for agents. Until now, running Strands Box in the cloud meant…",
-   "thumbnail": null
-  },
-  {
-   "title": "Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol & GPT-6 Luna from OpenAI are now available on Amazon Bedrock",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/",
-   "published": "2026-12-01T16:00:00+00:00",
-   "summary": "Starting today, eligible customers can access Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol and Daybreak Blue: GPT-6 Luna from OpenAI on Amazon Bedrock. All three models are part of Daybreak, the cyber defense initiative from OpenAI that gives defenders governed access…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/",
-   "published": "2026-12-01T16:00:00+00:00",
-   "summary": "Today, AWS announces third-party guardrails for Amazon Bedrock AgentCore, a new capability in AgentCore policy, in general availability. It lets organizations building AI agents apply security checks from providers they already use. AgentCore then makes consistent allow or deny…",
-   "thumbnail": null
-  },
-  {
-   "title": "Service-affiliated operating mode is now generally available for AWS Private CA",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-service-affiliated-mode/",
-   "published": "2026-12-01T15:00:00+00:00",
-   "summary": "AWS Private Certificate Authority (AWS Private CA) announces the general availability of a service-affiliated operating mode for certificate authorities (CAs). A service-affiliated CA is a private CA in your account that only a single AWS service can request certificates from…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Athena powered by DuckDB, now available in preview",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb",
-   "published": "2026-12-01T14:59:00+00:00",
-   "summary": "Amazon Athena powered by DuckDB, now in preview, brings the speed and simplicity of DuckDB, the open-source analytical database, to Athena’s serverless, fully managed query service. Queries now run up to 2x faster and cost up to 50% less on large datasets compared to Athena…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Redshift Serverless now lets you run SQL within seconds with no setup",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/",
-   "published": "2026-12-01T14:00:00+00:00",
-   "summary": "Amazon Redshift now offers a new Amazon Redshift Serverless express configuration experience that lets you start running SQL on your data in about 2 seconds, with no compute or networking setup required. Through a service-managed regional endpoint, you can query data registered…",
    "thumbnail": null
   }
  ]
