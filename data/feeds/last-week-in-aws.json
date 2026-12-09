@@ -4,6 +4,13 @@
  "role": "river",
  "items": [
   {
+   "title": "A re:Invent Wrapup",
+   "url": "https://www.lastweekinaws.com/blog/a-reinvent-wrapup/",
+   "published": "2026-12-07T15:15:00+00:00",
+   "summary": "",
+   "thumbnail": null
+  },
+  {
    "title": "Infinidash: AWS’s New Observability Play Has Great Bones and a Terrible Bedside Manner",
    "url": "https://www.lastweekinaws.com/blog/cloudwatch-omni-infinidash-review/",
    "published": "2026-09-24T18:08:42+00:00",
@@ -78,13 +85,6 @@
    "url": "https://www.lastweekinaws.com/blog/amazon-promotes-malphas-to-senior-vice-president-of-bad-decisions-unveils-17th-leadership-principle/",
    "published": "2025-07-30T19:07:08+00:00",
    "summary": "Amazon Web Services (AWS) today announced the promotion of Malphas to Senior Vice President of Bad Decisions, effective immediately. In this expanded role, Malphas will oversee the company’s strategic initiatives in byzantine pricing models, confusing product nomenclature, and…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Q: Now with Helpful AI-Powered Self-Destruct Capabilities",
-   "url": "https://www.lastweekinaws.com/blog/amazon-q-now-with-helpful-ai-powered-self-destruct-capabilities/",
-   "published": "2025-07-23T17:35:00+00:00",
-   "summary": "Today 404Media released a truly stunning report that almost beggars belief.",
    "thumbnail": null
   }
  ]

@@ -4,6 +4,90 @@
  "role": "launches",
  "items": [
   {
+   "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
+   "published": "2026-12-08T23:30:00+00:00",
+   "summary": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the Oracle October 2026 Release Update (RU) for Oracle Database versions 19c, 21c, and 26ai, and the corresponding Supplemental Patch Bundle (SPB) for Oracle Database versions 19c and 26ai. We recommend…",
+   "thumbnail": null
+  },
+  {
+   "title": "Account Resolution Center is now available in AWS Support",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/account-resolution-center/",
+   "published": "2026-12-08T23:00:00+00:00",
+   "summary": "AWS announces Account Resolution Center, a guided, self-service experience in AWS Support Center. Previously, customers with restricted account access completed verification or recovery through separate tools and communications, often contacting multiple AWS teams without a…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon S3 Tables now support up to 100,000 tables per table bucket",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/",
+   "published": "2026-12-08T23:00:00+00:00",
+   "summary": "Amazon S3 Tables now support up to 100,000 tables per table bucket, an increase from 10,000. Combined with the quota of 100 table buckets per AWS Region, you can now create up to 10 million tables per Region in an AWS account. The higher quota applies by default to all accounts…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Aurora DSQL previews always-online upgrade to MVR 2026.1",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview/",
+   "published": "2026-12-08T22:43:00+00:00",
+   "summary": "Amazon Aurora DSQL now offers a preview of Major Version Release 2026.1 (MVR.2026.1), a new Aurora DSQL major version that features PostgreSQL 18. This preview also introduces always-online major version upgrades, which move a cluster to a new major version release while it…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Connect Customer supports information extraction for customer emails",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/",
+   "published": "2026-12-08T20:15:00+00:00",
+   "summary": "Amazon Connect Customer automatically extracts key details from customer emails and their attachments so you can prioritize urgent requests, route emails to the right team, and resolve customer issues faster. The new Information Extraction flow block identifies the customer's…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon RDS for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds/",
+   "published": "2026-12-08T17:00:00+00:00",
+   "summary": "Amazon Relational Database Service (RDS) for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202. For more details, refer to the Amazon RDS for MySQL release notes . Amazon RDS Extended Support provides up to three additional…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Aurora now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/",
+   "published": "2026-12-08T17:00:00+00:00",
+   "summary": "Starting today, Amazon Aurora PostgreSQL-Compatible Edition 19.0 is available in the Amazon RDS Database Preview Environment , allowing you to evaluate PostgreSQL 19.0 on Amazon Aurora PostgreSQL-Compatible Edition. This preview supports the open-source pg_textsearch extension…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Direct Connect announces 100G expansion near Paris, France",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-digitalrealty-paris",
+   "published": "2026-12-08T17:00:00+00:00",
+   "summary": "Today, AWS announced the expansion of 10 Gbps and 100 Gbps dedicated connections with MACsec encryption capabilities at the existing AWS Direct Connect location in the Digital Realty PAR7 data center near Paris, France. You can now establish private, direct network access to all…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Organizations introduces one-time passcode verification for accepting account invitations",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification/",
+   "published": "2026-12-08T08:00:00+00:00",
+   "summary": "AWS Organizations now supports one-time passcode (OTP) verification for accepting account invitations. With OTP verification, an account joins an organization only after someone with access to the account's primary email address approves the invitation. This helps protect your…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS HealthOmics now supports flexible accelerator selection",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-flexible-accelerator-selection/",
+   "published": "2026-12-08T08:00:00+00:00",
+   "summary": "AWS HealthOmics private workflows now support flexible accelerator selection, allowing you to specify multiple accelerator types and a range of resource requirements for a task, rather than a single accelerator type and size. This allows HealthOmics to search a broader set of…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
+   "published": "2026-12-08T08:00:00+00:00",
+   "summary": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API. With these controls, your identity provider (IdP) can control which IAM roles a federated principal can assume, and set the name and…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon S3 Tables now support CloudWatch metrics for table replication",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-cloudwatch-metrics/",
+   "published": "2026-12-08T08:00:00+00:00",
+   "summary": "Amazon S3 Tables now support Amazon CloudWatch metrics for table replication, so you can track how up to date each replica table is, with metrics updated every minute. With Amazon S3 Tables replication metrics, you can now track replication latency, table updates pending…",
+   "thumbnail": null
+  },
+  {
    "title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
    "published": "2026-12-07T22:21:00+00:00",
@@ -74,10 +158,24 @@
    "thumbnail": null
   },
   {
+   "title": "AWS Free Tier adds new ways to earn credits with AWS Amplify and Amazon DynamoDB",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/free-tier-credits-amplify-dynamodb/",
+   "published": "2026-12-07T08:00:00+00:00",
+   "summary": "New AWS customers can now earn AWS Free Tier credits with two new activities: deploying a full-stack web app with AWS Amplify and creating a table with Amazon DynamoDB. Each activity guides you step by step from the AWS Console Home so you can get hands-on with AWS services…",
+   "thumbnail": null
+  },
+  {
    "title": "Amazon Connect Customer provides real-time conversational analytics for end-customer self-service experiences",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-real-time-analytics-self-service/",
    "published": "2026-12-07T08:00:00+00:00",
    "summary": "Amazon Connect Customer now provides real-time conversational analytics for end-customer self-service experiences. Analytics include customer sentiment throughout the call which helps identify opportunities to improve AI-driven experiences based on actual conversations…",
+   "thumbnail": null
+  },
+  {
+   "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
+   "published": "2026-12-07T08:00:00+00:00",
+   "summary": "Anthropic's Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference. Customers in Asia Pacific (Tokyo) and Asia Pacific (Osaka) can now use Claude Sonnet 5.5 while keeping inference processing within Japan. With the Japan geographic inference…",
    "thumbnail": null
   },
   {
@@ -92,13 +190,6 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-new-zealand/",
    "published": "2026-12-07T08:00:00+00:00",
    "summary": "Amazon EC2 High Memory U7in-16TB instances (u7in-16tb.224xlarge) are now available in the AWS Asia Pacific (New Zealand) region. U7i instances are part of the AWS 7th generation and are powered by custom fourth generation Intel Xeon Scalable processors (Sapphire Rapids)…",
-   "thumbnail": null
-  },
-  {
-   "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
-   "published": "2026-12-07T08:00:00+00:00",
-   "summary": "Anthropic's Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference. Customers in Asia Pacific (Tokyo) and Asia Pacific (Osaka) can now use Claude Sonnet 5.5 while keeping inference processing within Japan. With the Japan geographic inference…",
    "thumbnail": null
   },
   {
@@ -120,97 +211,6 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/",
    "published": "2026-12-02T20:00:00+00:00",
    "summary": "AWS Cloud WAN now supports Policy Dry Run. You can preview the impact of a core network policy change before it goes live. As global networks grow across Regions, segments, and hybrid connections, one policy update can affect connectivity everywhere. Dry Run lets you validate…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Ops Agent code change risk analysis is now generally available",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
-   "published": "2026-12-02T16:00:00+00:00",
-   "summary": "AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and application topology that AWS Ops Agent learns from your connected repositories and…",
-   "thumbnail": null
-  },
-  {
-   "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
-   "published": "2026-12-02T16:00:00+00:00",
-   "summary": "Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them. With branching, every developer, agent, and pull request can get its own…",
-   "thumbnail": null
-  },
-  {
-   "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-aws-ops-agent-for-networking-preview/",
-   "published": "2026-12-02T15:00:00+00:00",
-   "summary": "Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve network resiliency across all your accounts and Regions. It gives you accurate…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/",
-   "published": "2026-12-02T08:24:00+00:00",
-   "summary": "AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions and runs recurring cost reports for FinOps and finance teams. You can now set up one agent for your whole AWS Organization from your management account or a delegated administrator account. It…",
-   "thumbnail": null
-  },
-  {
-   "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
-   "published": "2026-12-02T08:00:00+00:00",
-   "summary": "Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clusters. With database…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
-   "published": "2026-12-02T08:00:00+00:00",
-   "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, and improvements, without separate tools or setup. For networking (preview), AWS…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Ops Agent integrates with Well-Architected optimization",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
-   "published": "2026-12-02T08:00:00+00:00",
-   "summary": "AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance. It prioritizes recommendations based on your business goals, impact, and effort…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Ops Agent adds constellations for cross-team incident response",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/",
-   "published": "2026-12-02T08:00:00+00:00",
-   "summary": "AWS Ops Agent (formerly known as AWS DevOps Agent) now supports constellations for cross-team incident management. With constellations, AWS Ops Agent coordinates investigations across your teams and applications. It learns relationships between team-specific Agent Spaces and…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS CodeDeploy agent now supports macOS",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-codedeploy-agent-now-supports-macos/",
-   "published": "2026-12-02T08:00:00+00:00",
-   "summary": "AWS CodeDeploy now supports macOS in CodeDeploy agent version 2.1.2 and later, extending deployment capabilities beyond Linux and Windows. CodeDeploy is a fully managed deployment service that automates software deployments to a variety of compute services: Amazon EC2…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
-   "published": "2026-12-02T08:00:00+00:00",
-   "summary": "Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This gives your email better inbox placement and deliverability that scales with your…",
-   "thumbnail": null
-  },
-  {
-   "title": "Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/",
-   "published": "2026-12-02T08:00:00+00:00",
-   "summary": "Today, AWS announces the preview of data groups for Amazon Aurora PostgreSQL, giving multi-tenant application developers control over individual tenants' data within a shared Aurora cluster. Data groups make multi-tenant architectures easier to manage and more cost-efficient to…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
-   "published": "2026-12-02T08:00:00+00:00",
-   "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. Finding the root cause is only part of incident response. You still need to act on it safely. With…",
-   "thumbnail": null
-  },
-  {
-   "title": "Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/",
-   "published": "2026-12-02T08:00:00+00:00",
-   "summary": "Amazon Aurora PostgreSQL integration with Amazon S3 Tables is now available in preview. The integration is fully managed and continuously replicates operational data from Aurora PostgreSQL into S3 Tables as Apache Iceberg tables within minutes. You simply select an Aurora…",
    "thumbnail": null
   }
  ]

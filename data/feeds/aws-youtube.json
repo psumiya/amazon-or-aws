@@ -4,6 +4,13 @@
  "role": "videos",
  "items": [
   {
+   "title": "How can I be notified when my ACM imported certificates are near expiration?",
+   "url": "https://www.youtube.com/watch?v=wEzM2lfJE40",
+   "published": "2026-12-08T19:00:12+00:00",
+   "summary": "Need a heads-up before your imported ACM certificates expire? Herani shows four ways to get notified: an EventBridge rule for the ACM expiration event, a custom EventBridge rule, the AWS Config managed rule, and a CloudWatch alarm. 0:00 Introduction 0:36 Four ways to get…",
+   "thumbnail": "https://i4.ytimg.com/vi/wEzM2lfJE40/hqdefault.jpg"
+  },
+  {
    "title": "A Year of AI: The Ideas Shaping What Comes Next | Amazon Web Services",
    "url": "https://www.youtube.com/watch?v=mCsCsnFgsSc",
    "published": "2026-12-07T22:46:22+00:00",
@@ -100,13 +107,6 @@
    "published": "2026-12-01T17:49:54+00:00",
    "summary": "Introducing Amazon EC2 P7-VeraRubin UltraServers and and Amazon EC2 P7-Rubin instances: NVIDIA's Rubin GPUs with the security and reliability that AWS is trusted for. When deployed as standalone UltraServers, P7-VeraRubin UltraServers are ideal for serving…",
    "thumbnail": "https://i4.ytimg.com/vi/sl_TER_HIio/hqdefault.jpg"
-  },
-  {
-   "title": "Announcing AWS Trainium3SR: Purpose-built system for LLM inference decode",
-   "url": "https://www.youtube.com/watch?v=KyLTb1H4Fwk",
-   "published": "2026-12-01T17:47:45+00:00",
-   "summary": "Coming soon: AWS Trainium3SR, a purpose-built system for decode. Decode is the step where an LLM generates its response, token by token. AWS Trainium3SR system speeds up that step for faster LLM inference. It pairs with AWS Trainium3, which handles prefill, so each stage runs on…",
-   "thumbnail": "https://i4.ytimg.com/vi/KyLTb1H4Fwk/hqdefault.jpg"
   }
  ]
 }
