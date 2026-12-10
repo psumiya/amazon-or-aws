@@ -4,6 +4,55 @@
  "role": "launches",
  "items": [
   {
+   "title": "You can now talk with AWS Quick (Preview)",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/",
+   "published": "2026-12-09T18:44:00+00:00",
+   "summary": "You can now have a spoken conversation with AWS Quick about your calendar, email, and messages on desktop and mobile, in preview. This update is built for moments when you need answers and typing isn’t practical, like when you’re between meetings or away from your desk. For…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
+   "published": "2026-12-09T18:06:00+00:00",
+   "summary": "Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated permissions and define data permissions once, and Amazon Redshift automatically…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Transform now validates modernized .NET applications (Preview)",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation",
+   "published": "2026-12-09T17:00:00+00:00",
+   "summary": "Today, AWS announced the preview of validation capabilities for .NET modernization in AWS Transform . AWS Transform now checks that a transformed application behaves like the original by running three types of validation: code completeness validation, UI validation, and…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/",
+   "published": "2026-12-09T08:00:00+00:00",
+   "summary": "The AWS Workload Credentials Provider now supports Region failover, improving availability for applications that use AWS Secrets Manager during Regional disruptions or throttling. If your primary Region becomes unavailable, the provider automatically retrieves secrets from a…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Direct Connect announces maintenance signaling BGP communities",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
+   "published": "2026-12-09T08:00:00+00:00",
+   "summary": "AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepended the AS path before maintenance, but this wasn't always sufficient to shift…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon RDS for SQL Server supports BYOM major version upgrade and Developer Edition snapshot restore",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/",
+   "published": "2026-12-09T08:00:00+00:00",
+   "summary": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports major version upgrades for Bring Your Own Media (BYOM) instances. You can also now restore snapshots from License Included instances to Developer Edition, and from Developer Edition instances to BYOM…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon EKS Cluster Insights now provides CA rotation worker node status",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/",
+   "published": "2026-12-09T08:00:00+00:00",
+   "summary": "Amazon Elastic Kubernetes Service (Amazon EKS) now includes a cluster insight that shows whether your worker nodes are ready for a certificate authority (CA) rotation. Cluster Insights automatically scans your Amazon EKS clusters for issues that can affect operations and…",
+   "thumbnail": null
+  },
+  {
    "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
    "published": "2026-12-08T23:30:00+00:00",
@@ -29,6 +78,13 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview/",
    "published": "2026-12-08T22:43:00+00:00",
    "summary": "Amazon Aurora DSQL now offers a preview of Major Version Release 2026.1 (MVR.2026.1), a new Aurora DSQL major version that features PostgreSQL 18. This preview also introduces always-online major version upgrades, which move a cluster to a new major version release while it…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon ECS now provides Quick Search in the AWS Management Console",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ecs-console-quick-search/",
+   "published": "2026-12-08T21:40:00+00:00",
+   "summary": "Amazon Elastic Container Service (Amazon ECS) now provides Quick Search in the AWS Management Console, a single entry point to find any Amazon ECS resource by its ID, ARN, or name. With this launch, customers can paste an identifier from an alarm, log line, or stack output and…",
    "thumbnail": null
   },
   {
@@ -155,62 +211,6 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-multilingual-analytics/",
    "published": "2026-12-07T08:00:00+00:00",
    "summary": "Amazon Connect Customer now supports analytics for conversations in up to five different languages. The spoken language is automatically detected for each conversation turn, creating transcripts that follow language switches. Language-specific analytics, such as sentiment…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Free Tier adds new ways to earn credits with AWS Amplify and Amazon DynamoDB",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/free-tier-credits-amplify-dynamodb/",
-   "published": "2026-12-07T08:00:00+00:00",
-   "summary": "New AWS customers can now earn AWS Free Tier credits with two new activities: deploying a full-stack web app with AWS Amplify and creating a table with Amazon DynamoDB. Each activity guides you step by step from the AWS Console Home so you can get hands-on with AWS services…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Connect Customer provides real-time conversational analytics for end-customer self-service experiences",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-real-time-analytics-self-service/",
-   "published": "2026-12-07T08:00:00+00:00",
-   "summary": "Amazon Connect Customer now provides real-time conversational analytics for end-customer self-service experiences. Analytics include customer sentiment throughout the call which helps identify opportunities to improve AI-driven experiences based on actual conversations…",
-   "thumbnail": null
-  },
-  {
-   "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
-   "published": "2026-12-07T08:00:00+00:00",
-   "summary": "Anthropic's Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference. Customers in Asia Pacific (Tokyo) and Asia Pacific (Osaka) can now use Claude Sonnet 5.5 while keeping inference processing within Japan. With the Japan geographic inference…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS IoT Core now supports custom domain names for the AWS IoT credential provider",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-custom-domain-credentials/",
-   "published": "2026-12-07T08:00:00+00:00",
-   "summary": "AWS IoT Core now enables you to use configurable endpoints , including custom domain names, when your devices request temporary credentials from the AWS IoT credential provider to securely call other AWS services. Your devices can now use domains you own for both messaging and…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (New Zealand) region",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-new-zealand/",
-   "published": "2026-12-07T08:00:00+00:00",
-   "summary": "Amazon EC2 High Memory U7in-16TB instances (u7in-16tb.224xlarge) are now available in the AWS Asia Pacific (New Zealand) region. U7i instances are part of the AWS 7th generation and are powered by custom fourth generation Intel Xeon Scalable processors (Sapphire Rapids)…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Interconnect - last mile is now generally available with Megaport",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
-   "published": "2026-12-04T22:55:00+00:00",
-   "summary": "Today, AWS announced the general availability of AWS Interconnect - last mile with Megaport. You can now connect your data center, branch office, or colocation facility to AWS through Megaport's network of more than 1,200 enabled data centers across 31 countries. AWS…",
-   "thumbnail": null
-  },
-  {
-   "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
-   "published": "2026-12-04T21:43:00+00:00",
-   "summary": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games, creating videos, and designing 3D and mechanical models. Customers using GLM 5.4 on Amazon Bedrock get Z.ai's latest flagship model…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Cloud WAN now supports Policy Dry Run",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/",
-   "published": "2026-12-02T20:00:00+00:00",
-   "summary": "AWS Cloud WAN now supports Policy Dry Run. You can preview the impact of a core network policy change before it goes live. As global networks grow across Regions, segments, and hybrid connections, one policy update can affect connectivity everywhere. Dry Run lets you validate…",
    "thumbnail": null
   }
  ]

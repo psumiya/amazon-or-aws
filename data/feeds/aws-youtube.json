@@ -4,6 +4,13 @@
  "role": "videos",
  "items": [
   {
+   "title": "How do I use Account Resolution Center when my AWS account is restricted?",
+   "url": "https://www.youtube.com/shorts/LSXqbrFeH7E",
+   "published": "2026-12-09T02:30:36+00:00",
+   "summary": "Account Resolution Center in AWS Support Center shows you why your AWS account is restricted, what to do, and how far along you are, in one place. See how to verify your identity, and how to recover your account after unauthorized access. 📖 Learn more…",
+   "thumbnail": "https://i1.ytimg.com/vi/LSXqbrFeH7E/hqdefault.jpg"
+  },
+  {
    "title": "How can I be notified when my ACM imported certificates are near expiration?",
    "url": "https://www.youtube.com/watch?v=wEzM2lfJE40",
    "published": "2026-12-08T19:00:12+00:00",
@@ -100,13 +107,6 @@
    "published": "2026-12-01T20:24:18+00:00",
    "summary": "Your agent works, but it runs on a short leash, with a person approving every action. Each tool call it makes can be valid on its own, but in a sequence nobody anticipated, those calls can still break your rules. AWS Greenlight is a new automated reasoning service that keeps AI…",
    "thumbnail": "https://i3.ytimg.com/vi/nbVJU3Egxbc/hqdefault.jpg"
-  },
-  {
-   "title": "Introducing Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances",
-   "url": "https://www.youtube.com/watch?v=sl_TER_HIio",
-   "published": "2026-12-01T17:49:54+00:00",
-   "summary": "Introducing Amazon EC2 P7-VeraRubin UltraServers and and Amazon EC2 P7-Rubin instances: NVIDIA's Rubin GPUs with the security and reliability that AWS is trusted for. When deployed as standalone UltraServers, P7-VeraRubin UltraServers are ideal for serving…",
-   "thumbnail": "https://i4.ytimg.com/vi/sl_TER_HIio/hqdefault.jpg"
   }
  ]
 }
