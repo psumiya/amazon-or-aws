@@ -4,6 +4,20 @@
  "role": "videos",
  "items": [
   {
+   "title": "Why can't I connect to my Amazon EKS cluster?",
+   "url": "https://www.youtube.com/watch?v=9gB-4dtQiXU",
+   "published": "2026-12-10T19:00:12+00:00",
+   "summary": "Can't connect to your Amazon EKS cluster? Harish walks through the two most common causes: a missing or misconfigured kubeconfig file, and an API server endpoint you can't reach. 0:00 Introduction 0:35 Check your kubectl version 1:06 Set up your kubeconfig file 2:42 Fix…",
+   "thumbnail": "https://i2.ytimg.com/vi/9gB-4dtQiXU/hqdefault.jpg"
+  },
+  {
+   "title": "See how agent swarms built AI-native sheets and slides in AWS Quick",
+   "url": "https://www.youtube.com/watch?v=ZvleA7rUqzs",
+   "published": "2026-12-10T18:22:04+00:00",
+   "summary": "AWS Quick is the AI workspace built only for work, where teams and agents get work done together. In this session, get a first look at Quick Sheets and Quick Slides, coming in early 2027. In the second half, the engineers behind these products walk through how the AWS Quick team…",
+   "thumbnail": "https://i3.ytimg.com/vi/ZvleA7rUqzs/hqdefault.jpg"
+  },
+  {
    "title": "How do I use Account Resolution Center when my AWS account is restricted?",
    "url": "https://www.youtube.com/shorts/LSXqbrFeH7E",
    "published": "2026-12-09T02:30:36+00:00",
@@ -93,20 +107,6 @@
    "published": "2026-12-01T20:27:08+00:00",
    "summary": "Build your next idea faster, implement a ray tracer from a detailed specification using only Python’s standard library. The program fits in a single Python file and renders a scene based on camera, lighting, and geometry instructions. This demo highlights Amazon Ergo’s ability…",
    "thumbnail": "https://i2.ytimg.com/vi/9LalJIkSiC4/hqdefault.jpg"
-  },
-  {
-   "title": "Amazon Athena, now powered by DuckDB",
-   "url": "https://www.youtube.com/watch?v=y4364hkJLz4",
-   "published": "2026-12-01T20:26:05+00:00",
-   "summary": "Amazon Athena is now powered by DuckDB, available in preview. Run queries up to 2x faster and query large datasets for up to 50% less. Write DuckDB SQL on your laptop, then run the same queries on Athena to scale, with no changes and no infrastructure to manage. Athena returns…",
-   "thumbnail": "https://i2.ytimg.com/vi/y4364hkJLz4/hqdefault.jpg"
-  },
-  {
-   "title": "AWS Greenlight - Trust agents for your most complex tasks",
-   "url": "https://www.youtube.com/watch?v=nbVJU3Egxbc",
-   "published": "2026-12-01T20:24:18+00:00",
-   "summary": "Your agent works, but it runs on a short leash, with a person approving every action. Each tool call it makes can be valid on its own, but in a sequence nobody anticipated, those calls can still break your rules. AWS Greenlight is a new automated reasoning service that keeps AI…",
-   "thumbnail": "https://i3.ytimg.com/vi/nbVJU3Egxbc/hqdefault.jpg"
   }
  ]
 }

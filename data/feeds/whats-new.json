@@ -4,6 +4,83 @@
  "role": "launches",
  "items": [
   {
+   "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
+   "published": "2026-12-10T21:22:00+00:00",
+   "summary": "Amazon OpenSearch Service managed domains now support intelligent ingestion for structured data in Amazon S3. Intelligent ingestion is a native capability that makes data searchable in your domain without building or running an ingestion pipeline. In the AWS Management Console…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Quick is now available in the South America (São Paulo) Region",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/",
+   "published": "2026-12-10T19:57:00+00:00",
+   "summary": "You can now use AWS Quick in the South America (São Paulo) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. Ask questions across your business data and connected apps, then turn the answers into…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Quick is now available in the Asia Pacific (Mumbai) Region",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/",
+   "published": "2026-12-10T19:52:00+00:00",
+   "summary": "You can now use AWS Quick in the Asia Pacific (Mumbai) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. Ask questions across your business data and connected apps, then turn the answers into…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Quick is now available in the Europe (Paris) Region",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region/",
+   "published": "2026-12-10T19:46:00+00:00",
+   "summary": "You can now use AWS Quick in the Europe (Paris) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. Ask questions across your business data and connected apps, then turn the answers into documents…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Advanced Rust Driver Wrapper is generally available",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
+   "published": "2026-12-10T19:00:00+00:00",
+   "summary": "The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database driver reduces RDS Blue/Green switchover, Aurora Global database switchover and…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/",
+   "published": "2026-12-10T17:07:00+00:00",
+   "summary": "Today we are announcing the release of NeptuneMemory, an open source, graph-based memory system that gives AI agents long-term memory across sessions, teams, and projects. Most agents start every session from nothing. They repeat mistakes, lose the reasons behind decisions, and…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
+   "published": "2026-12-10T08:00:00+00:00",
+   "summary": "Amazon Simple Email Service (Amazon SES) today announces Autonomous Replies, a new capability that enables businesses to transform email communications into intelligent, two-way conversations powered by their AI agents. Businesses can turn order confirmations, appointment…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Aurora DSQL now supports point-in-time recovery",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/",
+   "published": "2026-12-10T08:00:00+00:00",
+   "summary": "Amazon Aurora DSQL is a serverless, distributed SQL database built for the highest levels of availability and virtually unlimited scale. With point-in-time recovery (PITR), you can now restore your Aurora DSQL cluster to any nanosecond within a configurable retention window of…",
+   "thumbnail": null
+  },
+  {
+   "title": "Route 53 Resolver endpoints is now available on Second Generation Outpost",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
+   "published": "2026-12-10T08:00:00+00:00",
+   "summary": "Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs locally on the Outpost. You can create inbound and outbound IPv4 Resolver…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
+   "published": "2026-12-10T08:00:00+00:00",
+   "summary": "AWS Marketplace now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace, applicable Colombia VAT is calculated at the time of purchase and included on the…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon CloudFront VPC origins now support NLBs with TLS listeners",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-cloudfront-vpc-origins-nlb-tls/",
+   "published": "2026-12-10T05:30:00+00:00",
+   "summary": "Amazon CloudFront now supports Network Load Balancers (NLBs) with TLS listeners as Amazon Virtual Private Cloud (Amazon VPC) origins. You can keep TLS-terminating NLBs in private subnets and connect them to CloudFront without exposing them to the internet. This extends VPC…",
+   "thumbnail": null
+  },
+  {
    "title": "You can now talk with AWS Quick (Preview)",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/",
    "published": "2026-12-09T18:44:00+00:00",
@@ -32,13 +109,6 @@
    "thumbnail": null
   },
   {
-   "title": "AWS Direct Connect announces maintenance signaling BGP communities",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
-   "published": "2026-12-09T08:00:00+00:00",
-   "summary": "AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepended the AS path before maintenance, but this wasn't always sufficient to shift…",
-   "thumbnail": null
-  },
-  {
    "title": "Amazon RDS for SQL Server supports BYOM major version upgrade and Developer Edition snapshot restore",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/",
    "published": "2026-12-09T08:00:00+00:00",
@@ -50,6 +120,13 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/",
    "published": "2026-12-09T08:00:00+00:00",
    "summary": "Amazon Elastic Kubernetes Service (Amazon EKS) now includes a cluster insight that shows whether your worker nodes are ready for a certificate authority (CA) rotation. Cluster Insights automatically scans your Amazon EKS clusters for issues that can affect operations and…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Direct Connect announces maintenance signaling BGP communities",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
+   "published": "2026-12-09T08:00:00+00:00",
+   "summary": "AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepended the AS path before maintenance, but this wasn't always sufficient to shift…",
    "thumbnail": null
   },
   {
@@ -134,83 +211,6 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
    "published": "2026-12-08T08:00:00+00:00",
    "summary": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API. With these controls, your identity provider (IdP) can control which IAM roles a federated principal can assume, and set the name and…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon S3 Tables now support CloudWatch metrics for table replication",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-cloudwatch-metrics/",
-   "published": "2026-12-08T08:00:00+00:00",
-   "summary": "Amazon S3 Tables now support Amazon CloudWatch metrics for table replication, so you can track how up to date each replica table is, with metrics updated every minute. With Amazon S3 Tables replication metrics, you can now track replication latency, table updates pending…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
-   "published": "2026-12-07T22:21:00+00:00",
-   "summary": "Amazon Managed Streaming for Apache Kafka ( Amazon MSK ) now supports the DeleteRecords API on Express brokers. DeleteRecords API allows applications to delete records before a specified offset in a topic partition. This allows customers to reduce storage costs by removing data…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Direct Connect announces new location near Columbus, Ohio",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/",
-   "published": "2026-12-07T20:00:00+00:00",
-   "summary": "Today, AWS announced a new AWS Direct Connect location at the Edged data center near Columbus, Ohio. This is the second Direct Connect location in Ohio. From this location, you can establish private, direct network access to all public AWS Regions (except those in China), AWS…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Quick introduces usage datasets for organization-wide observability",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/",
-   "published": "2026-12-07T19:00:00+00:00",
-   "summary": "AWS Quick now provides usage datasets that help administrators monitor adoption and resource consumption across their organization. With usage datasets, administrators can understand who uses Quick, how usage compares across desktop and web, how agent hours are consumed by…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS HealthOmics now supports up to 60K run parameters",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference/",
-   "published": "2026-12-07T17:34:00+00:00",
-   "summary": "AWS HealthOmics now supports specifying run parameters by reference using a JSON file stored in Amazon S3, enabling you to start runs with up to 60,000 Amazon S3 URIs and 100 MiB in total. This lets you process large cohorts and population-scale studies in a single run, without…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS HealthOmics now supports runtime Nextflow configuration",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-runtime-nextflow-configuration/",
-   "published": "2026-12-07T17:30:00+00:00",
-   "summary": "AWS HealthOmics now supports Nextflow configuration for private workflows at run time, enabling you to customize settings such as task retry strategies, resource allocations, and process directives at run time. With runtime Nextflow configuration, you can iterate faster and…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS HealthOmics introduces custom S3 prefixes for run outputs",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-custom-output-prefixes/",
-   "published": "2026-12-07T17:00:00+00:00",
-   "summary": "Today, AWS HealthOmics adds custom output prefixes, giving you control over where run outputs land in Amazon S3. This simplifies integration of run outputs into downstream systems, eliminating the need to move files after a run completes. AWS HealthOmics is a HIPAA-eligible…",
-   "thumbnail": null
-  },
-  {
-   "title": "Introducing the new Amazon Bedrock console",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
-   "published": "2026-12-07T15:43:00+00:00",
-   "summary": "Today, Amazon Bedrock introduces a new console that helps you build, govern, and scale generative AI applications across your organization. Redesigned for the bedrock-runtime endpoint, the new console brings model discovery, testing, API access, and monitoring into one…",
-   "thumbnail": null
-  },
-  {
-   "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
-   "published": "2026-12-07T15:11:00+00:00",
-   "summary": "Today, Web Search on Amazon Bedrock is available on the bedrock-runtime endpoint for all OpenAI GPT frontier models supported on Bedrock. Web Search on Amazon Bedrock already works with the bedrock-mantle endpoint. You can now add web grounding to applications you run on…",
-   "thumbnail": null
-  },
-  {
-   "title": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/",
-   "published": "2026-12-07T14:35:00+00:00",
-   "summary": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. With durability, you can use ElastiCache for workloads that need microsecond read latency and can't tolerate data loss, while meeting the data residency…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Connect Customer now supports multilingual conversational analytics",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-multilingual-analytics/",
-   "published": "2026-12-07T08:00:00+00:00",
-   "summary": "Amazon Connect Customer now supports analytics for conversations in up to five different languages. The spoken language is automatically detected for each conversation turn, creating transcripts that follow language switches. Language-specific analytics, such as sentiment…",
    "thumbnail": null
   }
  ]
