@@ -4,6 +4,55 @@
  "role": "launches",
  "items": [
   {
+   "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+   "published": "2026-12-11T18:54:00+00:00",
+   "summary": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2 Astra, it's smarter, faster, and designed to carry context across revisions…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+   "published": "2026-12-11T16:56:00+00:00",
+   "summary": "Amazon Aurora DSQL now supports AWS CloudFormation for change data capture (CDC) streams. With the new AWS::DSQL::Stream resource, you can manage CDC streams as code, in the same stack as your cluster and its Kinesis target. A CDC stream delivers committed changes to a Kinesis…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
+   "published": "2026-12-11T15:58:00+00:00",
+   "summary": "Amazon RDS for SQL Server and Amazon RDS for Oracle now support cross-Region automated backups for DB instances that use additional storage volumes . Cross-Region automated backups provide an additional mechanism for disaster recovery on Amazon RDS databases. Additional storage…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon S3 Vectors now supports server access logging",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+   "published": "2026-12-11T14:00:00+00:00",
+   "summary": "Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including vector writes and queries, to support security audits, access analysis, and cost…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
+   "published": "2026-12-11T08:00:00+00:00",
+   "summary": "AWS Network Load Balancer (NLB) now supports QUIC Connection ID (CID) Encryption, which protects session privacy by encrypting the routing information carried in QUIC Connection IDs. This capability builds on NLB's QUIC passthrough support and prevents external observers from…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Sign-In now supports interface VPC endpoints in AWS GovCloud (US) Regions",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/",
+   "published": "2026-12-11T08:00:00+00:00",
+   "summary": "AWS Sign-In now supports interface VPC endpoints in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. You can access AWS Sign-In endpoints from your Amazon VPC or connected on-premises network without sending sign-in traffic over the public internet. You can use VPC…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
+   "published": "2026-12-11T08:00:00+00:00",
+   "summary": "Starting today, AWS Identity and Access Management (IAM) provides every account that disables role manager with a no-cost unused access analyzer in IAM Access Analyzer for 120 days, once per account. Previously, the no-cost period was 90 days, and only accounts created using the…",
+   "thumbnail": null
+  },
+  {
    "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
    "published": "2026-12-10T21:22:00+00:00",
@@ -46,6 +95,13 @@
    "thumbnail": null
   },
   {
+   "title": "Amazon Location Service increases default quotas for Routes, Places, and Maps APIs",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-location-service-api-default-quota-increase/",
+   "published": "2026-12-10T15:07:00+00:00",
+   "summary": "Amazon Location Service now has higher default service quotas for nine Routes, Places, and Maps APIs, with default request rates up to 20 times higher than before. These are the APIs for which customers most often request quota increases. Amazon Location Service is a fully…",
+   "thumbnail": null
+  },
+  {
    "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
    "published": "2026-12-10T08:00:00+00:00",
@@ -74,10 +130,24 @@
    "thumbnail": null
   },
   {
+   "title": "AWS HealthOmics now supports G7 and G7e instances",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-g7-g7e-instances/",
+   "published": "2026-12-10T08:00:00+00:00",
+   "summary": "AWS HealthOmics now supports G7 and G7e instances, powered by NVIDIA RTX PRO 4500 and RTX PRO 6000 Blackwell Server Edition GPUs, respectively. Compared with G6 instances, G7 instances provide more GPU memory and higher memory bandwidth, so you can run larger biological…",
+   "thumbnail": null
+  },
+  {
    "title": "Amazon CloudFront VPC origins now support NLBs with TLS listeners",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-cloudfront-vpc-origins-nlb-tls/",
    "published": "2026-12-10T05:30:00+00:00",
    "summary": "Amazon CloudFront now supports Network Load Balancers (NLBs) with TLS listeners as Amazon Virtual Private Cloud (Amazon VPC) origins. You can keep TLS-terminating NLBs in private subnets and connect them to CloudFront without exposing them to the internet. This extends VPC…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS CloudFormation now supports organization-wide private type sharing",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-registry-org-sharing/",
+   "published": "2026-12-09T19:53:00+00:00",
+   "summary": "AWS CloudFormation now lets you register a private resource type once and share it with accounts across your organization in AWS Organizations, without registering it again in each account. CloudFormation is an infrastructure as code service that lets you model and provision AWS…",
    "thumbnail": null
   },
   {
@@ -141,76 +211,6 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/account-resolution-center/",
    "published": "2026-12-08T23:00:00+00:00",
    "summary": "AWS announces Account Resolution Center, a guided, self-service experience in AWS Support Center. Previously, customers with restricted account access completed verification or recovery through separate tools and communications, often contacting multiple AWS teams without a…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon S3 Tables now support up to 100,000 tables per table bucket",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/",
-   "published": "2026-12-08T23:00:00+00:00",
-   "summary": "Amazon S3 Tables now support up to 100,000 tables per table bucket, an increase from 10,000. Combined with the quota of 100 table buckets per AWS Region, you can now create up to 10 million tables per Region in an AWS account. The higher quota applies by default to all accounts…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Aurora DSQL previews always-online upgrade to MVR 2026.1",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview/",
-   "published": "2026-12-08T22:43:00+00:00",
-   "summary": "Amazon Aurora DSQL now offers a preview of Major Version Release 2026.1 (MVR.2026.1), a new Aurora DSQL major version that features PostgreSQL 18. This preview also introduces always-online major version upgrades, which move a cluster to a new major version release while it…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon ECS now provides Quick Search in the AWS Management Console",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ecs-console-quick-search/",
-   "published": "2026-12-08T21:40:00+00:00",
-   "summary": "Amazon Elastic Container Service (Amazon ECS) now provides Quick Search in the AWS Management Console, a single entry point to find any Amazon ECS resource by its ID, ARN, or name. With this launch, customers can paste an identifier from an alarm, log line, or stack output and…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Connect Customer supports information extraction for customer emails",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/",
-   "published": "2026-12-08T20:15:00+00:00",
-   "summary": "Amazon Connect Customer automatically extracts key details from customer emails and their attachments so you can prioritize urgent requests, route emails to the right team, and resolve customer issues faster. The new Information Extraction flow block identifies the customer's…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon RDS for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds/",
-   "published": "2026-12-08T17:00:00+00:00",
-   "summary": "Amazon Relational Database Service (RDS) for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202. For more details, refer to the Amazon RDS for MySQL release notes . Amazon RDS Extended Support provides up to three additional…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Aurora now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/",
-   "published": "2026-12-08T17:00:00+00:00",
-   "summary": "Starting today, Amazon Aurora PostgreSQL-Compatible Edition 19.0 is available in the Amazon RDS Database Preview Environment , allowing you to evaluate PostgreSQL 19.0 on Amazon Aurora PostgreSQL-Compatible Edition. This preview supports the open-source pg_textsearch extension…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Direct Connect announces 100G expansion near Paris, France",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-digitalrealty-paris",
-   "published": "2026-12-08T17:00:00+00:00",
-   "summary": "Today, AWS announced the expansion of 10 Gbps and 100 Gbps dedicated connections with MACsec encryption capabilities at the existing AWS Direct Connect location in the Digital Realty PAR7 data center near Paris, France. You can now establish private, direct network access to all…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Organizations introduces one-time passcode verification for accepting account invitations",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification/",
-   "published": "2026-12-08T08:00:00+00:00",
-   "summary": "AWS Organizations now supports one-time passcode (OTP) verification for accepting account invitations. With OTP verification, an account joins an organization only after someone with access to the account's primary email address approves the invitation. This helps protect your…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS HealthOmics now supports flexible accelerator selection",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-flexible-accelerator-selection/",
-   "published": "2026-12-08T08:00:00+00:00",
-   "summary": "AWS HealthOmics private workflows now support flexible accelerator selection, allowing you to specify multiple accelerator types and a range of resource requirements for a task, rather than a single accelerator type and size. This allows HealthOmics to search a broader set of…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
-   "published": "2026-12-08T08:00:00+00:00",
-   "summary": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API. With these controls, your identity provider (IdP) can control which IAM roles a federated principal can assume, and set the name and…",
    "thumbnail": null
   }
  ]
