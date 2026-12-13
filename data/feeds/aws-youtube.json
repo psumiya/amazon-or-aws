@@ -4,6 +4,27 @@
  "role": "videos",
  "items": [
   {
+   "title": "An AI agent plans your EKS and RDS upgrades; and a re:Invent review",
+   "url": "https://www.youtube.com/watch?v=w5S8W075HkQ",
+   "published": "2026-12-12T08:17:47+00:00",
+   "summary": "Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect with an expert: https://go.aws/contact Explore more: https://go.aws/more Next steps: Explore on AWS in Analyst Research…",
+   "thumbnail": "https://i4.ytimg.com/vi/w5S8W075HkQ/hqdefault.jpg"
+  },
+  {
+   "title": "AWS re:Invent 2026 - Highlight from the CEO Keynote",
+   "url": "https://www.youtube.com/watch?v=g5Sjj5a-BqY",
+   "published": "2026-12-12T00:47:08+00:00",
+   "summary": "Short on time? Here are the biggest moments from the re:Invent 2026 AWS CEO keynote with Matt Garman. See the launches and innovations across the full AWS stack that power the agentic era: ⚡ AI infrastructure and inference: faster, more cost-efficient compute for AI at scale 📊…",
+   "thumbnail": "https://i4.ytimg.com/vi/g5Sjj5a-BqY/hqdefault.jpg"
+  },
+  {
+   "title": "How HealthEdge consolidated 8,700 servers on AWS to transform its business | Amazon Web Services",
+   "url": "https://www.youtube.com/watch?v=jlbNnY90FQk",
+   "published": "2026-12-11T22:10:07+00:00",
+   "summary": "HealthEdge builds the technology that health plans across the United States rely on to pay claims accurately and support the care their members receive. After growing through acquisition, the company was running multiple different infrastructure estates, each with its own…",
+   "thumbnail": "https://i3.ytimg.com/vi/jlbNnY90FQk/hqdefault.jpg"
+  },
+  {
    "title": "Why can't I connect to my Amazon EKS cluster?",
    "url": "https://www.youtube.com/watch?v=9gB-4dtQiXU",
    "published": "2026-12-10T19:00:12+00:00",
@@ -86,27 +107,6 @@
    "published": "2026-12-02T01:39:34+00:00",
    "summary": "Tune in LIVE from Vegas as Cloud Report brings you all the latest announcements, demos, and exclusive interviews from re:Invent 2026. Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect with an…",
    "thumbnail": "https://i1.ytimg.com/vi/dcG9cTJogsQ/hqdefault.jpg"
-  },
-  {
-   "title": "Build a React game, from core logic to UI with Amazon Ergo",
-   "url": "https://www.youtube.com/watch?v=k-Nb5y3y324",
-   "published": "2026-12-01T20:30:44+00:00",
-   "summary": "Build a React life simulation game from a detailed prompt. The demo combines core game logic, character progression, and a visual UI where players make choices about education, careers, and daily life. See how Amazon Ergo connects application behavior and interface design in a…",
-   "thumbnail": "https://i4.ytimg.com/vi/k-Nb5y3y324/hqdefault.jpg"
-  },
-  {
-   "title": "Create an interactive gravity simulation with Amazon Ergo",
-   "url": "https://www.youtube.com/watch?v=4PK_H86JxQY",
-   "published": "2026-12-01T20:27:36+00:00",
-   "summary": "Build your next idea faster, create an interactive gravity simulation from a natural-language prompt. Built in a single HTML file, the demo features a central star, orbiting planets, and visible motion trails. See how Amazon Ergo translates a description of the desired behavior…",
-   "thumbnail": "https://i1.ytimg.com/vi/4PK_H86JxQY/hqdefault.jpg"
-  },
-  {
-   "title": "Watch Amazon Ergo implements a ray tracer in a single Python file",
-   "url": "https://www.youtube.com/watch?v=9LalJIkSiC4",
-   "published": "2026-12-01T20:27:08+00:00",
-   "summary": "Build your next idea faster, implement a ray tracer from a detailed specification using only Python’s standard library. The program fits in a single Python file and renders a scene based on camera, lighting, and geometry instructions. This demo highlights Amazon Ergo’s ability…",
-   "thumbnail": "https://i2.ytimg.com/vi/9LalJIkSiC4/hqdefault.jpg"
   }
  ]
 }
