@@ -102,6 +102,20 @@
    "thumbnail": null
   },
   {
+   "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
+   "published": "2026-12-10T08:00:00+00:00",
+   "summary": "AWS Marketplace now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace, applicable Colombia VAT is calculated at the time of purchase and included on the…",
+   "thumbnail": null
+  },
+  {
+   "title": "Route 53 Resolver endpoints is now available on Second Generation Outpost",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
+   "published": "2026-12-10T08:00:00+00:00",
+   "summary": "Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs locally on the Outpost. You can create inbound and outbound IPv4 Resolver…",
+   "thumbnail": null
+  },
+  {
    "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
    "published": "2026-12-10T08:00:00+00:00",
@@ -113,20 +127,6 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/",
    "published": "2026-12-10T08:00:00+00:00",
    "summary": "Amazon Aurora DSQL is a serverless, distributed SQL database built for the highest levels of availability and virtually unlimited scale. With point-in-time recovery (PITR), you can now restore your Aurora DSQL cluster to any nanosecond within a configurable retention window of…",
-   "thumbnail": null
-  },
-  {
-   "title": "Route 53 Resolver endpoints is now available on Second Generation Outpost",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
-   "published": "2026-12-10T08:00:00+00:00",
-   "summary": "Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs locally on the Outpost. You can create inbound and outbound IPv4 Resolver…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
-   "published": "2026-12-10T08:00:00+00:00",
-   "summary": "AWS Marketplace now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace, applicable Colombia VAT is calculated at the time of purchase and included on the…",
    "thumbnail": null
   },
   {
@@ -179,6 +179,13 @@
    "thumbnail": null
   },
   {
+   "title": "AWS Direct Connect announces maintenance signaling BGP communities",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
+   "published": "2026-12-09T08:00:00+00:00",
+   "summary": "AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepended the AS path before maintenance, but this wasn't always sufficient to shift…",
+   "thumbnail": null
+  },
+  {
    "title": "Amazon RDS for SQL Server supports BYOM major version upgrade and Developer Edition snapshot restore",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/",
    "published": "2026-12-09T08:00:00+00:00",
@@ -190,13 +197,6 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/",
    "published": "2026-12-09T08:00:00+00:00",
    "summary": "Amazon Elastic Kubernetes Service (Amazon EKS) now includes a cluster insight that shows whether your worker nodes are ready for a certificate authority (CA) rotation. Cluster Insights automatically scans your Amazon EKS clusters for issues that can affect operations and…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Direct Connect announces maintenance signaling BGP communities",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
-   "published": "2026-12-09T08:00:00+00:00",
-   "summary": "AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepended the AS path before maintenance, but this wasn't always sufficient to shift…",
    "thumbnail": null
   },
   {
