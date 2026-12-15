@@ -4,6 +4,97 @@
  "role": "launches",
  "items": [
   {
+   "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
+   "published": "2026-12-14T22:31:00+00:00",
+   "summary": "Applications running Apache Flink 2.2 and later on Amazon Managed Service for Apache Flink now have at least 70% less downtime during updates, maintenance, and scaling, compared with open-source Apache Flink. As a result, downstream systems see less processing lag. Each of these…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
+   "published": "2026-12-14T19:00:00+00:00",
+   "summary": "Amazon Cognito now provides version 10 of the Amazon Cognito Identity SDK for JavaScript. With it, you can add sign-up, sign-in, and session management to browser, server, and edge applications with a single library. Amazon Cognito helps you implement secure sign-in and access…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS announces general availability of Policy-Based Routing on AWS Transit Gateway",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/",
+   "published": "2026-12-14T18:23:00+00:00",
+   "summary": "AWS Transit Gateway now supports Policy-Based Routing (PBR), giving network administrators granular control over how traffic is forwarded across their AWS network. With PBR, forwarding decisions can be based on a combination of packet attributes including source and destination…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Network Firewall now detects Agentic Offensive Frameworks",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks",
+   "published": "2026-12-14T18:00:00+00:00",
+   "summary": "AWS Network Firewall active threat defense managed rule groups now include indicators of compromise (IoCs) for numerous Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStrike, PentAGI, RedAmon, RedCell, ScopeWeaver, Strix, and…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon DynamoDB global tables with multi-Region strong consistency now support converting single-Region tables with data",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/",
+   "published": "2026-12-14T17:00:00+00:00",
+   "summary": "Amazon DynamoDB now supports converting an existing single-Region table that contains data into a global table with multi-Region strong consistency (MRSC). DynamoDB copies the existing data to the new replicas while the original table continues serving reads and writes, so you…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS CodeBuild now supports Lambda MicroVM compute",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/",
+   "published": "2026-12-14T16:10:00+00:00",
+   "summary": "AWS CodeBuild is a fully managed continuous integration service that compiles source code, runs tests, and produces software packages that are ready to deploy. AWS CodeBuild customers can now use Lambda MicroVMs to build and test their software packages. Builds on Lambda MicroVM…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon MSK Express brokers, including data delivery to streaming tables for Apache Iceberg, are now available in the AWS European Sovereign Cloud (Germany) region",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-express-streaming-tables-for-apache-iceberg-additional-regions",
+   "published": "2026-12-14T16:00:00+00:00",
+   "summary": "You can now create provisioned Amazon Managed Streaming for Apache Kafka (Amazon MSK) clusters with Express brokers in the AWS European Sovereign Cloud (Germany) region, on both M7g and AWS Graviton4-based M8g instances. You can also use Express brokers to deliver data to…",
+   "thumbnail": null
+  },
+  {
+   "title": "The AWS assistant now provides general guidance to AWS Management Console users without IAM permissions",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions/",
+   "published": "2026-12-14T08:00:00+00:00",
+   "summary": "Starting today, the AWS assistant provides guidance based on public AWS knowledge to all AWS Management Console users, without requiring them to set up AWS Identity and Access Management (IAM) permissions. There's no additional cost, and administrators don't need to take any…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Bedrock adds Claude Sonnet 5.5 and Claude Haiku 5.5 in-region support in the UK (London)",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/",
+   "published": "2026-12-14T08:00:00+00:00",
+   "summary": "Amazon Bedrock now adds in-region inference support for Claude Sonnet 5.5 and Claude Haiku 5.5 in the UK (London) Region. Customers in regulated industries, including financial services, healthcare, and the public sector, can now use more of the latest Claude models while…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Quick expands Generate Analysis to edit existing analyses with natural language",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/quick-edit-analysis/",
+   "published": "2026-12-14T08:00:00+00:00",
+   "summary": "AWS Quick Sight Dashboard authors can now edit analyses with natural language in AWS Quick, eliminating repetitive clicks through menus, sheets, and formulas. This expansion of Generate Analysis makes dashboard authoring easier. Both editing and generating analyses now happen in…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Network Firewall adds logical operators for container attribute filters",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-firewall-logical-operators/",
+   "published": "2026-12-14T08:00:00+00:00",
+   "summary": "AWS Network Firewall now supports logical operators (OR and NOT) in container attribute-based inspection filters for Amazon Elastic Kubernetes Service (Amazon EKS) and Amazon Elastic Container Service (Amazon ECS). Until now, filters treated every condition as a strict AND, so…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon S3 Express One Zone is now available in 6 additional AWS Regions",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-express-one-zone-6-additional-regions/",
+   "published": "2026-12-14T08:00:00+00:00",
+   "summary": "The Amazon S3 Express One Zone storage class is now available in 6 additional AWS Regions: Asia Pacific (Osaka), Europe (Milan), Israel (Tel Aviv), Asia Pacific (Hyderabad), Asia Pacific (Melbourne), and Asia Pacific (Thailand). Amazon S3 Express One Zone is a high-performance…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Aurora DSQL now supports multi-Region clusters in three additional regions",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-expands-to-three-regions/",
+   "published": "2026-12-14T08:00:00+00:00",
+   "summary": "Amazon Aurora DSQL now supports Multi-Region peering between Melbourne and Sydney. Aurora DSQL is a serverless, distributed relational database optimized for transactional workloads with an active-active, highly available architecture. Customers building distributed applications…",
+   "thumbnail": null
+  },
+  {
    "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
    "published": "2026-12-11T18:54:00+00:00",
@@ -39,17 +130,17 @@
    "thumbnail": null
   },
   {
-   "title": "AWS Sign-In now supports interface VPC endpoints in AWS GovCloud (US) Regions",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/",
-   "published": "2026-12-11T08:00:00+00:00",
-   "summary": "AWS Sign-In now supports interface VPC endpoints in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. You can access AWS Sign-In endpoints from your Amazon VPC or connected on-premises network without sending sign-in traffic over the public internet. You can use VPC…",
-   "thumbnail": null
-  },
-  {
    "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
    "published": "2026-12-11T08:00:00+00:00",
    "summary": "Starting today, AWS Identity and Access Management (IAM) provides every account that disables role manager with a no-cost unused access analyzer in IAM Access Analyzer for 120 days, once per account. Previously, the no-cost period was 90 days, and only accounts created using the…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Sign-In now supports interface VPC endpoints in AWS GovCloud (US) Regions",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/",
+   "published": "2026-12-11T08:00:00+00:00",
+   "summary": "AWS Sign-In now supports interface VPC endpoints in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. You can access AWS Sign-In endpoints from your Amazon VPC or connected on-premises network without sending sign-in traffic over the public internet. You can use VPC…",
    "thumbnail": null
   },
   {
@@ -102,20 +193,6 @@
    "thumbnail": null
   },
   {
-   "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
-   "published": "2026-12-10T08:00:00+00:00",
-   "summary": "AWS Marketplace now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace, applicable Colombia VAT is calculated at the time of purchase and included on the…",
-   "thumbnail": null
-  },
-  {
-   "title": "Route 53 Resolver endpoints is now available on Second Generation Outpost",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
-   "published": "2026-12-10T08:00:00+00:00",
-   "summary": "Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs locally on the Outpost. You can create inbound and outbound IPv4 Resolver…",
-   "thumbnail": null
-  },
-  {
    "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
    "published": "2026-12-10T08:00:00+00:00",
@@ -130,87 +207,10 @@
    "thumbnail": null
   },
   {
-   "title": "AWS HealthOmics now supports G7 and G7e instances",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-g7-g7e-instances/",
+   "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
    "published": "2026-12-10T08:00:00+00:00",
-   "summary": "AWS HealthOmics now supports G7 and G7e instances, powered by NVIDIA RTX PRO 4500 and RTX PRO 6000 Blackwell Server Edition GPUs, respectively. Compared with G6 instances, G7 instances provide more GPU memory and higher memory bandwidth, so you can run larger biological…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon CloudFront VPC origins now support NLBs with TLS listeners",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-cloudfront-vpc-origins-nlb-tls/",
-   "published": "2026-12-10T05:30:00+00:00",
-   "summary": "Amazon CloudFront now supports Network Load Balancers (NLBs) with TLS listeners as Amazon Virtual Private Cloud (Amazon VPC) origins. You can keep TLS-terminating NLBs in private subnets and connect them to CloudFront without exposing them to the internet. This extends VPC…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS CloudFormation now supports organization-wide private type sharing",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-registry-org-sharing/",
-   "published": "2026-12-09T19:53:00+00:00",
-   "summary": "AWS CloudFormation now lets you register a private resource type once and share it with accounts across your organization in AWS Organizations, without registering it again in each account. CloudFormation is an infrastructure as code service that lets you model and provision AWS…",
-   "thumbnail": null
-  },
-  {
-   "title": "You can now talk with AWS Quick (Preview)",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/",
-   "published": "2026-12-09T18:44:00+00:00",
-   "summary": "You can now have a spoken conversation with AWS Quick about your calendar, email, and messages on desktop and mobile, in preview. This update is built for moments when you need answers and typing isn’t practical, like when you’re between meetings or away from your desk. For…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
-   "published": "2026-12-09T18:06:00+00:00",
-   "summary": "Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated permissions and define data permissions once, and Amazon Redshift automatically…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Transform now validates modernized .NET applications (Preview)",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation",
-   "published": "2026-12-09T17:00:00+00:00",
-   "summary": "Today, AWS announced the preview of validation capabilities for .NET modernization in AWS Transform . AWS Transform now checks that a transformed application behaves like the original by running three types of validation: code completeness validation, UI validation, and…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/",
-   "published": "2026-12-09T08:00:00+00:00",
-   "summary": "The AWS Workload Credentials Provider now supports Region failover, improving availability for applications that use AWS Secrets Manager during Regional disruptions or throttling. If your primary Region becomes unavailable, the provider automatically retrieves secrets from a…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Direct Connect announces maintenance signaling BGP communities",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
-   "published": "2026-12-09T08:00:00+00:00",
-   "summary": "AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepended the AS path before maintenance, but this wasn't always sufficient to shift…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon RDS for SQL Server supports BYOM major version upgrade and Developer Edition snapshot restore",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/",
-   "published": "2026-12-09T08:00:00+00:00",
-   "summary": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports major version upgrades for Bring Your Own Media (BYOM) instances. You can also now restore snapshots from License Included instances to Developer Edition, and from Developer Edition instances to BYOM…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon EKS Cluster Insights now provides CA rotation worker node status",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/",
-   "published": "2026-12-09T08:00:00+00:00",
-   "summary": "Amazon Elastic Kubernetes Service (Amazon EKS) now includes a cluster insight that shows whether your worker nodes are ready for a certificate authority (CA) rotation. Cluster Insights automatically scans your Amazon EKS clusters for issues that can affect operations and…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
-   "published": "2026-12-08T23:30:00+00:00",
-   "summary": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the Oracle October 2026 Release Update (RU) for Oracle Database versions 19c, 21c, and 26ai, and the corresponding Supplemental Patch Bundle (SPB) for Oracle Database versions 19c and 26ai. We recommend…",
-   "thumbnail": null
-  },
-  {
-   "title": "Account Resolution Center is now available in AWS Support",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/account-resolution-center/",
-   "published": "2026-12-08T23:00:00+00:00",
-   "summary": "AWS announces Account Resolution Center, a guided, self-service experience in AWS Support Center. Previously, customers with restricted account access completed verification or recovery through separate tools and communications, often contacting multiple AWS teams without a…",
+   "summary": "AWS Marketplace now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace, applicable Colombia VAT is calculated at the time of purchase and included on the…",
    "thumbnail": null
   }
  ]

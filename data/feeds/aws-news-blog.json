@@ -4,6 +4,13 @@
  "role": "river",
  "items": [
   {
+   "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
+   "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
+   "published": "2026-12-14T16:30:02+00:00",
+   "summary": "Analyze costs across AWS Organizations, ask natural language questions about resource-level cost data in Billing and Cost Management Data Hub, and let engineers check costs from AWS Ops Agent.",
+   "thumbnail": null
+  },
+  {
    "title": "AWS helps agents do more with your data",
    "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
    "published": "2026-12-02T16:31:02+00:00",
@@ -134,13 +141,6 @@
    "url": "https://aws.amazon.com/blogs/aws/announcing-aws-lambda-web-functions-for-fast-consistent-web-app-performance-anywhere/",
    "published": "2026-10-12T22:34:47+00:00",
    "summary": "AWS Lambda Web Functions is a serverless compute primitive that runs your HTTP framework natively, delivering fast, consistent responses through multi-concurrent execution and automated global distribution.",
-   "thumbnail": null
-  },
-  {
-   "title": "All the numbers: Amazon Prime Day 2026 powered by AWS",
-   "url": "https://aws.amazon.com/blogs/aws/all-the-numbers-amazon-prime-day-2026-powered-by-aws/",
-   "published": "2026-10-06T16:09:36+00:00",
-   "summary": "Amazon Prime Day 2026 was exclusively for Prime members and ran June 23–26, 2026 with millions of deals across more than 35 categories. As part of our annual tradition of sharing how AWS powered Prime Day (2016, 2017, 2019, 2020, 2021, 2022, 2023, 2024, and 2025), I want to…",
    "thumbnail": null
   }
  ]

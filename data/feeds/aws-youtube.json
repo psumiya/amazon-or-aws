@@ -4,6 +4,55 @@
  "role": "videos",
  "items": [
   {
+   "title": "AWS Innovation Insights: Ultra Commerce | Amazon Web Services",
+   "url": "https://www.youtube.com/watch?v=qqoJOhnWA8s",
+   "published": "2026-12-15T03:39:36+00:00",
+   "summary": "How Ultra Commerce is building smarter commerce on AWS. Learn more: https://go.aws/4D2e2ry Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect with an expert: https://go.aws/contact Explore…",
+   "thumbnail": "https://i2.ytimg.com/vi/qqoJOhnWA8s/hqdefault.jpg"
+  },
+  {
+   "title": "AWS Innovation Insights: Readytech | Amazon Web Services",
+   "url": "https://www.youtube.com/watch?v=cYcizXlUB0s",
+   "published": "2026-12-15T03:29:21+00:00",
+   "summary": "How ReadyTech builds mission-critical software on AWS. Learn more: https://go.aws/4D2e2ry Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect with an expert: https://go.aws/contact Explore…",
+   "thumbnail": "https://i4.ytimg.com/vi/cYcizXlUB0s/hqdefault.jpg"
+  },
+  {
+   "title": "AWS Innovation Insights: Gentrack | Amazon Web Services",
+   "url": "https://www.youtube.com/watch?v=ITEAapRbZQ0",
+   "published": "2026-12-15T03:19:07+00:00",
+   "summary": "How Gentrack is reshaping the utilities industry with AI on AWS. Learn more: https://go.aws/4D2e2ry Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect with an expert: https://go.aws/contact…",
+   "thumbnail": "https://i2.ytimg.com/vi/ITEAapRbZQ0/hqdefault.jpg"
+  },
+  {
+   "title": "Artemis: Stopping AI-Speed Cyberattacks in Seconds | AWS Startups",
+   "url": "https://www.youtube.com/watch?v=SGUUrnKAjcc",
+   "published": "2026-12-14T20:26:46+00:00",
+   "summary": "In this episode of Napkin to MVP, Shachar Hirshberg, co-founder of Artemis, shares how a dangerous gap in cybersecurity became the spark for an AI-native threat detection and response platform. Attacks that once took hours, days, or even weeks now move within seconds, driven by…",
+   "thumbnail": "https://i4.ytimg.com/vi/SGUUrnKAjcc/hqdefault.jpg"
+  },
+  {
+   "title": "Let's test an AI Researcher vs Published Science Paper | Cloud Report",
+   "url": "https://www.youtube.com/watch?v=q2cngXWKwxI",
+   "published": "2026-12-14T19:37:20+00:00",
+   "summary": "You know that old phrase, \"Bots Don't Sleep.\" Well, we put it to the test! In this episode of Cloud Report, Chris and Adrian show viewers how an autonomous AI Researcher runs the scientific method end to end on AWS (hypothesize → experiment → learn → repeat), with no human in…",
+   "thumbnail": "https://i2.ytimg.com/vi/q2cngXWKwxI/hqdefault.jpg"
+  },
+  {
+   "title": "The Great Grocery Fraud, Solved! | Cloud Report",
+   "url": "https://www.youtube.com/watch?v=fK6BnxtDAMQ",
+   "published": "2026-12-14T19:36:26+00:00",
+   "summary": "It's the legendary case of the 2AM groceries! In this recent episode of Cloud Report, Chris and Adrian help Todd uncover the truth behind a 3-year fraud at his company all thanks to Aurora PostgreSQL. Aurora PostgreSQL can now query Apache Iceberg and Parquet data in your data…",
+   "thumbnail": "https://i3.ytimg.com/vi/fK6BnxtDAMQ/hqdefault.jpg"
+  },
+  {
+   "title": "Now Open - AWS South America (Chile) Region | Amazon Web Services",
+   "url": "https://www.youtube.com/watch?v=4awa_AI1kMs",
+   "published": "2026-12-14T17:26:17+00:00",
+   "summary": "AWS South America (Chile) Region is now available! This new AWS Region will provide customers with more options to run workloads with the benefit of security, reliability, performance, and access to a broad range of AWS services. Learn more about South America (Chile) Region…",
+   "thumbnail": "https://i1.ytimg.com/vi/4awa_AI1kMs/hqdefault.jpg"
+  },
+  {
    "title": "An AI agent plans your EKS and RDS upgrades; and a re:Invent review",
    "url": "https://www.youtube.com/watch?v=w5S8W075HkQ",
    "published": "2026-12-12T08:17:47+00:00",
@@ -58,55 +107,6 @@
    "published": "2026-12-07T22:46:22+00:00",
    "summary": "Across industries, AI is creating new opportunities to accelerate scientific discovery, transform healthcare, rethink leadership, preserve decades of institutional knowledge, and take on some of the world's most complex challenges. But realizing that potential requires more than…",
    "thumbnail": "https://i2.ytimg.com/vi/mCsCsnFgsSc/hqdefault.jpg"
-  },
-  {
-   "title": "Cloud Report | LIVE from re:Invent 2026 Day 3",
-   "url": "https://www.youtube.com/watch?v=gx7plRDFPCM",
-   "published": "2026-12-03T23:52:19+00:00",
-   "summary": "Tune in LIVE from Vegas as Cloud Report brings you all the latest announcements, demos, and exclusive interviews from re:Invent 2026 Day 3. Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect…",
-   "thumbnail": "https://i4.ytimg.com/vi/gx7plRDFPCM/hqdefault.jpg"
-  },
-  {
-   "title": "AWS re:Invent 2026 - Technical Innovations Keynote",
-   "url": "https://www.youtube.com/watch?v=0wajYQ2eZGA",
-   "published": "2026-12-03T21:28:55+00:00",
-   "summary": "AWS re:Invent 2026 Technical Innovations Keynote: Inside the AWS infrastructure built for AI agents. AI agents don't follow a script. They change plans mid-task, reach for tools they didn't know they'd need, and create demand you can't predict. For two decades, the hardest…",
-   "thumbnail": "https://i1.ytimg.com/vi/0wajYQ2eZGA/hqdefault.jpg"
-  },
-  {
-   "title": "AWS re:Invent 2026 - AWS Partner Keynote",
-   "url": "https://www.youtube.com/watch?v=lphJhplchWQ",
-   "published": "2026-12-03T05:28:15+00:00",
-   "summary": "AWS re:Invent 2026 Partner Keynote with Dr. Ruba Borno: How AWS Partners win in the agentic era. AWS Partners, this one's for you. You're driving today's biggest transformations, and AWS is building alongside you to make co-selling and go-to-market simpler. This is your biggest…",
-   "thumbnail": "https://i1.ytimg.com/vi/lphJhplchWQ/hqdefault.jpg"
-  },
-  {
-   "title": "AWS re:Invent 2026 - Data & AI Keynote",
-   "url": "https://www.youtube.com/watch?v=z8R2Bu9C7y8",
-   "published": "2026-12-02T23:56:45+00:00",
-   "summary": "AWS re:Invent 2026 Data & AI Keynote with Dr. Swami Sivasubramanian: Getting AI agents into production. Some teams already get great results from AI agents. For most, getting agents into production is harder than they expected, and the reason is usually the data underneath them…",
-   "thumbnail": "https://i3.ytimg.com/vi/z8R2Bu9C7y8/hqdefault.jpg"
-  },
-  {
-   "title": "Cloud Report | LIVE from re:Invent 2026 Day 2",
-   "url": "https://www.youtube.com/watch?v=9veA7yyX3q4",
-   "published": "2026-12-02T22:53:14+00:00",
-   "summary": "Tune in LIVE from Vegas as Cloud Report brings you all the latest announcements, demos, and exclusive interviews from re:Invent 2026 Day 2. Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect…",
-   "thumbnail": "https://i2.ytimg.com/vi/9veA7yyX3q4/hqdefault.jpg"
-  },
-  {
-   "title": "AWS re:Invent 2026 - CEO Keynote with Matt Garman",
-   "url": "https://www.youtube.com/watch?v=Q4zmoZfJdEs",
-   "published": "2026-12-02T02:41:23+00:00",
-   "summary": "AWS re:Invent 2026 CEO Keynote with Matt Garman: New AI announcements for the agentic era. Join AWS CEO Matt Garman at re:Invent 2026 for the latest AWS launches and innovations powering the agentic era. Matt covers the full stack: ⚡ AI infrastructure and inference 📊 Data built…",
-   "thumbnail": "https://i2.ytimg.com/vi/Q4zmoZfJdEs/hqdefault.jpg"
-  },
-  {
-   "title": "Cloud Report | LIVE from re:Invent 2026 Day 1",
-   "url": "https://www.youtube.com/watch?v=dcG9cTJogsQ",
-   "published": "2026-12-02T01:39:34+00:00",
-   "summary": "Tune in LIVE from Vegas as Cloud Report brings you all the latest announcements, demos, and exclusive interviews from re:Invent 2026. Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect with an…",
-   "thumbnail": "https://i1.ytimg.com/vi/dcG9cTJogsQ/hqdefault.jpg"
   }
  ]
 }
