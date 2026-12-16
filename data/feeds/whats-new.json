@@ -4,6 +4,48 @@
  "role": "launches",
  "items": [
   {
+   "title": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
+   "published": "2026-12-16T17:58:00+00:00",
+   "summary": "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (Stockholm) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4.5 GHz, deliver up to 30% higher performance, and up to…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
+   "published": "2026-12-16T17:13:00+00:00",
+   "summary": "Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer, so you can securely connect your customer experiences to business systems. Data requests in agentic CX designer allow you to retrieve information such as order status, account…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon RDS for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mariadb-community-versions/",
+   "published": "2026-12-16T17:00:00+00:00",
+   "summary": "Starting today, Amazon Relational Database Service (Amazon RDS) for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4, the latest minor released by community MariaDB. We recommend upgrading to the newer minor versions to accept fixes for Common…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Security Hub now includes core capabilities at no additional charge",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
+   "published": "2026-12-16T14:00:00+00:00",
+   "summary": "AWS Security Hub now offers a core set of capabilities at no additional charge. You no longer need the Security Hub Essentials plan to use Security Hub. Enable Security Hub to view, triage and respond to findings from the AWS security services you use in one place. Add the…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS IAM Identity Center now supports multiple external identity providers",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
+   "published": "2026-12-16T08:00:00+00:00",
+   "summary": "AWS IAM Identity Center now lets you connect up to three external identity providers (IdPs) to a single IAM Identity Center instance. You can connect SAML 2.0 IdPs, such as Okta, Microsoft Entra ID, or Ping Identity, and each IdP provisions its own users and groups. Your users…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/",
+   "published": "2026-12-16T05:01:00+00:00",
+   "summary": "DynamoDB caching with Amazon ElastiCache Serverless for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. DynamoDB caching is a serverless alternative to Amazon DynamoDB Accelerator (DAX) that delivers sub-millisecond read latency for frequently…",
+   "thumbnail": null
+  },
+  {
    "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
    "published": "2026-12-15T22:56:00+00:00",
@@ -29,6 +71,13 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-event-stream/",
    "published": "2026-12-15T19:04:00+00:00",
    "summary": "Amazon Connect Customer now provides an event stream for agent time-off events, enabling you to keep your human resource (HR) systems in sync with time-off request activity in Connect Customer. Time-off request events including creation, approval, rejection, and cancellation…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Quick extends trusted identity propagation to IAM-federated users",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users/",
+   "published": "2026-12-15T18:52:00+00:00",
+   "summary": "AWS Quick now supports trusted identity propagation for IAM-federated users. When users query data through the Amazon Redshift and Amazon Athena connectors, or retrieve content from Amazon Bedrock managed knowledge bases, Quick passes each user's identity with the request, and…",
    "thumbnail": null
   },
   {
@@ -67,10 +116,10 @@
    "thumbnail": null
   },
   {
-   "title": "Amazon Bedrock now supports Claude Haiku 5.5 through India geographic cross-Region inference",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/",
+   "title": "Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-lustre-cloudwatch-metrics/",
    "published": "2026-12-15T08:00:00+00:00",
-   "summary": "Amazon Bedrock now offers Claude Haiku 5.5 through India geographic cross-Region inference in the Asia Pacific (Mumbai) and Asia Pacific (Hyderabad) Regions. With India geographic cross-Region inference, inference requests are processed within India, helping customers in…",
+   "summary": "Amazon FSx for Lustre now provides four additional Amazon CloudWatch metrics for automatic export and import on data repository associations (DRAs). With these metrics, you gain visibility into how many exports and imports have completed successfully, and how many failed. Amazon…",
    "thumbnail": null
   },
   {
@@ -81,10 +130,10 @@
    "thumbnail": null
   },
   {
-   "title": "Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-lustre-cloudwatch-metrics/",
+   "title": "Amazon Bedrock now supports Claude Haiku 5.5 through India geographic cross-Region inference",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/",
    "published": "2026-12-15T08:00:00+00:00",
-   "summary": "Amazon FSx for Lustre now provides four additional Amazon CloudWatch metrics for automatic export and import on data repository associations (DRAs). With these metrics, you gain visibility into how many exports and imports have completed successfully, and how many failed. Amazon…",
+   "summary": "Amazon Bedrock now offers Claude Haiku 5.5 through India geographic cross-Region inference in the Asia Pacific (Mumbai) and Asia Pacific (Hyderabad) Regions. With India geographic cross-Region inference, inference requests are processed within India, helping customers in…",
    "thumbnail": null
   },
   {
@@ -162,55 +211,6 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/",
    "published": "2026-12-14T17:00:00+00:00",
    "summary": "Amazon DynamoDB now supports converting an existing single-Region table that contains data into a global table with multi-Region strong consistency (MRSC). DynamoDB copies the existing data to the new replicas while the original table continues serving reads and writes, so you…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS CodeBuild now supports Lambda MicroVM compute",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/",
-   "published": "2026-12-14T16:10:00+00:00",
-   "summary": "AWS CodeBuild is a fully managed continuous integration service that compiles source code, runs tests, and produces software packages that are ready to deploy. AWS CodeBuild customers can now use Lambda MicroVMs to build and test their software packages. Builds on Lambda MicroVM…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon MSK Express brokers, including data delivery to streaming tables for Apache Iceberg, are now available in the AWS European Sovereign Cloud (Germany) region",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-express-streaming-tables-for-apache-iceberg-additional-regions",
-   "published": "2026-12-14T16:00:00+00:00",
-   "summary": "You can now create provisioned Amazon Managed Streaming for Apache Kafka (Amazon MSK) clusters with Express brokers in the AWS European Sovereign Cloud (Germany) region, on both M7g and AWS Graviton4-based M8g instances. You can also use Express brokers to deliver data to…",
-   "thumbnail": null
-  },
-  {
-   "title": "The AWS assistant now provides general guidance to AWS Management Console users without IAM permissions",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions/",
-   "published": "2026-12-14T08:00:00+00:00",
-   "summary": "Starting today, the AWS assistant provides guidance based on public AWS knowledge to all AWS Management Console users, without requiring them to set up AWS Identity and Access Management (IAM) permissions. There's no additional cost, and administrators don't need to take any…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Bedrock adds Claude Sonnet 5.5 and Claude Haiku 5.5 in-region support in the UK (London)",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/",
-   "published": "2026-12-14T08:00:00+00:00",
-   "summary": "Amazon Bedrock now adds in-region inference support for Claude Sonnet 5.5 and Claude Haiku 5.5 in the UK (London) Region. Customers in regulated industries, including financial services, healthcare, and the public sector, can now use more of the latest Claude models while…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Quick expands Generate Analysis to edit existing analyses with natural language",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/quick-edit-analysis/",
-   "published": "2026-12-14T08:00:00+00:00",
-   "summary": "AWS Quick Sight Dashboard authors can now edit analyses with natural language in AWS Quick, eliminating repetitive clicks through menus, sheets, and formulas. This expansion of Generate Analysis makes dashboard authoring easier. Both editing and generating analyses now happen in…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Network Firewall adds logical operators for container attribute filters",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-firewall-logical-operators/",
-   "published": "2026-12-14T08:00:00+00:00",
-   "summary": "AWS Network Firewall now supports logical operators (OR and NOT) in container attribute-based inspection filters for Amazon Elastic Kubernetes Service (Amazon EKS) and Amazon Elastic Container Service (Amazon ECS). Until now, filters treated every condition as a strict AND, so…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Quick adds BI migration skill for Tableau and Power BI dashboards",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/quick-bi-migration-skill/",
-   "published": "2026-12-14T08:00:00+00:00",
-   "summary": "AWS Quick now includes BI migration, a built-in skill that rebuilds your Tableau and Power BI dashboards as analyses using datasets you already have in Quick. This helps reduce the manual work of rebuilding each dashboard by hand. To migrate a dashboard, upload an exported…",
    "thumbnail": null
   }
  ]

@@ -4,6 +4,62 @@
  "role": "videos",
  "items": [
   {
+   "title": "AWS Quick - Take Back Your Time - Sales - Catch me up | Amazon Web Services",
+   "url": "https://www.youtube.com/shorts/TNp5pDnoymY",
+   "published": "2026-12-16T20:48:49+00:00",
+   "summary": "9 AM: unread messages, calendar invites, and a pile of open tabs. Catching up used to take an hour, but this sales manager asks AWS Quick, \"\"Catch me up. What needs my attention first today?\"\" and gets his priorities in seconds. Quick is connected to his inbox, calendar, and CRM…",
+   "thumbnail": "https://i1.ytimg.com/vi/TNp5pDnoymY/hqdefault.jpg"
+  },
+  {
+   "title": "AWS Quick - Take Back Your Time - Sales - Prep me on push back | Amazon Web Services",
+   "url": "https://www.youtube.com/shorts/SkLbsorZ5O8",
+   "published": "2026-12-16T20:48:46+00:00",
+   "summary": "It's 11 AM, and there's a huge deal to close in 30 minutes. Instead of winging it (not recommended), this sales manager asks AWS Quick what objections to expect and how to handle them. Quick pulls from the account's calls and notes and comes back in seconds with the most likely…",
+   "thumbnail": "https://i4.ytimg.com/vi/SkLbsorZ5O8/hqdefault.jpg"
+  },
+  {
+   "title": "AWS Quick - Take Back Your Time - Sales - Build my pipeline dashboard | Amazon Web Services",
+   "url": "https://www.youtube.com/shorts/RU6nr8zN7_g",
+   "published": "2026-12-16T20:48:41+00:00",
+   "summary": "It's 5 PM, and the only thing standing between you and going home is a giant pipeline spreadsheet. Instead of staying until 6 to sort through it, this sales manager has AWS Quick build it for him. Quick turns his pipeline data into an organized dashboard and lists tomorrow's…",
+   "thumbnail": "https://i3.ytimg.com/vi/RU6nr8zN7_g/hqdefault.jpg"
+  },
+  {
+   "title": "AWS Quick - Take Back Your Time - Sales - Day in the life | Amazon Web Services",
+   "url": "https://www.youtube.com/shorts/USfr7FeJCVA",
+   "published": "2026-12-16T20:48:38+00:00",
+   "summary": "Follow a sales manager through one big Tuesday: a client meeting, a deal to close, and a full pipeline to sort before logging off. At 9 AM, AWS Quick looks across his inbox, calendar, and CRM and serves up his priorities in seconds. Before the client meeting, it preps him on…",
+   "thumbnail": "https://i2.ytimg.com/vi/USfr7FeJCVA/hqdefault.jpg"
+  },
+  {
+   "title": "AWS Quick - Take Back Your Time - Sales - Update my CRM | Amazon Web Services",
+   "url": "https://www.youtube.com/shorts/zMOFFRjNhGQ",
+   "published": "2026-12-16T20:48:35+00:00",
+   "summary": "It’s 2 PM, the client meeting went great, and now comes the part every rep dreads: the recap email and the CRM update. This sales manager set up an automation with AWS Quick that drafts a follow-up with next steps for every meeting he takes that day, and it fills in the CRM…",
+   "thumbnail": "https://i3.ytimg.com/vi/zMOFFRjNhGQ/hqdefault.jpg"
+  },
+  {
+   "title": "AI Models Take An Eye Exam. One FAILS.",
+   "url": "https://www.youtube.com/watch?v=1yuWfJYXQdE",
+   "published": "2026-12-16T18:23:22+00:00",
+   "summary": "Same images, different AI models. Who wins? Allison Pryor runs Bedrock vision models head-to-head live, comparing accuracy, speed and cost, and shows a sneaky picture trick that keeps them on their toes. Plus the coolest re:Invent drops, including Amazon Ergo, and Ozan Cihangir…",
+   "thumbnail": "https://i2.ytimg.com/vi/1yuWfJYXQdE/hqdefault.jpg"
+  },
+  {
+   "title": "AWS | Innovating the fan experience at Austin City Limits Music Festival | Amazon Web Services",
+   "url": "https://www.youtube.com/watch?v=-KmPOfMwCAg",
+   "published": "2026-12-16T17:27:10+00:00",
+   "summary": "When amazing moments happen at music festivals, the window to share it is short. See how Austin City Limits Music Festival built a platform that brings its media assets together, so teams can search, create, and publish in near-real time and get those moments to fans while the…",
+   "thumbnail": "https://i2.ytimg.com/vi/-KmPOfMwCAg/hqdefault.jpg"
+  },
+  {
+   "title": "How do I monitor transit gateway route tables to verify route propagation and configuration changes?",
+   "url": "https://www.youtube.com/watch?v=P6Q9JgU6w7M",
+   "published": "2026-12-15T23:39:17+00:00",
+   "summary": "Missing or unexpected routes in a transit gateway can break connectivity between your VPCs and on-premises networks. Anuj shows how to confirm route table associations and propagation, analyze routes with the AWS CLI, and monitor route table changes with AWS CloudTrail, Amazon…",
+   "thumbnail": "https://i1.ytimg.com/vi/P6Q9JgU6w7M/hqdefault.jpg"
+  },
+  {
    "title": "AWS Innovation Insights: Ultra Commerce | Amazon Web Services",
    "url": "https://www.youtube.com/watch?v=qqoJOhnWA8s",
    "published": "2026-12-15T03:39:36+00:00",
@@ -51,62 +107,6 @@
    "published": "2026-12-14T17:26:17+00:00",
    "summary": "AWS South America (Chile) Region is now available! This new AWS Region will provide customers with more options to run workloads with the benefit of security, reliability, performance, and access to a broad range of AWS services. Learn more about South America (Chile) Region…",
    "thumbnail": "https://i1.ytimg.com/vi/4awa_AI1kMs/hqdefault.jpg"
-  },
-  {
-   "title": "An AI agent plans your EKS and RDS upgrades; and a re:Invent review",
-   "url": "https://www.youtube.com/watch?v=w5S8W075HkQ",
-   "published": "2026-12-12T08:17:47+00:00",
-   "summary": "Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect with an expert: https://go.aws/contact Explore more: https://go.aws/more Next steps: Explore on AWS in Analyst Research…",
-   "thumbnail": "https://i4.ytimg.com/vi/w5S8W075HkQ/hqdefault.jpg"
-  },
-  {
-   "title": "AWS re:Invent 2026 - Highlight from the CEO Keynote",
-   "url": "https://www.youtube.com/watch?v=g5Sjj5a-BqY",
-   "published": "2026-12-12T00:47:08+00:00",
-   "summary": "Short on time? Here are the biggest moments from the re:Invent 2026 AWS CEO keynote with Matt Garman. See the launches and innovations across the full AWS stack that power the agentic era: ⚡ AI infrastructure and inference: faster, more cost-efficient compute for AI at scale 📊…",
-   "thumbnail": "https://i4.ytimg.com/vi/g5Sjj5a-BqY/hqdefault.jpg"
-  },
-  {
-   "title": "How HealthEdge consolidated 8,700 servers on AWS to transform its business | Amazon Web Services",
-   "url": "https://www.youtube.com/watch?v=jlbNnY90FQk",
-   "published": "2026-12-11T22:10:07+00:00",
-   "summary": "HealthEdge builds the technology that health plans across the United States rely on to pay claims accurately and support the care their members receive. After growing through acquisition, the company was running multiple different infrastructure estates, each with its own…",
-   "thumbnail": "https://i3.ytimg.com/vi/jlbNnY90FQk/hqdefault.jpg"
-  },
-  {
-   "title": "Why can't I connect to my Amazon EKS cluster?",
-   "url": "https://www.youtube.com/watch?v=9gB-4dtQiXU",
-   "published": "2026-12-10T19:00:12+00:00",
-   "summary": "Can't connect to your Amazon EKS cluster? Harish walks through the two most common causes: a missing or misconfigured kubeconfig file, and an API server endpoint you can't reach. 0:00 Introduction 0:35 Check your kubectl version 1:06 Set up your kubeconfig file 2:42 Fix…",
-   "thumbnail": "https://i2.ytimg.com/vi/9gB-4dtQiXU/hqdefault.jpg"
-  },
-  {
-   "title": "See how agent swarms built AI-native sheets and slides in AWS Quick",
-   "url": "https://www.youtube.com/watch?v=ZvleA7rUqzs",
-   "published": "2026-12-10T18:22:04+00:00",
-   "summary": "AWS Quick is the AI workspace built only for work, where teams and agents get work done together. In this session, get a first look at Quick Sheets and Quick Slides, coming in early 2027. In the second half, the engineers behind these products walk through how the AWS Quick team…",
-   "thumbnail": "https://i3.ytimg.com/vi/ZvleA7rUqzs/hqdefault.jpg"
-  },
-  {
-   "title": "How do I use Account Resolution Center when my AWS account is restricted?",
-   "url": "https://www.youtube.com/shorts/LSXqbrFeH7E",
-   "published": "2026-12-09T02:30:36+00:00",
-   "summary": "Account Resolution Center in AWS Support Center shows you why your AWS account is restricted, what to do, and how far along you are, in one place. See how to verify your identity, and how to recover your account after unauthorized access. 📖 Learn more…",
-   "thumbnail": "https://i1.ytimg.com/vi/LSXqbrFeH7E/hqdefault.jpg"
-  },
-  {
-   "title": "How can I be notified when my ACM imported certificates are near expiration?",
-   "url": "https://www.youtube.com/watch?v=wEzM2lfJE40",
-   "published": "2026-12-08T19:00:12+00:00",
-   "summary": "Need a heads-up before your imported ACM certificates expire? Herani shows four ways to get notified: an EventBridge rule for the ACM expiration event, a custom EventBridge rule, the AWS Config managed rule, and a CloudWatch alarm. 0:00 Introduction 0:36 Four ways to get…",
-   "thumbnail": "https://i4.ytimg.com/vi/wEzM2lfJE40/hqdefault.jpg"
-  },
-  {
-   "title": "A Year of AI: The Ideas Shaping What Comes Next | Amazon Web Services",
-   "url": "https://www.youtube.com/watch?v=mCsCsnFgsSc",
-   "published": "2026-12-07T22:46:22+00:00",
-   "summary": "Across industries, AI is creating new opportunities to accelerate scientific discovery, transform healthcare, rethink leadership, preserve decades of institutional knowledge, and take on some of the world's most complex challenges. But realizing that potential requires more than…",
-   "thumbnail": "https://i2.ytimg.com/vi/mCsCsnFgsSc/hqdefault.jpg"
   }
  ]
 }
