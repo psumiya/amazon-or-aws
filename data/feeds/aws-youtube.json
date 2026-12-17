@@ -4,6 +4,55 @@
  "role": "videos",
  "items": [
   {
+   "title": "Each Amazon Bedrock model has its own quota",
+   "url": "https://www.youtube.com/shorts/tWxWkaEScPU",
+   "published": "2026-12-17T17:30:04+00:00",
+   "summary": "Each Amazon Bedrock model has its own quotas in each AWS Region, mostly in tokens per minute. Find yours in the Service Quotas console under Amazon Bedrock, and request an increase from the Cross-Region InvokeModel tokens per minute quota for your model. 📖 Learn more…",
+   "thumbnail": "https://i1.ytimg.com/vi/tWxWkaEScPU/hqdefault.jpg"
+  },
+  {
+   "title": "AI Models Take An Eye Exam. One FAILS.",
+   "url": "https://www.youtube.com/watch?v=1yuWfJYXQdE",
+   "published": "2026-12-17T08:08:33+00:00",
+   "summary": "Same images, different AI models. Who wins? Allison Pryor runs Bedrock vision models head-to-head live, comparing accuracy, speed and cost, and shows a sneaky picture trick that keeps them on their toes. Plus the coolest re:Invent drops, including Amazon Ergo, and Ozan Cihangir…",
+   "thumbnail": "https://i2.ytimg.com/vi/1yuWfJYXQdE/hqdefault.jpg"
+  },
+  {
+   "title": "We rode a robot horse in China | Retail Insights with AWS | Amazon Web Services",
+   "url": "https://www.youtube.com/shorts/k_tkPeENMyQ",
+   "published": "2026-12-16T22:34:28+00:00",
+   "summary": "20 robots doing a dance routine, 650 patents, and a robot horse dog in the foyer. At AGI Bot, Brooke Moody, Retail and AI Strategist at AWS, and Gayle Burchell from The Iconic saw robots making tea, folding socks and cleaning warehouses, and talked about what that could mean for…",
+   "thumbnail": "https://i4.ytimg.com/vi/k_tkPeENMyQ/hqdefault.jpg"
+  },
+  {
+   "title": "The Iconic's Gayle Burchell on China Tour | Retail Insights with AWS | Amazon Web Services",
+   "url": "https://www.youtube.com/shorts/iODPwtHep5U",
+   "published": "2026-12-16T22:34:25+00:00",
+   "summary": "It's not just gimmicks and gadgets. You've got to put it into your workflows, and you've got to do it at pace.\" Brooke Moody, Retail and AI Strategist at AWS, talks with Gayle Burchell, Chief Commercial and Sustainability Officer at The Iconic, about their biggest takeaways from…",
+   "thumbnail": "https://i2.ytimg.com/vi/iODPwtHep5U/hqdefault.jpg"
+  },
+  {
+   "title": "What retail can learn from China | Retail Insights with AWS | Amazon Web Services",
+   "url": "https://www.youtube.com/shorts/UMZCTSkZuVo",
+   "published": "2026-12-16T22:34:21+00:00",
+   "summary": "Robots that dance, AI videos made in 15 minutes, and stores where the basics are done exceptionally well every time. Brooke Moody, Retail and AI Strategist at AWS, and Gayle Burchell, Chief Commercial and Sustainability Officer at The Iconic, debrief the AWS x NORA China retail…",
+   "thumbnail": "https://i2.ytimg.com/vi/UMZCTSkZuVo/hqdefault.jpg"
+  },
+  {
+   "title": "AI made this video in 15 minutes | Retail Insights with AWS | Amazon Web Services",
+   "url": "https://www.youtube.com/shorts/m8o_p6KbU2s",
+   "published": "2026-12-16T22:34:15+00:00",
+   "summary": "One photo, a 15-second voice clip and a short prompt. At ByteDance, Brooke Moody, Retail and AI Strategist at AWS, and Gayle Burchell from The Iconic used AI to make videos of themselves selling products. Gayle's had her shopping in Shanghai, ponytail included. The only thing it…",
+   "thumbnail": "https://i2.ytimg.com/vi/m8o_p6KbU2s/hqdefault.jpg"
+  },
+  {
+   "title": "What retail can learn from China with The Iconic | Retail Insights with AWS | Amazon Web Services",
+   "url": "https://www.youtube.com/watch?v=UeLrC_g9bJM",
+   "published": "2026-12-16T22:25:23+00:00",
+   "summary": "Four days, two cities, and some of the most advanced retailers and tech companies in the world. In this episode of Retail Insights with AWS, host Brooke Moody sits down with Gayle Burchell, Chief Commercial and Sustainability Officer at The Iconic, to debrief the AWS x NORA…",
+   "thumbnail": "https://i2.ytimg.com/vi/UeLrC_g9bJM/hqdefault.jpg"
+  },
+  {
    "title": "AWS Quick - Take Back Your Time - Sales - Catch me up | Amazon Web Services",
    "url": "https://www.youtube.com/shorts/TNp5pDnoymY",
    "published": "2026-12-16T20:48:49+00:00",
@@ -39,13 +88,6 @@
    "thumbnail": "https://i3.ytimg.com/vi/zMOFFRjNhGQ/hqdefault.jpg"
   },
   {
-   "title": "AI Models Take An Eye Exam. One FAILS.",
-   "url": "https://www.youtube.com/watch?v=1yuWfJYXQdE",
-   "published": "2026-12-16T18:23:22+00:00",
-   "summary": "Same images, different AI models. Who wins? Allison Pryor runs Bedrock vision models head-to-head live, comparing accuracy, speed and cost, and shows a sneaky picture trick that keeps them on their toes. Plus the coolest re:Invent drops, including Amazon Ergo, and Ozan Cihangir…",
-   "thumbnail": "https://i2.ytimg.com/vi/1yuWfJYXQdE/hqdefault.jpg"
-  },
-  {
    "title": "AWS | Innovating the fan experience at Austin City Limits Music Festival | Amazon Web Services",
    "url": "https://www.youtube.com/watch?v=-KmPOfMwCAg",
    "published": "2026-12-16T17:27:10+00:00",
@@ -65,48 +107,6 @@
    "published": "2026-12-15T03:39:36+00:00",
    "summary": "How Ultra Commerce is building smarter commerce on AWS. Learn more: https://go.aws/4D2e2ry Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect with an expert: https://go.aws/contact Explore…",
    "thumbnail": "https://i2.ytimg.com/vi/qqoJOhnWA8s/hqdefault.jpg"
-  },
-  {
-   "title": "AWS Innovation Insights: Readytech | Amazon Web Services",
-   "url": "https://www.youtube.com/watch?v=cYcizXlUB0s",
-   "published": "2026-12-15T03:29:21+00:00",
-   "summary": "How ReadyTech builds mission-critical software on AWS. Learn more: https://go.aws/4D2e2ry Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect with an expert: https://go.aws/contact Explore…",
-   "thumbnail": "https://i4.ytimg.com/vi/cYcizXlUB0s/hqdefault.jpg"
-  },
-  {
-   "title": "AWS Innovation Insights: Gentrack | Amazon Web Services",
-   "url": "https://www.youtube.com/watch?v=ITEAapRbZQ0",
-   "published": "2026-12-15T03:19:07+00:00",
-   "summary": "How Gentrack is reshaping the utilities industry with AI on AWS. Learn more: https://go.aws/4D2e2ry Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect with an expert: https://go.aws/contact…",
-   "thumbnail": "https://i2.ytimg.com/vi/ITEAapRbZQ0/hqdefault.jpg"
-  },
-  {
-   "title": "Artemis: Stopping AI-Speed Cyberattacks in Seconds | AWS Startups",
-   "url": "https://www.youtube.com/watch?v=SGUUrnKAjcc",
-   "published": "2026-12-14T20:26:46+00:00",
-   "summary": "In this episode of Napkin to MVP, Shachar Hirshberg, co-founder of Artemis, shares how a dangerous gap in cybersecurity became the spark for an AI-native threat detection and response platform. Attacks that once took hours, days, or even weeks now move within seconds, driven by…",
-   "thumbnail": "https://i4.ytimg.com/vi/SGUUrnKAjcc/hqdefault.jpg"
-  },
-  {
-   "title": "Let's test an AI Researcher vs Published Science Paper | Cloud Report",
-   "url": "https://www.youtube.com/watch?v=q2cngXWKwxI",
-   "published": "2026-12-14T19:37:20+00:00",
-   "summary": "You know that old phrase, \"Bots Don't Sleep.\" Well, we put it to the test! In this episode of Cloud Report, Chris and Adrian show viewers how an autonomous AI Researcher runs the scientific method end to end on AWS (hypothesize → experiment → learn → repeat), with no human in…",
-   "thumbnail": "https://i2.ytimg.com/vi/q2cngXWKwxI/hqdefault.jpg"
-  },
-  {
-   "title": "The Great Grocery Fraud, Solved! | Cloud Report",
-   "url": "https://www.youtube.com/watch?v=fK6BnxtDAMQ",
-   "published": "2026-12-14T19:36:26+00:00",
-   "summary": "It's the legendary case of the 2AM groceries! In this recent episode of Cloud Report, Chris and Adrian help Todd uncover the truth behind a 3-year fraud at his company all thanks to Aurora PostgreSQL. Aurora PostgreSQL can now query Apache Iceberg and Parquet data in your data…",
-   "thumbnail": "https://i3.ytimg.com/vi/fK6BnxtDAMQ/hqdefault.jpg"
-  },
-  {
-   "title": "Now Open - AWS South America (Chile) Region | Amazon Web Services",
-   "url": "https://www.youtube.com/watch?v=4awa_AI1kMs",
-   "published": "2026-12-14T17:26:17+00:00",
-   "summary": "AWS South America (Chile) Region is now available! This new AWS Region will provide customers with more options to run workloads with the benefit of security, reliability, performance, and access to a broad range of AWS services. Learn more about South America (Chile) Region…",
-   "thumbnail": "https://i1.ytimg.com/vi/4awa_AI1kMs/hqdefault.jpg"
   }
  ]
 }
