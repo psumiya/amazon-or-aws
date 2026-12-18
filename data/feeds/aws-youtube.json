@@ -4,6 +4,13 @@
  "role": "videos",
  "items": [
   {
+   "title": "How do I make sure that a CodeDeploy agent runs on my EC2 instance provisioned by CloudFormation?",
+   "url": "https://www.youtube.com/watch?v=PJ4dD5WHQIE",
+   "published": "2026-12-17T19:00:05+00:00",
+   "summary": "When an Amazon EC2 instance that CloudFormation provisions doesn't have the CodeDeploy agent running, your deployments can fail. Suyash shows how to configure a CloudFormation template that installs the agent with cfn-init, waits for a success signal, and creates the deployment…",
+   "thumbnail": "https://i1.ytimg.com/vi/PJ4dD5WHQIE/hqdefault.jpg"
+  },
+  {
    "title": "Each Amazon Bedrock model has its own quota",
    "url": "https://www.youtube.com/shorts/tWxWkaEScPU",
    "published": "2026-12-17T17:30:04+00:00",
@@ -100,13 +107,6 @@
    "published": "2026-12-15T23:39:17+00:00",
    "summary": "Missing or unexpected routes in a transit gateway can break connectivity between your VPCs and on-premises networks. Anuj shows how to confirm route table associations and propagation, analyze routes with the AWS CLI, and monitor route table changes with AWS CloudTrail, Amazon…",
    "thumbnail": "https://i1.ytimg.com/vi/P6Q9JgU6w7M/hqdefault.jpg"
-  },
-  {
-   "title": "AWS Innovation Insights: Ultra Commerce | Amazon Web Services",
-   "url": "https://www.youtube.com/watch?v=qqoJOhnWA8s",
-   "published": "2026-12-15T03:39:36+00:00",
-   "summary": "How Ultra Commerce is building smarter commerce on AWS. Learn more: https://go.aws/4D2e2ry Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect with an expert: https://go.aws/contact Explore…",
-   "thumbnail": "https://i2.ytimg.com/vi/qqoJOhnWA8s/hqdefault.jpg"
   }
  ]
 }

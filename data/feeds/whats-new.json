@@ -4,10 +4,115 @@
  "role": "launches",
  "items": [
   {
+   "title": "AWS Lambda durable functions now supports stopping executions in bulk",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
+   "published": "2026-12-18T17:37:00+00:00",
+   "summary": "AWS Lambda durable functions now supports stopping durable executions in bulk. When a bug or operational incident results in the need to stop multiple durable executions, you can now stop a set of executions with a single API request, simplifying operations when running at scale…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
+   "published": "2026-12-18T16:00:00+00:00",
+   "summary": "Amazon Connect Customer Global Resiliency now moves queued customer first callbacks to your linked AWS Region during a region switch. End users who chose a callback instead of waiting on hold get their callback, regardless of which region serves your traffic. For example, an end…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon SES now supports automatic domain verification with Domain Connect",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
+   "published": "2026-12-18T08:00:00+00:00",
+   "summary": "Amazon Simple Email Service (SES) now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a customer’s behalf. Previously, verifying a sending domain required customers to…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-december-2026-mrp/",
+   "published": "2026-12-18T04:15:00+00:00",
+   "summary": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the December 2026 Monthly Recommended Patch (MRP) for Oracle Database version 19c and 26ai. The December 2026 MRP is applied on top of the October 2026 Release Update (RU) and includes the Oracle December…",
+   "thumbnail": null
+  },
+  {
+   "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
+   "published": "2026-12-17T22:56:00+00:00",
+   "summary": "AWS announces the ability to build an entire data lake pipeline in SQL with Apache Iceberg materialized views. A materialized view precomputes a query and stores the result as an Apache Iceberg table in the AWS Glue Data Catalog, so repeated, complex queries run faster. In AWS…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS CloudFormation introduces stack alias to simplify stack renaming",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
+   "published": "2026-12-17T22:00:00+00:00",
+   "summary": "AWS CloudFormation now supports stack alias, a simple way to rename your stacks without touching the resources they manage. You can give any existing stack a new name in a single step and update that name as many times as you need. This gives you the flexibility to align your…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
+   "published": "2026-12-17T21:10:00+00:00",
+   "summary": "Amazon Connect now offers Answering Machine Detection (AMD) for agent-initiated outbound calls and agent-first callbacks. Previously available only for Outbound Campaigns and Customer First Callbacks, AMD is now supported for agent-initiated outbound calling workflows in Amazon…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
+   "published": "2026-12-17T18:00:00+00:00",
+   "summary": "Amazon Connect Customer now provides AI agent traces and flow logs for self-service chat interactions, so managers can review AI agent behaviors, diagnose issues, and improve customer experiences. Managers can view traces and flow logs alongside transcripts, evaluations, and…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
+   "published": "2026-12-17T18:00:00+00:00",
+   "summary": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is already available in both Regions. This expansion helps government agencies and…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
+   "published": "2026-12-17T18:00:00+00:00",
+   "summary": "Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a new tool that helps you plan your Amazon EVS host and storage…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon CloudWatch now supports AWS Config configuration items",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
+   "published": "2026-12-17T18:00:00+00:00",
+   "summary": "Amazon CloudWatch now supports ingestion of AWS Config configuration items (CIs), so you can analyze changes to AWS resource configurations alongside operational telemetry in CloudWatch and Amazon CloudWatch Omni . AWS Config records a CI each time a resource changes, giving…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon S3 server access logs now support field selection through Amazon CloudWatch",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch",
+   "published": "2026-12-17T17:00:00+00:00",
+   "summary": "Amazon S3 server access logs delivered through Amazon CloudWatch Logs let you choose which logging fields to include. Leave out the fields you don't need to reduce the size of your logs and the cost of storing and ingesting them. Keep only the details that matter for security…",
+   "thumbnail": null
+  },
+  {
    "title": "AWS announces Payment Threshold to help customers anticipate unexpected charges",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payment-threshold/",
    "published": "2026-12-17T17:00:00+00:00",
    "summary": "Starting today, eligible customers paying by credit or debit card can view their Payment Threshold on the Payments page of the AWS Billing and Cost Management console. Your Payment Threshold is the amount of usage AWS lets you accrue in a billing month before it verifies your…",
+   "thumbnail": null
+  },
+  {
+   "title": "Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview",
+   "published": "2026-12-17T17:00:00+00:00",
+   "summary": "Today, AWS announces the preview of database cluster groups for Amazon Aurora PostgreSQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clusters. With…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS User Experience Customization is now available in the AWS GovCloud (US) Regions",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-uxc-aws-regions-aws-govcloud-us",
+   "published": "2026-12-17T17:00:00+00:00",
+   "summary": "AWS User Experience Customization (UXC) is now available in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. With UXC, account administrators can set a custom account color and control which services and Regions appear in the AWS Management Console for authorized…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon EC2 C9g, C9gd, M9g, and M9gd instances are now available in AWS Asia Pacific (Mumbai) region",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/",
+   "published": "2026-12-17T16:00:00+00:00",
+   "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g, C9gd, M9g, and M9gd instances are available in the AWS Asia Pacific (Mumbai) region. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price…",
    "thumbnail": null
   },
   {
@@ -18,6 +123,69 @@
    "thumbnail": null
   },
   {
+   "title": "Amazon RDS for Db2 now supports CloudWatch Database Insights",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights",
+   "published": "2026-12-17T08:09:00+00:00",
+   "summary": "Amazon Relational Database Service (Amazon RDS) for Db2 now supports Amazon CloudWatch Database Insights – Standard and Advanced modes. You can now monitor your RDS for Db2 instances in one view, with curated dashboards for database load, wait events, top SQL, and operating…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Polly adds 6 new languages and eleven new voices to the Generative engine",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices/",
+   "published": "2026-12-17T08:00:00+00:00",
+   "summary": "Today, we are announcing the general availability of 6 new languages and eleven new voices on the Amazon Polly Generative engine. Each new language comes with one voice: Slovak (Lubomír), Galician (Tereixa), Hungarian (Gergely), Basque (Maitane), Turkish (Burcu), and Catalan…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
+   "published": "2026-12-17T08:00:00+00:00",
+   "summary": "AWS Lambda now supports layers as an AWS resource. A layer is the parent of its layer versions. Platform and security teams can create, view, update, and delete a layer, tag the layer, and use IAM policies, including attribute-based access control (ABAC), to manage permissions…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Connect Customer now supports persisted flow attributes",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-persist-flow-attributes/",
+   "published": "2026-12-17T08:00:00+00:00",
+   "summary": "Amazon Connect Customer now supports persisted flow attributes, enabling you to capture information such as a customer verification result once and reuse it across your customer experience flows and modules during the same interaction. To learn more about this feature, see the…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Deadline Cloud now supports ComfyUI",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-deadline-cloud-now-supports-comfyui/",
+   "published": "2026-12-17T08:00:00+00:00",
+   "summary": "AWS Deadline Cloud now supports ComfyUI with a new submitter that lets you send ComfyUI workflows to Deadline Cloud as render jobs. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing/",
+   "published": "2026-12-17T08:00:00+00:00",
+   "summary": "Amazon SageMaker AI Flexible Training Plans now integrate with AWS Resource Access Manager (AWS RAM), so you can share a training plan you own with other AWS accounts in your organization. Teams in those accounts can run workloads on the plan's reserved GPU capacity without…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon SageMaker Flexible Training Plans now support training and inference on same capacity",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-fungibility/",
+   "published": "2026-12-17T08:00:00+00:00",
+   "summary": "Amazon SageMaker AI Flexible Training Plans can now be associated with more than one SageMaker AI resource type. You can run SageMaker training jobs, SageMaker HyperPod clusters, SageMaker Inference endpoints and SageMaker Studio apps, on the same plan's reserved capacity. This…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon SES introduces a health page in Virtual Deliverability Manager",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-vdm-healthpage/",
+   "published": "2026-12-17T08:00:00+00:00",
+   "summary": "Amazon Simple Email Service (SES) now offers a health page in Virtual Deliverability Manager (VDM) that gives each account a health score from 0 to 100 and shows the recommendations that lower it. The health page updates the Advisor page and helps you move from identifying a…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Marketplace sellers can now set a custom disbursement frequency",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/marketplace-disbursement-frequency/",
+   "published": "2026-12-17T08:00:00+00:00",
+   "summary": "AWS Marketplace sellers can now choose how often they receive disbursements by setting a custom frequency of every 2 to 14 days. Until now, sellers could choose only a daily or monthly schedule. A custom frequency gives sellers more control over their cash flow without switching…",
+   "thumbnail": null
+  },
+  {
    "title": "Amazon SES now helps identify auto-replies in event notifications",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-autoreply-event/",
    "published": "2026-12-17T08:00:00+00:00",
@@ -25,192 +193,24 @@
    "thumbnail": null
   },
   {
+   "title": "AWS Partner Central now supports AWS Marketplace disbursement settings",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/partner-central-disbursement-settings/",
+   "published": "2026-12-17T08:00:00+00:00",
+   "summary": "AWS Marketplace sellers can now manage bank accounts and disbursement methods on the new Disbursements page in AWS Partner Central. Until now, sellers could manage these settings only in the AWS Marketplace Management Portal (AMMP). On the Disbursements page, sellers can add…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS WAF now detects Agentic Offensive Framework infrastructure",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/",
+   "published": "2026-12-17T08:00:00+00:00",
+   "summary": "Today AWS WAF updated the IP reputation list managed rule group to help customers detect IP addresses associated with Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStrike, PentAGI, RedAmon, RedCell, ScopeWeaver, Strix, and Xalgorix…",
+   "thumbnail": null
+  },
+  {
    "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
    "published": "2026-12-16T23:00:00+00:00",
    "summary": "AWS Partners, Managed Service Providers (MSPs), and central IT teams can now use Cross Organization Delegation and Access (CODA), a new feature of AWS Identity and Access Management, to securely manage multiple customer AWS accounts at scale. Previously, providers had to…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (Thailand) region",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-thailand/",
-   "published": "2026-12-16T22:00:00+00:00",
-   "summary": "Amazon EC2 High Memory U7i-8TB instances (u7i-8tb.112xlarge) are now available in the AWS Asia Pacific (Thailand) region. U7i instances are part of the AWS 7th generation and are powered by custom fourth generation Intel Xeon Scalable processors (Sapphire Rapids). U7i-8TB…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Aurora DSQL now supports savepoints",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
-   "published": "2026-12-16T21:55:00+00:00",
-   "summary": "Amazon Aurora DSQL now supports savepoints with the PostgreSQL SAVEPOINT, RELEASE SAVEPOINT, and ROLLBACK TO SAVEPOINT commands. You can undo part of a transaction, or recover from an error, without restarting the whole transaction. A savepoint marks a point inside a…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/",
-   "published": "2026-12-16T19:58:00+00:00",
-   "summary": "Amazon FSx for OpenZFS is increasing the maximum number of volumes per file system by up to 16x, and user and group quotas per volume by up to 20x, allowing you to run even more workloads on your file systems to simplify administration and optimize costs. Amazon FSx for OpenZFS…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon WorkSpaces Applications introduces WorkSpaces network optimization",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-workspaces-applications-network-optimization/",
-   "published": "2026-12-16T19:00:00+00:00",
-   "summary": "Today, Amazon WorkSpaces Applications announced WorkSpaces network optimization, which will help in improving streaming responsiveness and stability for users who are far from the AWS Region where their fleets are hosted. When WorkSpaces network optimization is enabled, users'…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
-   "published": "2026-12-16T17:58:00+00:00",
-   "summary": "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (Stockholm) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4.5 GHz, deliver up to 30% higher performance, and up to…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark",
-   "published": "2026-12-16T17:15:00+00:00",
-   "summary": "AWS Clean Rooms now supports larger worker types of up to 32 vCPUs with 244 GB of memory for PySpark analyses, letting you run more compute and memory-intensive workloads. Previously, the largest worker type available was 16 vCPUs with 120 GB of memory. Larger workers can help…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
-   "published": "2026-12-16T17:13:00+00:00",
-   "summary": "Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer, so you can securely connect your customer experiences to business systems. Data requests in agentic CX designer allow you to retrieve information such as order status, account…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon RDS for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mariadb-community-versions/",
-   "published": "2026-12-16T17:00:00+00:00",
-   "summary": "Starting today, Amazon Relational Database Service (Amazon RDS) for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4, the latest minor released by community MariaDB. We recommend upgrading to the newer minor versions to accept fixes for Common…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon ElastiCache now supports Valkey 9.2",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-elasticache-valkey-9-2/",
-   "published": "2026-12-16T17:00:00+00:00",
-   "summary": "Amazon ElastiCache now supports Valkey 9.2, bringing the latest community-driven innovations from the Valkey open source project. Customers use ElastiCache to cache in front of databases and AI applications, and to run latency-sensitive, read-heavy workloads like gaming…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon RDS simplifies encryption changes and cross-account snapshot restores",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-simplifies-encryption-changes-cross-account-snapshot-restores/",
-   "published": "2026-12-16T16:30:00+00:00",
-   "summary": "Amazon RDS now supports encrypting an unencrypted DB instance, or changing the AWS KMS key of an encrypted one, when you restore from a DB snapshot, restore to a point in time, or create a read replica. Separately, you can now restore a DB instance directly from an encrypted DB…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon ECS Managed Instances now supports configuring Amazon EBS volume type, IOPS, and throughput",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-managed-instance-ebs-configuration/",
-   "published": "2026-12-16T15:00:00+00:00",
-   "summary": "Amazon Elastic Container Service (Amazon ECS) Managed Instances now lets you configure the volume type, IOPS, and throughput of the Amazon Elastic Block Store (Amazon EBS) data volume attached to each instance. You can give I/O-intensive workloads, such as those that pull large…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Security Hub now includes core capabilities at no additional charge",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
-   "published": "2026-12-16T14:00:00+00:00",
-   "summary": "AWS Security Hub now offers a core set of capabilities at no additional charge. You no longer need the Security Hub Essentials plan to use Security Hub. Enable Security Hub to view, triage and respond to findings from the AWS security services you use in one place. Add the…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS IAM Identity Center now supports multiple external identity providers",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
-   "published": "2026-12-16T08:00:00+00:00",
-   "summary": "AWS IAM Identity Center now lets you connect up to three external identity providers (IdPs) to a single IAM Identity Center instance. You can connect SAML 2.0 IdPs, such as Okta, Microsoft Entra ID, or Ping Identity, and each IdP provisions its own users and groups. Your users…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon CloudWatch Logs subscription filters now support OpenTelemetry Protocol delivery",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-logs-otlp-delivery/",
-   "published": "2026-12-16T08:00:00+00:00",
-   "summary": "Amazon CloudWatch Logs subscription filters can now deliver logs and traces directly to OpenTelemetry Protocol (OTLP) endpoints over HTTP. Subscription filters give you near real-time delivery of log and trace events from CloudWatch to destinations such as Amazon Kinesis Data…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/",
-   "published": "2026-12-16T05:01:00+00:00",
-   "summary": "DynamoDB caching with Amazon ElastiCache Serverless for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. DynamoDB caching is a serverless alternative to Amazon DynamoDB Accelerator (DAX) that delivers sub-millisecond read latency for frequently…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
-   "published": "2026-12-15T22:56:00+00:00",
-   "summary": "AWS HealthOmics now supports reading run inputs from Amazon S3 buckets that use a Requester Pays configuration, removing the need to copy shared genomics datasets into your own S3 buckets prior to your runs. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Private CA now supports synchronous issuance and higher request rates",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/",
-   "published": "2026-12-15T20:00:00+00:00",
-   "summary": "AWS Private Certificate Authority (AWS Private CA) now supports synchronous certificate issuance and higher request rates for issuing certificates. Applications, workloads, and devices can get certificates when they need them, including during demand spikes from employee…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Connect Customer now provides APIs to manage agent time-off requests and balances",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api/",
-   "published": "2026-12-15T19:16:00+00:00",
-   "summary": "Amazon Connect Customer now provides APIs to manage agent time-off requests and balances, enabling you to build integrations between Connect Customer and your existing human resources (HR) systems. Using these APIs, you can programmatically create, view, approve, reject, and…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Connect Customer now provides an event stream for agent time-off events",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-event-stream/",
-   "published": "2026-12-15T19:04:00+00:00",
-   "summary": "Amazon Connect Customer now provides an event stream for agent time-off events, enabling you to keep your human resource (HR) systems in sync with time-off request activity in Connect Customer. Time-off request events including creation, approval, rejection, and cancellation…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Quick extends trusted identity propagation to IAM-federated users",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users/",
-   "published": "2026-12-15T18:52:00+00:00",
-   "summary": "AWS Quick now supports trusted identity propagation for IAM-federated users. When users query data through the Amazon Redshift and Amazon Athena connectors, or retrieve content from Amazon Bedrock managed knowledge bases, Quick passes each user's identity with the request, and…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Connect Customer now supports automated evaluations in two new AWS Regions",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/",
-   "published": "2026-12-15T18:00:00+00:00",
-   "summary": "Amazon Connect Customer now supports automated performance evaluations of human and AI agents in the Africa (Cape Town) and Asia Pacific (Seoul) Regions. Managers can describe evaluation criteria in natural language, use AI to evaluate up to 100% of customer contacts, and get…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Direct Connect announces new location near Santiago, Chile",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-santiago-scala/",
-   "published": "2026-12-15T17:00:00+00:00",
-   "summary": "Today, AWS announced a new AWS Direct Connect location at the Scala Data Centers Huechuraba campus near Santiago, Chile. This is the second Direct Connect location in Chile. From this location, you can establish private, direct network access to all public AWS Regions (except…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Deadline Cloud now supports multi-region fleets",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-multi-region-fleets/",
-   "published": "2026-12-15T17:00:00+00:00",
-   "summary": "AWS Deadline Cloud now supports multi-region Service-Managed Fleets, allowing one fleet to run workers across multiple AWS Regions. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Cost Categories now supports Amazon Bedrock product attributes",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/",
-   "published": "2026-12-15T14:37:00+00:00",
-   "summary": "AWS Cost Categories now supports Amazon Bedrock product attributes in cost category rules, so you can assign Bedrock costs by model, model provider, inference type, and feature. These are the same attributes available in AWS Cost Explorer, AWS Budgets, and AWS Cost Management…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/",
-   "published": "2026-12-15T08:00:00+00:00",
-   "summary": "On November 20, AWS Marketplace launched the ability for sellers to manage tax settings, tax documents, and invoices in AWS Partner Central. These items have moved from the AWS Marketplace Management Portal to Settings > Tax and invoices. Sellers can now manage their tax…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon SES Mail Manager now logs SMTP relay rejections",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ses-mail-manager-smtp-relay-logs/",
-   "published": "2026-12-15T08:00:00+00:00",
-   "summary": "Amazon Simple Email Service (SES) Mail Manager rule set logs now identify each recipient that a destination mail server rejects during an SMTP relay action, and include details about the resources each rule action used. SES Mail Manager provides a centralized gateway to manage…",
    "thumbnail": null
   }
  ]
