@@ -4,10 +4,52 @@
  "role": "launches",
  "items": [
   {
+   "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+   "published": "2026-12-18T22:43:00+00:00",
+   "summary": "AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates account provisioning and customization in AWS Control Tower environments using Terraform. Version 1.25.0 adds two capabilities to the…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
+   "published": "2026-12-18T19:32:00+00:00",
+   "summary": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering. Each of the three peered Regions has its own endpoint and a full copy of your data, and applications in all three Regions read and write to one strongly consistent database. Until now, a multi-Region…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
+   "published": "2026-12-18T19:23:00+00:00",
+   "summary": "Amazon Aurora DSQL now supports PostgreSQL triggers. A trigger runs a function automatically when an INSERT, UPDATE, or DELETE changes a table or view. You can run a trigger before or after the operation, once for each modified row or once for each statement and use INSTEAD OF…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
+   "published": "2026-12-18T18:00:00+00:00",
+   "summary": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS GovCloud (US-West) Region. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon EC2 G7 instances now available in additional Regions",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
+   "published": "2026-12-18T18:00:00+00:00",
+   "summary": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS Israel (Tel Aviv), Asia Pacific (Seoul, Tokyo) and Canada (Central) Regions. G7 instances deliver up to 4.6x AI inference performance and…",
+   "thumbnail": null
+  },
+  {
    "title": "AWS Lambda durable functions now supports stopping executions in bulk",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
    "published": "2026-12-18T17:37:00+00:00",
    "summary": "AWS Lambda durable functions now supports stopping durable executions in bulk. When a bug or operational incident results in the need to stop multiple durable executions, you can now stop a set of executions with a single API request, simplifying operations when running at scale…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark/",
+   "published": "2026-12-18T17:15:00+00:00",
+   "summary": "AWS Clean Rooms now supports larger worker types of up to 32 vCPUs with 244 GB of memory for PySpark analyses, letting you run more compute and memory-intensive workloads. Previously, the largest worker type available was 16 vCPUs with 120 GB of memory. Larger workers can help…",
    "thumbnail": null
   },
   {
@@ -18,10 +60,52 @@
    "thumbnail": null
   },
   {
+   "title": "Amazon RDS for Db2 now supports major version upgrades to Db2 12.1",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade",
+   "published": "2026-12-18T08:08:00+00:00",
+   "summary": "Amazon Relational Database Service (Amazon RDS) for Db2 now supports in-place major version upgrades from Db2 11.5 to Db2 12.1.5 and later.​ ​​​You can upgrade by modifying the DB instance using the AWS Management Console, the AWS Command Line Interface (AWS CLI), or the Amazon…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon VPC IPAM policies now support Network Load Balancers",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
+   "published": "2026-12-18T08:00:00+00:00",
+   "summary": "Amazon Virtual Private Cloud (VPC) IP Address Manager (IPAM) policies now let you control which public IPv4 addresses your internet-facing Network Load Balancers (NLBs) use. You can now centrally configure and enforce IP allocation strategies for NLBs across AWS accounts and AWS…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Interconnect - last mile launches partner discovery service",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-discovery/",
+   "published": "2026-12-18T08:00:00+00:00",
+   "summary": "Today, AWS announced a discovery service for AWS Interconnect - last mile. You can now see which last mile providers can connect your location to AWS, without contacting them one by one. You can also compare their installation times, SLAs, and supported bandwidth, then start…",
+   "thumbnail": null
+  },
+  {
    "title": "Amazon SES now supports automatic domain verification with Domain Connect",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
    "published": "2026-12-18T08:00:00+00:00",
    "summary": "Amazon Simple Email Service (SES) now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a customer’s behalf. Previously, verifying a sending domain required customers to…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
+   "published": "2026-12-18T08:00:00+00:00",
+   "summary": "Amazon Bedrock now adds in-region inference support for Claude Opus 5.5 in the Asia Pacific (Seoul) Region. Customers in regulated industries, including financial services, healthcare, and the public sector, can now use Anthropic's most capable Opus model while keeping inference…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS WAF introduces granular IP category labels for anonymization sources",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+   "published": "2026-12-18T08:00:00+00:00",
+   "summary": "AWS WAF now automatically labels requests from anonymizing sources with granular IP categories, such as residential proxies, open proxies, VPNs, and Tor network nodes. When the provider of the anonymizing source can be identified, AWS WAF also labels the request with the…",
+   "thumbnail": null
+  },
+  {
+   "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
+   "published": "2026-12-18T08:00:00+00:00",
+   "summary": "Amazon SageMaker AI Generative AI Inference Recommendations now lets customers set numeric performance targets. Customers enter targets such as p90 end-to-end latency of 8,500 milliseconds or less, at least 20 requests per second, or at most $1.00 per million output tokens…",
    "thumbnail": null
   },
   {
@@ -60,17 +144,17 @@
    "thumbnail": null
   },
   {
-   "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
-   "published": "2026-12-17T18:00:00+00:00",
-   "summary": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is already available in both Regions. This expansion helps government agencies and…",
-   "thumbnail": null
-  },
-  {
    "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
    "published": "2026-12-17T18:00:00+00:00",
    "summary": "Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a new tool that helps you plan your Amazon EVS host and storage…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
+   "published": "2026-12-17T18:00:00+00:00",
+   "summary": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is already available in both Regions. This expansion helps government agencies and…",
    "thumbnail": null
   },
   {
@@ -127,90 +211,6 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights",
    "published": "2026-12-17T08:09:00+00:00",
    "summary": "Amazon Relational Database Service (Amazon RDS) for Db2 now supports Amazon CloudWatch Database Insights – Standard and Advanced modes. You can now monitor your RDS for Db2 instances in one view, with curated dashboards for database load, wait events, top SQL, and operating…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Polly adds 6 new languages and eleven new voices to the Generative engine",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices/",
-   "published": "2026-12-17T08:00:00+00:00",
-   "summary": "Today, we are announcing the general availability of 6 new languages and eleven new voices on the Amazon Polly Generative engine. Each new language comes with one voice: Slovak (Lubomír), Galician (Tereixa), Hungarian (Gergely), Basque (Maitane), Turkish (Burcu), and Catalan…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
-   "published": "2026-12-17T08:00:00+00:00",
-   "summary": "AWS Lambda now supports layers as an AWS resource. A layer is the parent of its layer versions. Platform and security teams can create, view, update, and delete a layer, tag the layer, and use IAM policies, including attribute-based access control (ABAC), to manage permissions…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Connect Customer now supports persisted flow attributes",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-persist-flow-attributes/",
-   "published": "2026-12-17T08:00:00+00:00",
-   "summary": "Amazon Connect Customer now supports persisted flow attributes, enabling you to capture information such as a customer verification result once and reuse it across your customer experience flows and modules during the same interaction. To learn more about this feature, see the…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Deadline Cloud now supports ComfyUI",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-deadline-cloud-now-supports-comfyui/",
-   "published": "2026-12-17T08:00:00+00:00",
-   "summary": "AWS Deadline Cloud now supports ComfyUI with a new submitter that lets you send ComfyUI workflows to Deadline Cloud as render jobs. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing/",
-   "published": "2026-12-17T08:00:00+00:00",
-   "summary": "Amazon SageMaker AI Flexible Training Plans now integrate with AWS Resource Access Manager (AWS RAM), so you can share a training plan you own with other AWS accounts in your organization. Teams in those accounts can run workloads on the plan's reserved GPU capacity without…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon SageMaker Flexible Training Plans now support training and inference on same capacity",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-fungibility/",
-   "published": "2026-12-17T08:00:00+00:00",
-   "summary": "Amazon SageMaker AI Flexible Training Plans can now be associated with more than one SageMaker AI resource type. You can run SageMaker training jobs, SageMaker HyperPod clusters, SageMaker Inference endpoints and SageMaker Studio apps, on the same plan's reserved capacity. This…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon SES introduces a health page in Virtual Deliverability Manager",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-vdm-healthpage/",
-   "published": "2026-12-17T08:00:00+00:00",
-   "summary": "Amazon Simple Email Service (SES) now offers a health page in Virtual Deliverability Manager (VDM) that gives each account a health score from 0 to 100 and shows the recommendations that lower it. The health page updates the Advisor page and helps you move from identifying a…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Marketplace sellers can now set a custom disbursement frequency",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/marketplace-disbursement-frequency/",
-   "published": "2026-12-17T08:00:00+00:00",
-   "summary": "AWS Marketplace sellers can now choose how often they receive disbursements by setting a custom frequency of every 2 to 14 days. Until now, sellers could choose only a daily or monthly schedule. A custom frequency gives sellers more control over their cash flow without switching…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon SES now helps identify auto-replies in event notifications",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-autoreply-event/",
-   "published": "2026-12-17T08:00:00+00:00",
-   "summary": "Amazon Simple Email Service (SES) now helps you identify auto-replies, such as out-of-office messages through a new bounce subtype. Previously, SES reported an auto-reply the same way as a temporary delivery problem, which made it hard to know whether an email actually reached…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Partner Central now supports AWS Marketplace disbursement settings",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/partner-central-disbursement-settings/",
-   "published": "2026-12-17T08:00:00+00:00",
-   "summary": "AWS Marketplace sellers can now manage bank accounts and disbursement methods on the new Disbursements page in AWS Partner Central. Until now, sellers could manage these settings only in the AWS Marketplace Management Portal (AMMP). On the Disbursements page, sellers can add…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS WAF now detects Agentic Offensive Framework infrastructure",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/",
-   "published": "2026-12-17T08:00:00+00:00",
-   "summary": "Today AWS WAF updated the IP reputation list managed rule group to help customers detect IP addresses associated with Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStrike, PentAGI, RedAmon, RedCell, ScopeWeaver, Strix, and Xalgorix…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
-   "published": "2026-12-16T23:00:00+00:00",
-   "summary": "AWS Partners, Managed Service Providers (MSPs), and central IT teams can now use Cross Organization Delegation and Access (CODA), a new feature of AWS Identity and Access Management, to securely manage multiple customer AWS accounts at scale. Previously, providers had to…",
    "thumbnail": null
   }
  ]
