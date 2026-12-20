@@ -67,6 +67,13 @@
    "thumbnail": null
   },
   {
+   "title": "Amazon SES now supports automatic domain verification with Domain Connect",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
+   "published": "2026-12-18T08:00:00+00:00",
+   "summary": "Amazon Simple Email Service (SES) now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a customer’s behalf. Previously, verifying a sending domain required customers to…",
+   "thumbnail": null
+  },
+  {
    "title": "Amazon VPC IPAM policies now support Network Load Balancers",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
    "published": "2026-12-18T08:00:00+00:00",
@@ -81,13 +88,6 @@
    "thumbnail": null
   },
   {
-   "title": "Amazon SES now supports automatic domain verification with Domain Connect",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
-   "published": "2026-12-18T08:00:00+00:00",
-   "summary": "Amazon Simple Email Service (SES) now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a customer’s behalf. Previously, verifying a sending domain required customers to…",
-   "thumbnail": null
-  },
-  {
    "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
    "published": "2026-12-18T08:00:00+00:00",
@@ -95,17 +95,17 @@
    "thumbnail": null
   },
   {
-   "title": "AWS WAF introduces granular IP category labels for anonymization sources",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
-   "published": "2026-12-18T08:00:00+00:00",
-   "summary": "AWS WAF now automatically labels requests from anonymizing sources with granular IP categories, such as residential proxies, open proxies, VPNs, and Tor network nodes. When the provider of the anonymizing source can be identified, AWS WAF also labels the request with the…",
-   "thumbnail": null
-  },
-  {
    "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
    "published": "2026-12-18T08:00:00+00:00",
    "summary": "Amazon SageMaker AI Generative AI Inference Recommendations now lets customers set numeric performance targets. Customers enter targets such as p90 end-to-end latency of 8,500 milliseconds or less, at least 20 requests per second, or at most $1.00 per million output tokens…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS WAF introduces granular IP category labels for anonymization sources",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+   "published": "2026-12-18T08:00:00+00:00",
+   "summary": "AWS WAF now automatically labels requests from anonymizing sources with granular IP categories, such as residential proxies, open proxies, VPNs, and Tor network nodes. When the provider of the anonymizing source can be identified, AWS WAF also labels the request with the…",
    "thumbnail": null
   },
   {
@@ -144,17 +144,17 @@
    "thumbnail": null
   },
   {
-   "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
-   "published": "2026-12-17T18:00:00+00:00",
-   "summary": "Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a new tool that helps you plan your Amazon EVS host and storage…",
-   "thumbnail": null
-  },
-  {
    "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
    "published": "2026-12-17T18:00:00+00:00",
    "summary": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is already available in both Regions. This expansion helps government agencies and…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
+   "published": "2026-12-17T18:00:00+00:00",
+   "summary": "Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a new tool that helps you plan your Amazon EVS host and storage…",
    "thumbnail": null
   },
   {
