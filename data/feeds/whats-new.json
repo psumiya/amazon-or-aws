@@ -4,10 +4,66 @@
  "role": "launches",
  "items": [
   {
+   "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
+   "published": "2026-12-21T20:25:00+00:00",
+   "summary": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the AWS GovCloud (US-West) and AWS GovCloud (US-East) Regions. Claude Sonnet 5.6 is generally available, and Claude Opus 5.6 is…",
+   "thumbnail": null
+  },
+  {
+   "title": "OpenAI Voyager program is now available to AWS customers in gated preview",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/",
+   "published": "2026-12-21T16:06:00+00:00",
+   "summary": "Starting today, the Voyager program from OpenAI is available to AWS customers in gated preview. Voyager gives eligible organizations earlier access to the most advanced AI capabilities from OpenAI so they can explore new approaches to difficult problems that need frontier-level…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Connect Customer simplifies Cases APIs for faster integration",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-simplifies-cases-apis",
+   "published": "2026-12-21T16:00:00+00:00",
+   "summary": "Amazon Connect Customer simplifies more than 20 Cases APIs, helping developers integrate Cases into custom agent workspaces and business applications with fewer API calls and less code. Developers can now refer to fields, templates, layouts, and case rules by name and to cases…",
+   "thumbnail": null
+  },
+  {
+   "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/",
+   "published": "2026-12-21T15:00:00+00:00",
+   "summary": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work. Claude Opus 5.6 is the most intelligent Claude Opus model for complex coding and professional work. It can work for hours, understand large code bases, and…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Storage Gateway now supports LDAPS for Active Directory on S3 File Gateway",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/storage-gateway-ldaps-s3-file-gateway/",
+   "published": "2026-12-21T13:00:00+00:00",
+   "summary": "AWS Storage Gateway now supports LDAP over TLS (LDAPS) between Amazon S3 File Gateway and Microsoft Active Directory for SMB file shares. This encrypts directory traffic between your gateway and your domain controllers. Many organizations require LDAPS for all Active Directory…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon SQS now supports up to 100 message attributes",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-sqs-100-message-attributes/",
+   "published": "2026-12-21T08:00:00+00:00",
+   "summary": "Amazon Simple Queue Service (Amazon SQS) now supports up to 100 message attributes per message, increased from 10, so you can attach richer metadata to messages sent to your standard and FIFO queues. Amazon Simple Notification Service (Amazon SNS) subscriptions that deliver to…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon WorkSpaces Applications adds AWS PrivateLink for Windows Desktop OS",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-apps-privatelink-windows-byol/",
+   "published": "2026-12-21T08:00:00+00:00",
+   "summary": "Amazon WorkSpaces Applications now supports AWS PrivateLink for Windows Desktop operating system (BYOL) workloads, enabling you to stream business-critical applications requiring Windows Desktop operating systems like Windows 11 while keeping all network traffic on the AWS…",
+   "thumbnail": null
+  },
+  {
    "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
    "published": "2026-12-18T22:43:00+00:00",
    "summary": "AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates account provisioning and customization in AWS Control Tower environments using Terraform. Version 1.25.0 adds two capabilities to the…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Payment Cryptography now available in Asia Pacific (New Zealand)",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-payment-cryptography-asia/",
+   "published": "2026-12-18T21:00:00+00:00",
+   "summary": "AWS Payment Cryptography is now available in the Asia Pacific (New Zealand) Region, expanding the service's global footprint. Customers with latency-sensitive payment applications can now build, deploy, or migrate workloads in New Zealand without relying on cross-region support…",
    "thumbnail": null
   },
   {
@@ -109,6 +165,13 @@
    "thumbnail": null
   },
   {
+   "title": "AWS IAM Identity Center now supports disabling and enabling users through the Identity Store API",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-store-disable-enable-users/",
+   "published": "2026-12-18T08:00:00+00:00",
+   "summary": "AWS IAM Identity Center helps you configure the single sign-on experience of your workforce to AWS accounts and applications. You can now disable and enable users in your Identity Center directory through the Identity Store UpdateUser API. Previously, you could disable or enable…",
+   "thumbnail": null
+  },
+  {
    "title": "Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-december-2026-mrp/",
    "published": "2026-12-18T04:15:00+00:00",
@@ -148,69 +211,6 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
    "published": "2026-12-17T18:00:00+00:00",
    "summary": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is already available in both Regions. This expansion helps government agencies and…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
-   "published": "2026-12-17T18:00:00+00:00",
-   "summary": "Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a new tool that helps you plan your Amazon EVS host and storage…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon CloudWatch now supports AWS Config configuration items",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
-   "published": "2026-12-17T18:00:00+00:00",
-   "summary": "Amazon CloudWatch now supports ingestion of AWS Config configuration items (CIs), so you can analyze changes to AWS resource configurations alongside operational telemetry in CloudWatch and Amazon CloudWatch Omni . AWS Config records a CI each time a resource changes, giving…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon S3 server access logs now support field selection through Amazon CloudWatch",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch",
-   "published": "2026-12-17T17:00:00+00:00",
-   "summary": "Amazon S3 server access logs delivered through Amazon CloudWatch Logs let you choose which logging fields to include. Leave out the fields you don't need to reduce the size of your logs and the cost of storing and ingesting them. Keep only the details that matter for security…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS announces Payment Threshold to help customers anticipate unexpected charges",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payment-threshold/",
-   "published": "2026-12-17T17:00:00+00:00",
-   "summary": "Starting today, eligible customers paying by credit or debit card can view their Payment Threshold on the Payments page of the AWS Billing and Cost Management console. Your Payment Threshold is the amount of usage AWS lets you accrue in a billing month before it verifies your…",
-   "thumbnail": null
-  },
-  {
-   "title": "Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview",
-   "published": "2026-12-17T17:00:00+00:00",
-   "summary": "Today, AWS announces the preview of database cluster groups for Amazon Aurora PostgreSQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clusters. With…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS User Experience Customization is now available in the AWS GovCloud (US) Regions",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-uxc-aws-regions-aws-govcloud-us",
-   "published": "2026-12-17T17:00:00+00:00",
-   "summary": "AWS User Experience Customization (UXC) is now available in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. With UXC, account administrators can set a custom account color and control which services and Regions appear in the AWS Management Console for authorized…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon EC2 C9g, C9gd, M9g, and M9gd instances are now available in AWS Asia Pacific (Mumbai) region",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/",
-   "published": "2026-12-17T16:00:00+00:00",
-   "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g, C9gd, M9g, and M9gd instances are available in the AWS Asia Pacific (Mumbai) region. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon WorkSpaces Applications adds storage connector re-authentication",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/",
-   "published": "2026-12-17T16:00:00+00:00",
-   "summary": "Amazon WorkSpaces Applications now supports re-authentication for external storage connectors, allowing customers to require users to re-authenticate their Google Drive and Microsoft OneDrive credentials at the start of each streaming session. Previously, users who connected via…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon RDS for Db2 now supports CloudWatch Database Insights",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights",
-   "published": "2026-12-17T08:09:00+00:00",
-   "summary": "Amazon Relational Database Service (Amazon RDS) for Db2 now supports Amazon CloudWatch Database Insights – Standard and Advanced modes. You can now monitor your RDS for Db2 instances in one view, with curated dashboards for database load, wait events, top SQL, and operating…",
    "thumbnail": null
   }
  ]
