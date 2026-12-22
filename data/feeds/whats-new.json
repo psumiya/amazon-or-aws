@@ -4,10 +4,45 @@
  "role": "launches",
  "items": [
   {
+   "title": "Amazon VPC now supports custom rule limits for individual security groups",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
+   "published": "2026-12-21T23:31:00+00:00",
+   "summary": "Amazon Virtual Private Cloud (Amazon VPC) now lets you configure the maximum number of inbound or outbound rules for each security group. This way, you can set up different rule limits on different security groups. A security group acts as a virtual firewall for your EC2…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/",
+   "published": "2026-12-21T23:12:00+00:00",
+   "summary": "AWS Deadline Cloud now tracks worker compute costs that accrue outside of job sessions, including worker startup, shutdown, and idle time between sessions. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation…",
+   "thumbnail": null
+  },
+  {
    "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
    "published": "2026-12-21T20:25:00+00:00",
    "summary": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the AWS GovCloud (US-West) and AWS GovCloud (US-East) Regions. Claude Sonnet 5.6 is generally available, and Claude Opus 5.6 is…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Connect Customer adds 50 new voices for agentic self-service",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/",
+   "published": "2026-12-21T20:13:00+00:00",
+   "summary": "Amazon Connect Customer adds 50 new voices for agentic self-service across 36 existing locales, bringing the total to more than 200 voice options. With this launch, you can deliver natural conversations in the languages your customers prefer, with a wider range of human-sounding…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/",
+   "published": "2026-12-21T20:00:00+00:00",
+   "summary": "Amazon Connect Customer Profiles supports global resiliency for your customer data stored within Amazon Connect Customer. You configure Customer Profiles once in the source Region, and the service copies the customer profile configuration, calculated attribute definitions, and…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon Connect Customer now supports four new locales for agentic voice experiences",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales/",
+   "published": "2026-12-21T18:30:00+00:00",
+   "summary": "Amazon Connect Customer now supports four new locales for agentic voice, with 18 new natural-sounding voices across Catalan (ca-ES), Basque (eu-ES), Galician (gl-ES), and Cantonese (zh-HK). With this launch, you can deliver natural, human-like voice AI experiences to a broader…",
    "thumbnail": null
   },
   {
@@ -22,6 +57,13 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-simplifies-cases-apis",
    "published": "2026-12-21T16:00:00+00:00",
    "summary": "Amazon Connect Customer simplifies more than 20 Cases APIs, helping developers integrate Cases into custom agent workspaces and business applications with fewer API calls and less code. Developers can now refer to fields, templates, layouts, and case rules by name and to cases…",
+   "thumbnail": null
+  },
+  {
+   "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
+   "published": "2026-12-21T16:00:00+00:00",
+   "summary": "Starting today, eligible customers can access Daybreak Red: GPT-6.2 Cyber from OpenAI on Amazon Bedrock. GPT-6.2 Cyber is a part of Daybreak, the cyber defense initiative from OpenAI that gives defenders governed access to frontier AI for cybersecurity work. Daybreak Red…",
    "thumbnail": null
   },
   {
@@ -123,13 +165,6 @@
    "thumbnail": null
   },
   {
-   "title": "Amazon SES now supports automatic domain verification with Domain Connect",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
-   "published": "2026-12-18T08:00:00+00:00",
-   "summary": "Amazon Simple Email Service (SES) now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a customer’s behalf. Previously, verifying a sending domain required customers to…",
-   "thumbnail": null
-  },
-  {
    "title": "Amazon VPC IPAM policies now support Network Load Balancers",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
    "published": "2026-12-18T08:00:00+00:00",
@@ -144,10 +179,24 @@
    "thumbnail": null
   },
   {
+   "title": "Amazon SES now supports automatic domain verification with Domain Connect",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
+   "published": "2026-12-18T08:00:00+00:00",
+   "summary": "Amazon Simple Email Service (SES) now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a customer’s behalf. Previously, verifying a sending domain required customers to…",
+   "thumbnail": null
+  },
+  {
    "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
    "published": "2026-12-18T08:00:00+00:00",
    "summary": "Amazon Bedrock now adds in-region inference support for Claude Opus 5.5 in the Asia Pacific (Seoul) Region. Customers in regulated industries, including financial services, healthcare, and the public sector, can now use Anthropic's most capable Opus model while keeping inference…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon WorkSpaces Personal now supports restore and rebuild from multiple snapshots",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-restore-rebuild-snapshots/",
+   "published": "2026-12-18T08:00:00+00:00",
+   "summary": "Amazon WorkSpaces Personal now lets administrators choose from snapshots taken over the last 5 days when they restore or rebuild a WorkSpace. If a faulty update, application change, or configuration issue affects a WorkSpace, you can pick a point in time before the problem…",
    "thumbnail": null
   },
   {
@@ -162,55 +211,6 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
    "published": "2026-12-18T08:00:00+00:00",
    "summary": "AWS WAF now automatically labels requests from anonymizing sources with granular IP categories, such as residential proxies, open proxies, VPNs, and Tor network nodes. When the provider of the anonymizing source can be identified, AWS WAF also labels the request with the…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS IAM Identity Center now supports disabling and enabling users through the Identity Store API",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-store-disable-enable-users/",
-   "published": "2026-12-18T08:00:00+00:00",
-   "summary": "AWS IAM Identity Center helps you configure the single sign-on experience of your workforce to AWS accounts and applications. You can now disable and enable users in your Identity Center directory through the Identity Store UpdateUser API. Previously, you could disable or enable…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-december-2026-mrp/",
-   "published": "2026-12-18T04:15:00+00:00",
-   "summary": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the December 2026 Monthly Recommended Patch (MRP) for Oracle Database version 19c and 26ai. The December 2026 MRP is applied on top of the October 2026 Release Update (RU) and includes the Oracle December…",
-   "thumbnail": null
-  },
-  {
-   "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
-   "published": "2026-12-17T22:56:00+00:00",
-   "summary": "AWS announces the ability to build an entire data lake pipeline in SQL with Apache Iceberg materialized views. A materialized view precomputes a query and stores the result as an Apache Iceberg table in the AWS Glue Data Catalog, so repeated, complex queries run faster. In AWS…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS CloudFormation introduces stack alias to simplify stack renaming",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
-   "published": "2026-12-17T22:00:00+00:00",
-   "summary": "AWS CloudFormation now supports stack alias, a simple way to rename your stacks without touching the resources they manage. You can give any existing stack a new name in a single step and update that name as many times as you need. This gives you the flexibility to align your…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
-   "published": "2026-12-17T21:10:00+00:00",
-   "summary": "Amazon Connect now offers Answering Machine Detection (AMD) for agent-initiated outbound calls and agent-first callbacks. Previously available only for Outbound Campaigns and Customer First Callbacks, AMD is now supported for agent-initiated outbound calling workflows in Amazon…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
-   "published": "2026-12-17T18:00:00+00:00",
-   "summary": "Amazon Connect Customer now provides AI agent traces and flow logs for self-service chat interactions, so managers can review AI agent behaviors, diagnose issues, and improve customer experiences. Managers can view traces and flow logs alongside transcripts, evaluations, and…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
-   "published": "2026-12-17T18:00:00+00:00",
-   "summary": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is already available in both Regions. This expansion helps government agencies and…",
    "thumbnail": null
   }
  ]

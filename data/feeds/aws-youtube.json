@@ -4,6 +4,13 @@
  "role": "videos",
  "items": [
   {
+   "title": "How do I troubleshoot high JVM memory pressure on my OpenSearch Service cluster?",
+   "url": "https://www.youtube.com/watch?v=kAZeU9FD5SQ",
+   "published": "2026-12-22T19:00:37+00:00",
+   "summary": "High JVM memory pressure can slow down your Amazon OpenSearch Service cluster, block writes, or crash nodes. Enrique shows how to check JVM memory pressure in OpenSearch Dashboards and Amazon CloudWatch, clear the field data cache, and optimize your cluster configuration. 0:00…",
+   "thumbnail": "https://i4.ytimg.com/vi/kAZeU9FD5SQ/hqdefault.jpg"
+  },
+  {
    "title": "How do I make sure that a CodeDeploy agent runs on my EC2 instance provisioned by CloudFormation?",
    "url": "https://www.youtube.com/watch?v=PJ4dD5WHQIE",
    "published": "2026-12-17T19:00:05+00:00",
@@ -100,13 +107,6 @@
    "published": "2026-12-16T17:27:10+00:00",
    "summary": "When amazing moments happen at music festivals, the window to share it is short. See how Austin City Limits Music Festival built a platform that brings its media assets together, so teams can search, create, and publish in near-real time and get those moments to fans while the…",
    "thumbnail": "https://i2.ytimg.com/vi/-KmPOfMwCAg/hqdefault.jpg"
-  },
-  {
-   "title": "How do I monitor transit gateway route tables to verify route propagation and configuration changes?",
-   "url": "https://www.youtube.com/watch?v=P6Q9JgU6w7M",
-   "published": "2026-12-15T23:39:17+00:00",
-   "summary": "Missing or unexpected routes in a transit gateway can break connectivity between your VPCs and on-premises networks. Anuj shows how to confirm route table associations and propagation, analyze routes with the AWS CLI, and monitor route table changes with AWS CloudTrail, Amazon…",
-   "thumbnail": "https://i1.ytimg.com/vi/P6Q9JgU6w7M/hqdefault.jpg"
   }
  ]
 }
