@@ -4,6 +4,13 @@
  "role": "river",
  "items": [
   {
+   "title": "How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/",
+   "published": "2026-12-22T21:07:23+00:00",
+   "summary": "QyrusAI built AI Session on Amazon Bedrock AgentCore and AWS Device Farm and estimates it lowers mobile testing costs by 79%, with reviewable evidence from real Android and iOS devices. See how QyrusAI turns a natural-language test objective into a managed, auditable agent run…",
+   "thumbnail": null
+  },
+  {
    "title": "How we built a composable clinical data layer at Merck & Co., Inc.",
    "url": "https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/",
    "published": "2026-12-17T18:37:53+00:00",
@@ -134,13 +141,6 @@
    "url": "https://aws.amazon.com/blogs/architecture/self-service-regional-failover-with-amazon-application-recovery-controller-region-switch-and-centralized-ingress-controls/",
    "published": "2026-11-10T16:48:09+00:00",
    "summary": "Application teams in regulated enterprises can execute self-service regional failover with Amazon Application Recovery Controller (ARC) Region Switch, even behind centrally managed ingress proxy fleets. Learn how Transit Gateway peering, Route 53 Private Hosted Zones, and VPC…",
-   "thumbnail": null
-  },
-  {
-   "title": "Transforming fleet analytics for Novus Hi-Tech through agentic AI",
-   "url": "https://aws.amazon.com/blogs/architecture/transforming-fleet-analytics-for-novus-hi-tech-through-agentic-ai/",
-   "published": "2026-11-09T20:34:35+00:00",
-   "summary": "Learn how Novus Hi-Tech, with the AWS Prototyping and AI Customer Engineering (PACE) team, built FleetGPT, an agentic AI solution on Amazon Bedrock that turns fleet IoT data into real-time safety interventions through natural language querying, automated investigation, and…",
    "thumbnail": null
   }
  ]
