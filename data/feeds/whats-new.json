@@ -4,6 +4,34 @@
  "role": "launches",
  "items": [
   {
+   "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
+   "published": "2026-12-24T18:09:00+00:00",
+   "summary": "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (London) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4.5 GHz, deliver up to 30% higher performance, and up to 19%…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+   "published": "2026-12-23T22:23:00+00:00",
+   "summary": "Amazon Elastic Container Service (Amazon ECS) Service Connect now supports Federal Information Processing Standard (FIPS) mode on AWS Fargate, Amazon EC2, and Amazon ECS Managed Instances. If you have FIPS requirements, such as workloads subject to the Federal Risk and…",
+   "thumbnail": null
+  },
+  {
+   "title": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/",
+   "published": "2026-12-23T20:37:00+00:00",
+   "summary": "AWS announces in-place upgrades for Windows 11 Bring Your Own License (BYOL) WorkSpaces, so customers can move to a newer Windows version in place. Users keep their apps and data during the upgrade. The benefit for customers is a direct path to a current Windows release on the…",
+   "thumbnail": null
+  },
+  {
+   "title": "New AWS experience now places builders in four additional AWS Regions",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
+   "published": "2026-12-23T18:11:00+00:00",
+   "summary": "The new AWS experience is now available in four additional AWS Regions: Europe (Ireland) eu-west-1, Europe (London) eu-west-2, Asia Pacific (Mumbai) ap-south-1, and Asia Pacific (Tokyo) ap-northeast-1. With this launch, you can start building in a Region closer to you and your…",
+   "thumbnail": null
+  },
+  {
    "title": "Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
    "published": "2026-12-23T17:00:00+00:00",
@@ -22,6 +50,13 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
    "published": "2026-12-23T16:26:00+00:00",
    "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g instances are available in the Europe (Stockholm. London), US West (N. California) regions. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best…",
+   "thumbnail": null
+  },
+  {
+   "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+   "published": "2026-12-23T16:00:00+00:00",
+   "summary": "We're excited to announce that Anthropic's Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with Europe (EU) geographic cross-Region inference. Customers with European data residency requirements, including those in financial services, healthcare, and…",
    "thumbnail": null
   },
   {
@@ -67,10 +102,52 @@
    "thumbnail": null
   },
   {
+   "title": "Amazon EC2 C9gd instances are now available in Europe (Stockholm)",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/c9gd-instances-europe-stockholm/",
+   "published": "2026-12-22T15:50:00+00:00",
+   "summary": "Amazon Elastic Compute Cloud (Amazon EC2) C9gd instances are now available in the Europe (Stockholm) region. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price performance for a broad range of…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon EC2 M8gd instances are now available in additional regions",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/m8gd-in-additional-regions/",
+   "published": "2026-12-22T15:47:00+00:00",
+   "summary": "Amazon Elastic Compute Cloud (Amazon EC2) M8gd instances with up to 11.4 TB of local NVMe-based SSD block-level storage are now available in Asia Pacific (Osaka) and Israel (Tel Aviv) AWS Regions. These instances are powered by AWS Graviton4 processors, delivering up to 30%…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon EC2 M9gd instances are now available in Europe (Stockholm)",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m9gd-instances-europe-stockholm/",
+   "published": "2026-12-22T15:40:00+00:00",
+   "summary": "Amazon Elastic Compute Cloud (Amazon EC2) M9gd instances , powered by AWS Graviton5 processors, are now available in Europe (Stockholm) region. AWS Graviton5 processors are the fifth generation of custom-designed AWS processors, delivering the best price performance for general…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon EC2 C8id instances now available in Europe (Ireland) and Europe (London)",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8id-instances-europe-regions/",
+   "published": "2026-12-22T15:37:00+00:00",
+   "summary": "Amazon EC2 C8id instances with up to 22.8 TB of local NVMe-based SSD block-level storage are now available in Europe (Ireland) and Europe (London). C8id instances offer 3 times more vCPUs, memory, and local storage compared to previous sixth-generation instances. These instances…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon EC2 C8gd instances now available in Europe (Paris) Region",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8gd-instances-europe-paris/",
+   "published": "2026-12-22T15:34:00+00:00",
+   "summary": "Amazon Elastic Compute Cloud (Amazon EC2) C8gd instances with up to 11.4 TB of local NVMe-based SSD block-level storage are now available in Europe (Paris) Region. These instances are powered by AWS Graviton4 processors, delivering up to 30% better performance over…",
+   "thumbnail": null
+  },
+  {
    "title": "Amazon RDS Custom now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
    "published": "2026-12-22T08:30:00+00:00",
    "summary": "Amazon Relational Database Service (Amazon RDS) Custom for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release includes support for SQL Server 2019 CU32+GDR KB5132745 (RDS version…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon SES now supports hybrid post-quantum TLS key exchange",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-post-quantum-tls/",
+   "published": "2026-12-22T08:00:00+00:00",
+   "summary": "Amazon Simple Email Service (SES) now supports hybrid post-quantum key exchange using ML-KEM for TLS 1.3 connections to SES endpoints. This helps protect your email and API traffic against \"harvest now, decrypt later\" attacks, where encrypted traffic is recorded today and…",
    "thumbnail": null
   },
   {
@@ -98,7 +175,7 @@
    "title": "AWS Network Security Manager is now available in AWS GovCloud (US) Regions",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-security-mgr-govcloud",
    "published": "2026-12-21T23:00:00+00:00",
-   "summary": "Today, AWS announces the general availability of AWS Network Security Manager in AWS GovCloud (US). Network Security Manager features always-on security deployment automation that applies AWS WAF, and AWS Shield security protection to Internet facing assets like AWS Application…",
+   "summary": "Today, AWS announces the general availability of AWS Network Security Manager in AWS GovCloud (US). Network Security Manager features always-on security deployment automation that applies AWS WAF security protection to Internet facing assets like AWS Application Load Balancer…",
    "thumbnail": null
   },
   {
@@ -134,83 +211,6 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/",
    "published": "2026-12-21T16:06:00+00:00",
    "summary": "Starting today, the Voyager program from OpenAI is available to AWS customers in gated preview. Voyager gives eligible organizations earlier access to the most advanced AI capabilities from OpenAI so they can explore new approaches to difficult problems that need frontier-level…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Connect Customer simplifies Cases APIs for faster integration",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-simplifies-cases-apis",
-   "published": "2026-12-21T16:00:00+00:00",
-   "summary": "Amazon Connect Customer simplifies more than 20 Cases APIs, helping developers integrate Cases into custom agent workspaces and business applications with fewer API calls and less code. Developers can now refer to fields, templates, layouts, and case rules by name and to cases…",
-   "thumbnail": null
-  },
-  {
-   "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
-   "published": "2026-12-21T16:00:00+00:00",
-   "summary": "Starting today, eligible customers can access Daybreak Red: GPT-6.2 Cyber from OpenAI on Amazon Bedrock. GPT-6.2 Cyber is a part of Daybreak, the cyber defense initiative from OpenAI that gives defenders governed access to frontier AI for cybersecurity work. Daybreak Red…",
-   "thumbnail": null
-  },
-  {
-   "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/",
-   "published": "2026-12-21T15:00:00+00:00",
-   "summary": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work. Claude Opus 5.6 is the most intelligent Claude Opus model for complex coding and professional work. It can work for hours, understand large code bases, and…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Storage Gateway now supports LDAPS for Active Directory on S3 File Gateway",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/storage-gateway-ldaps-s3-file-gateway/",
-   "published": "2026-12-21T13:00:00+00:00",
-   "summary": "AWS Storage Gateway now supports LDAP over TLS (LDAPS) between Amazon S3 File Gateway and Microsoft Active Directory for SMB file shares. This encrypts directory traffic between your gateway and your domain controllers. Many organizations require LDAPS for all Active Directory…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon SQS now supports up to 100 message attributes",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-sqs-100-message-attributes/",
-   "published": "2026-12-21T08:00:00+00:00",
-   "summary": "Amazon Simple Queue Service (Amazon SQS) now supports up to 100 message attributes per message, increased from 10, so you can attach richer metadata to messages sent to your standard and FIFO queues. Amazon Simple Notification Service (Amazon SNS) subscriptions that deliver to…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon WorkSpaces Applications adds AWS PrivateLink for Windows Desktop OS",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-apps-privatelink-windows-byol/",
-   "published": "2026-12-21T08:00:00+00:00",
-   "summary": "Amazon WorkSpaces Applications now supports AWS PrivateLink for Windows Desktop operating system (BYOL) workloads, enabling you to stream business-critical applications requiring Windows Desktop operating systems like Windows 11 while keeping all network traffic on the AWS…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
-   "published": "2026-12-18T22:43:00+00:00",
-   "summary": "AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates account provisioning and customization in AWS Control Tower environments using Terraform. Version 1.25.0 adds two capabilities to the…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Payment Cryptography now available in Asia Pacific (New Zealand)",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-payment-cryptography-asia/",
-   "published": "2026-12-18T21:00:00+00:00",
-   "summary": "AWS Payment Cryptography is now available in the Asia Pacific (New Zealand) Region, expanding the service's global footprint. Customers with latency-sensitive payment applications can now build, deploy, or migrate workloads in New Zealand without relying on cross-region support…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
-   "published": "2026-12-18T19:32:00+00:00",
-   "summary": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering. Each of the three peered Regions has its own endpoint and a full copy of your data, and applications in all three Regions read and write to one strongly consistent database. Until now, a multi-Region…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
-   "published": "2026-12-18T19:23:00+00:00",
-   "summary": "Amazon Aurora DSQL now supports PostgreSQL triggers. A trigger runs a function automatically when an INSERT, UPDATE, or DELETE changes a table or view. You can run a trigger before or after the operation, once for each modified row or once for each statement and use INSTEAD OF…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
-   "published": "2026-12-18T18:00:00+00:00",
-   "summary": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS GovCloud (US-West) Region. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6…",
    "thumbnail": null
   }
  ]

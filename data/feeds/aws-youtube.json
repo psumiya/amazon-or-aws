@@ -4,6 +4,27 @@
  "role": "videos",
  "items": [
   {
+   "title": "AWS: AI Answered — Are we thinking too small about AI agents? | Amazon Web Services",
+   "url": "https://www.youtube.com/shorts/6Ke87BKaNrQ",
+   "published": "2026-12-23T22:37:01+00:00",
+   "summary": "Most teams use agents for isolated tasks. The bigger opportunity is a whole business process, and that means deciding who owns the outcome, where human judgment matters most, and how to measure the result. In this episode, Brooke Jamieson, Senior Developer Advocate at AWS, joins…",
+   "thumbnail": "https://i3.ytimg.com/vi/6Ke87BKaNrQ/hqdefault.jpg"
+  },
+  {
+   "title": "AWS: AI Answered — Are we thinking too small about AI agents? | Amazon Web Services",
+   "url": "https://www.youtube.com/shorts/AVuJ94DDQus",
+   "published": "2026-12-23T22:36:56+00:00",
+   "summary": "Most teams use agents for isolated tasks. The bigger opportunity is a whole business process, and that means deciding who owns the outcome, where human judgment matters most, and how to measure the result. In this episode, Brooke Jamieson, Senior Developer Advocate at AWS, joins…",
+   "thumbnail": "https://i2.ytimg.com/vi/AVuJ94DDQus/hqdefault.jpg"
+  },
+  {
+   "title": "AWS: AI Answered — Are we thinking too small about AI agents? | Amazon Web Services",
+   "url": "https://www.youtube.com/watch?v=mO_nohw6KPg",
+   "published": "2026-12-23T22:35:50+00:00",
+   "summary": "Most teams use agents for isolated tasks. The bigger opportunity is a whole business process, and that means deciding who owns the outcome, where human judgment matters most, and how to measure the result. In this episode, Brooke Jamieson, Senior Developer Advocate at AWS, joins…",
+   "thumbnail": "https://i2.ytimg.com/vi/mO_nohw6KPg/hqdefault.jpg"
+  },
+  {
    "title": "What Will This Car Say About YOUR Driving? | In The Field at re:Invent",
    "url": "https://www.youtube.com/watch?v=ZFbQMoCTHv0",
    "published": "2026-12-23T15:46:59+00:00",
@@ -86,27 +107,6 @@
    "published": "2026-12-16T22:25:23+00:00",
    "summary": "Four days, two cities, and some of the most advanced retailers and tech companies in the world. In this episode of Retail Insights with AWS, host Brooke Moody sits down with Gayle Burchell, Chief Commercial and Sustainability Officer at The Iconic, to debrief the AWS x NORA…",
    "thumbnail": "https://i2.ytimg.com/vi/UeLrC_g9bJM/hqdefault.jpg"
-  },
-  {
-   "title": "AWS Quick - Take Back Your Time - Sales - Catch me up | Amazon Web Services",
-   "url": "https://www.youtube.com/shorts/TNp5pDnoymY",
-   "published": "2026-12-16T20:48:49+00:00",
-   "summary": "9 AM: unread messages, calendar invites, and a pile of open tabs. Catching up used to take an hour, but this sales manager asks AWS Quick, \"\"Catch me up. What needs my attention first today?\"\" and gets his priorities in seconds. Quick is connected to his inbox, calendar, and CRM…",
-   "thumbnail": "https://i1.ytimg.com/vi/TNp5pDnoymY/hqdefault.jpg"
-  },
-  {
-   "title": "AWS Quick - Take Back Your Time - Sales - Prep me on push back | Amazon Web Services",
-   "url": "https://www.youtube.com/shorts/SkLbsorZ5O8",
-   "published": "2026-12-16T20:48:46+00:00",
-   "summary": "It's 11 AM, and there's a huge deal to close in 30 minutes. Instead of winging it (not recommended), this sales manager asks AWS Quick what objections to expect and how to handle them. Quick pulls from the account's calls and notes and comes back in seconds with the most likely…",
-   "thumbnail": "https://i4.ytimg.com/vi/SkLbsorZ5O8/hqdefault.jpg"
-  },
-  {
-   "title": "AWS Quick - Take Back Your Time - Sales - Build my pipeline dashboard | Amazon Web Services",
-   "url": "https://www.youtube.com/shorts/RU6nr8zN7_g",
-   "published": "2026-12-16T20:48:41+00:00",
-   "summary": "It's 5 PM, and the only thing standing between you and going home is a giant pipeline spreadsheet. Instead of staying until 6 to sort through it, this sales manager has AWS Quick build it for him. Quick turns his pipeline data into an organized dashboard and lists tomorrow's…",
-   "thumbnail": "https://i3.ytimg.com/vi/RU6nr8zN7_g/hqdefault.jpg"
   }
  ]
 }

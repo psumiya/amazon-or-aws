@@ -4,6 +4,13 @@
  "role": "river",
  "items": [
   {
+   "title": "Building partition-aware infrastructure as code for the AWS European Sovereign Cloud",
+   "url": "https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/",
+   "published": "2026-12-23T21:49:43+00:00",
+   "summary": "Build one CDK or Terraform codebase and one pipeline that deploy the same workload to AWS Regions and to the AWS European Sovereign Cloud. This post covers four principles for partition-aware infrastructure as code and introduces esc-preflight, an open source CLI that scans your…",
+   "thumbnail": null
+  },
+  {
    "title": "How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore",
    "url": "https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/",
    "published": "2026-12-22T21:07:23+00:00",
@@ -134,13 +141,6 @@
    "url": "https://aws.amazon.com/blogs/architecture/how-zillow-runs-100-million-daily-notifications-on-aws-step-functions/",
    "published": "2026-11-11T23:25:00+00:00",
    "summary": "Zillow sends more than 100 million personalized notifications a day, each as a short-lived AWS Step Functions Express workflow. See how the Comms Experience team replaced more than 10 campaign generators with one configuration-driven orchestration platform and a library of…",
-   "thumbnail": null
-  },
-  {
-   "title": "Self-service regional failover with Amazon Application Recovery Controller Region Switch and centralized ingress controls",
-   "url": "https://aws.amazon.com/blogs/architecture/self-service-regional-failover-with-amazon-application-recovery-controller-region-switch-and-centralized-ingress-controls/",
-   "published": "2026-11-10T16:48:09+00:00",
-   "summary": "Application teams in regulated enterprises can execute self-service regional failover with Amazon Application Recovery Controller (ARC) Region Switch, even behind centrally managed ingress proxy fleets. Learn how Transit Gateway peering, Route 53 Private Hosted Zones, and VPC…",
    "thumbnail": null
   }
  ]
