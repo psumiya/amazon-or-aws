@@ -11,6 +11,13 @@
    "thumbnail": null
   },
   {
+   "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+   "published": "2026-12-24T08:30:00+00:00",
+   "summary": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release includes support for Microsoft SQL Server 2017 CU31+GDR KB5132746 (RDS version…",
+   "thumbnail": null
+  },
+  {
    "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
    "published": "2026-12-23T22:23:00+00:00",
@@ -204,13 +211,6 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales/",
    "published": "2026-12-21T18:30:00+00:00",
    "summary": "Amazon Connect Customer now supports four new locales for agentic voice, with 18 new natural-sounding voices across Catalan (ca-ES), Basque (eu-ES), Galician (gl-ES), and Cantonese (zh-HK). With this launch, you can deliver natural, human-like voice AI experiences to a broader…",
-   "thumbnail": null
-  },
-  {
-   "title": "OpenAI Voyager program is now available to AWS customers in gated preview",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/",
-   "published": "2026-12-21T16:06:00+00:00",
-   "summary": "Starting today, the Voyager program from OpenAI is available to AWS customers in gated preview. Voyager gives eligible organizations earlier access to the most advanced AI capabilities from OpenAI so they can explore new approaches to difficult problems that need frontier-level…",
    "thumbnail": null
   }
  ]
