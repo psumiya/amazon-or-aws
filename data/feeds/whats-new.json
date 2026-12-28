@@ -4,6 +4,20 @@
  "role": "launches",
  "items": [
   {
+   "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
+   "published": "2026-12-28T18:31:00+00:00",
+   "summary": "AWS IoT Core now supports server certificates that use the Elliptic Curve Digital Signature Algorithm (ECDSA) P-384 keys for custom domains . With custom domains, your devices connect to AWS IoT Core through a domain name you own, using a server certificate you provide. P-384…",
+   "thumbnail": null
+  },
+  {
+   "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
+   "published": "2026-12-28T15:00:00+00:00",
+   "summary": "AWS Quick Flows, research, and upgraded chat agents are now available in the AWS GovCloud (US-West) Region. This launch builds on the dashboards, chat agents, and data Q&A that Quick customers in AWS GovCloud (US-West) already use. With Flows, you describe a process in chat and…",
+   "thumbnail": null
+  },
+  {
    "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
    "published": "2026-12-24T18:09:00+00:00",
@@ -197,20 +211,6 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/",
    "published": "2026-12-21T20:13:00+00:00",
    "summary": "Amazon Connect Customer adds 50 new voices for agentic self-service across 36 existing locales, bringing the total to more than 200 voice options. With this launch, you can deliver natural conversations in the languages your customers prefer, with a wider range of human-sounding…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/",
-   "published": "2026-12-21T20:00:00+00:00",
-   "summary": "Amazon Connect Customer Profiles supports global resiliency for your customer data stored within Amazon Connect Customer. You configure Customer Profiles once in the source Region, and the service copies the customer profile configuration, calculated attribute definitions, and…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Connect Customer now supports four new locales for agentic voice experiences",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales/",
-   "published": "2026-12-21T18:30:00+00:00",
-   "summary": "Amazon Connect Customer now supports four new locales for agentic voice, with 18 new natural-sounding voices across Catalan (ca-ES), Basque (eu-ES), Galician (gl-ES), and Cantonese (zh-HK). With this launch, you can deliver natural, human-like voice AI experiences to a broader…",
    "thumbnail": null
   }
  ]

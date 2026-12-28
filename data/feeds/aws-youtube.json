@@ -4,6 +4,20 @@
  "role": "videos",
  "items": [
   {
+   "title": "Is Your Capacity Bill Fur Real? | Cloud Report at re:Invent",
+   "url": "https://www.youtube.com/watch?v=NO2Unkluv0U",
+   "published": "2026-12-28T16:58:11+00:00",
+   "summary": "​​In this segment from Cloud Report at re:Invent 2026, the crew learns how Amazon EBS Adaptive Volumes (gp3a and io2a) charge for the data you write, not the full volume size you provision. Follow Dutch's cat rescue as the cat database grows during intake season and shrinks…",
+   "thumbnail": "https://i3.ytimg.com/vi/NO2Unkluv0U/hqdefault.jpg"
+  },
+  {
+   "title": "Shedding (Tokens) for the Wedding | Cloud Report at re:Invent",
+   "url": "https://www.youtube.com/watch?v=rT0KxvuaaA4",
+   "published": "2026-12-28T16:57:54+00:00",
+   "summary": "You built an AI wedding planner that scores the best honeymoon deals, but itʼs burning through tokens faster than it saves. In this clip from AWS re:Invent 2026, Robbie Belson uses Amazon Bedrock AgentCore to track down exactly where the agentʼs money is going and cuts token…",
+   "thumbnail": "https://i3.ytimg.com/vi/rT0KxvuaaA4/hqdefault.jpg"
+  },
+  {
    "title": "AWS: AI Answered — Are we thinking too small about AI agents? | Amazon Web Services",
    "url": "https://www.youtube.com/shorts/6Ke87BKaNrQ",
    "published": "2026-12-23T22:37:01+00:00",
@@ -93,20 +107,6 @@
    "published": "2026-12-16T22:34:21+00:00",
    "summary": "Robots that dance, AI videos made in 15 minutes, and stores where the basics are done exceptionally well every time. Brooke Moody, Retail and AI Strategist at AWS, and Gayle Burchell, Chief Commercial and Sustainability Officer at The Iconic, debrief the AWS x NORA China retail…",
    "thumbnail": "https://i2.ytimg.com/vi/UMZCTSkZuVo/hqdefault.jpg"
-  },
-  {
-   "title": "AI made this video in 15 minutes | Retail Insights with AWS | Amazon Web Services",
-   "url": "https://www.youtube.com/shorts/m8o_p6KbU2s",
-   "published": "2026-12-16T22:34:15+00:00",
-   "summary": "One photo, a 15-second voice clip and a short prompt. At ByteDance, Brooke Moody, Retail and AI Strategist at AWS, and Gayle Burchell from The Iconic used AI to make videos of themselves selling products. Gayle's had her shopping in Shanghai, ponytail included. The only thing it…",
-   "thumbnail": "https://i2.ytimg.com/vi/m8o_p6KbU2s/hqdefault.jpg"
-  },
-  {
-   "title": "What retail can learn from China with The Iconic | Retail Insights with AWS | Amazon Web Services",
-   "url": "https://www.youtube.com/watch?v=UeLrC_g9bJM",
-   "published": "2026-12-16T22:25:23+00:00",
-   "summary": "Four days, two cities, and some of the most advanced retailers and tech companies in the world. In this episode of Retail Insights with AWS, host Brooke Moody sits down with Gayle Burchell, Chief Commercial and Sustainability Officer at The Iconic, to debrief the AWS x NORA…",
-   "thumbnail": "https://i2.ytimg.com/vi/UeLrC_g9bJM/hqdefault.jpg"
   }
  ]
 }
