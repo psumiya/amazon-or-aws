@@ -4,6 +4,13 @@
  "role": "launches",
  "items": [
   {
+   "title": "Amazon Connect Customer now lets you disable after contact work for individual agents",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw/",
+   "published": "2026-12-29T18:00:00+00:00",
+   "summary": "Amazon Connect Customer now lets contact center administrators disable After Contact Work (ACW) for individual agents, so an agent moves straight to the next contact as soon as one ends and the contact center runs leaner operations. Previously, ACW applied to every contact, with…",
+   "thumbnail": null
+  },
+  {
    "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
    "published": "2026-12-28T18:31:00+00:00",
@@ -204,13 +211,6 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
    "published": "2026-12-21T20:25:00+00:00",
    "summary": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the AWS GovCloud (US-West) and AWS GovCloud (US-East) Regions. Claude Sonnet 5.6 is generally available, and Claude Opus 5.6 is…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon Connect Customer adds 50 new voices for agentic self-service",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/",
-   "published": "2026-12-21T20:13:00+00:00",
-   "summary": "Amazon Connect Customer adds 50 new voices for agentic self-service across 36 existing locales, bringing the total to more than 200 voice options. With this launch, you can deliver natural conversations in the languages your customers prefer, with a wider range of human-sounding…",
    "thumbnail": null
   }
  ]

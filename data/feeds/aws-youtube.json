@@ -4,6 +4,13 @@
  "role": "videos",
  "items": [
   {
+   "title": "How do I troubleshoot API Gateway HTTP invoke errors?",
+   "url": "https://www.youtube.com/watch?v=ejFyUYX3BZo",
+   "published": "2026-12-29T19:00:14+00:00",
+   "summary": "When your Amazon API Gateway REST API returns 5xx errors, finding the cause can be hard. Sanyukta shows how to use the AWSSupport-TroubleshootAPIGatewayHttpErrors runbook, turn on CloudWatch Logs to troubleshoot manually, and recognize the most common causes of 5xx errors. 0:00…",
+   "thumbnail": "https://i2.ytimg.com/vi/ejFyUYX3BZo/hqdefault.jpg"
+  },
+  {
    "title": "Is Your Capacity Bill Fur Real? | Cloud Report at re:Invent",
    "url": "https://www.youtube.com/watch?v=NO2Unkluv0U",
    "published": "2026-12-28T16:58:11+00:00",
@@ -100,13 +107,6 @@
    "published": "2026-12-16T22:34:25+00:00",
    "summary": "It's not just gimmicks and gadgets. You've got to put it into your workflows, and you've got to do it at pace.\" Brooke Moody, Retail and AI Strategist at AWS, talks with Gayle Burchell, Chief Commercial and Sustainability Officer at The Iconic, about their biggest takeaways from…",
    "thumbnail": "https://i2.ytimg.com/vi/iODPwtHep5U/hqdefault.jpg"
-  },
-  {
-   "title": "What retail can learn from China | Retail Insights with AWS | Amazon Web Services",
-   "url": "https://www.youtube.com/shorts/UMZCTSkZuVo",
-   "published": "2026-12-16T22:34:21+00:00",
-   "summary": "Robots that dance, AI videos made in 15 minutes, and stores where the basics are done exceptionally well every time. Brooke Moody, Retail and AI Strategist at AWS, and Gayle Burchell, Chief Commercial and Sustainability Officer at The Iconic, debrief the AWS x NORA China retail…",
-   "thumbnail": "https://i2.ytimg.com/vi/UMZCTSkZuVo/hqdefault.jpg"
   }
  ]
 }
