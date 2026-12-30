@@ -4,10 +4,31 @@
  "role": "launches",
  "items": [
   {
+   "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
+   "published": "2026-12-29T19:50:00+00:00",
+   "summary": "Amazon EC2 now allows customers to stamp their organization path onto Amazon Machine Images (AMIs), and use that path in Allowed AMIs to allowlist AMIs from an organization or organizational units (OUs). This makes it easy to enforce AMI governance at scale through a single…",
+   "thumbnail": null
+  },
+  {
    "title": "Amazon Connect Customer now lets you disable after contact work for individual agents",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw/",
    "published": "2026-12-29T18:00:00+00:00",
    "summary": "Amazon Connect Customer now lets contact center administrators disable After Contact Work (ACW) for individual agents, so an agent moves straight to the next contact as soon as one ends and the contact center runs leaner operations. Previously, ACW applied to every contact, with…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon WorkSpaces now supports Identity and Access Management (IAM) roles for WorkSpaces Personal",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal/",
+   "published": "2026-12-29T17:10:00+00:00",
+   "summary": "Amazon WorkSpaces Personal now supports AWS Identity and Access Management (IAM) roles, so a WorkSpace, or every WorkSpace in a directory, can access AWS services without long-term access keys stored on the desktop. Previously, reaching services such as Amazon S3 or Amazon…",
+   "thumbnail": null
+  },
+  {
+   "title": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/",
+   "published": "2026-12-29T17:00:13+00:00",
+   "summary": "Amazon Relational Database Service (Amazon RDS) Blue/Green Deployments now support encrypting the green environment with a different AWS Key Management Service (KMS) key than the blue environment. You can use this to encrypt an unencrypted database with an AWS managed key or a…",
    "thumbnail": null
   },
   {
@@ -190,27 +211,6 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
    "published": "2026-12-21T23:31:00+00:00",
    "summary": "Amazon Virtual Private Cloud (Amazon VPC) now lets you configure the maximum number of inbound or outbound rules for each security group. This way, you can set up different rule limits on different security groups. A security group acts as a virtual firewall for your EC2…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/",
-   "published": "2026-12-21T23:12:00+00:00",
-   "summary": "AWS Deadline Cloud now tracks worker compute costs that accrue outside of job sessions, including worker startup, shutdown, and idle time between sessions. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Network Security Manager is now available in AWS GovCloud (US) Regions",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-security-mgr-govcloud",
-   "published": "2026-12-21T23:00:00+00:00",
-   "summary": "Today, AWS announces the general availability of AWS Network Security Manager in AWS GovCloud (US). Network Security Manager features always-on security deployment automation that applies AWS WAF security protection to Internet facing assets like AWS Application Load Balancer…",
-   "thumbnail": null
-  },
-  {
-   "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
-   "published": "2026-12-21T20:25:00+00:00",
-   "summary": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the AWS GovCloud (US-West) and AWS GovCloud (US-East) Regions. Claude Sonnet 5.6 is generally available, and Claude Opus 5.6 is…",
    "thumbnail": null
   }
  ]

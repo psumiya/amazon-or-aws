@@ -4,6 +4,20 @@
  "role": "videos",
  "items": [
   {
+   "title": "Is Your Arena Suffering From Buffering? | Cloud Report at re:Invent",
+   "url": "https://www.youtube.com/watch?v=4a6UW8PkemA",
+   "published": "2026-12-30T04:15:10+00:00",
+   "summary": "A pro hockey club opens a brand-new practice facility in a week, with no IT department. In this segment from re:Invent 2026, see how eero Enterprise uses zero-touch provisioning, network segmentation, and proactive alerts in eero Insight to get a new building online fast and…",
+   "thumbnail": "https://i1.ytimg.com/vi/4a6UW8PkemA/hqdefault.jpg"
+  },
+  {
+   "title": "Ship Code at Light Speed in VR | In The Field at re:Invent",
+   "url": "https://www.youtube.com/watch?v=2R0HK3J8E_Y",
+   "published": "2026-12-30T04:14:37+00:00",
+   "summary": "Farmer Todd left the homestead to talk with real AWS partners and customers at AWS re:Invent 2026. In this segment, he joins the Kiro team to try their immersive VR experience where users were able to learn about Kiro while using it to land their space ship. If you want to learn…",
+   "thumbnail": "https://i3.ytimg.com/vi/2R0HK3J8E_Y/hqdefault.jpg"
+  },
+  {
    "title": "How do I troubleshoot API Gateway HTTP invoke errors?",
    "url": "https://www.youtube.com/watch?v=ejFyUYX3BZo",
    "published": "2026-12-29T19:00:14+00:00",
@@ -93,20 +107,6 @@
    "published": "2026-12-17T08:08:33+00:00",
    "summary": "Same images, different AI models. Who wins? Allison Pryor runs Bedrock vision models head-to-head live, comparing accuracy, speed and cost, and shows a sneaky picture trick that keeps them on their toes. Plus the coolest re:Invent drops, including Amazon Ergo, and Ozan Cihangir…",
    "thumbnail": "https://i2.ytimg.com/vi/1yuWfJYXQdE/hqdefault.jpg"
-  },
-  {
-   "title": "We rode a robot horse in China | Retail Insights with AWS | Amazon Web Services",
-   "url": "https://www.youtube.com/shorts/k_tkPeENMyQ",
-   "published": "2026-12-16T22:34:28+00:00",
-   "summary": "20 robots doing a dance routine, 650 patents, and a robot horse dog in the foyer. At AGI Bot, Brooke Moody, Retail and AI Strategist at AWS, and Gayle Burchell from The Iconic saw robots making tea, folding socks and cleaning warehouses, and talked about what that could mean for…",
-   "thumbnail": "https://i4.ytimg.com/vi/k_tkPeENMyQ/hqdefault.jpg"
-  },
-  {
-   "title": "The Iconic's Gayle Burchell on China Tour | Retail Insights with AWS | Amazon Web Services",
-   "url": "https://www.youtube.com/shorts/iODPwtHep5U",
-   "published": "2026-12-16T22:34:25+00:00",
-   "summary": "It's not just gimmicks and gadgets. You've got to put it into your workflows, and you've got to do it at pace.\" Brooke Moody, Retail and AI Strategist at AWS, talks with Gayle Burchell, Chief Commercial and Sustainability Officer at The Iconic, about their biggest takeaways from…",
-   "thumbnail": "https://i2.ytimg.com/vi/iODPwtHep5U/hqdefault.jpg"
   }
  ]
 }
