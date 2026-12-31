@@ -4,6 +4,13 @@
  "role": "launches",
  "items": [
   {
+   "title": "Amazon Connect Customer now supports proficiency levels from 0 to 10",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10/",
+   "published": "2026-12-31T19:46:00+00:00",
+   "summary": "Amazon Connect Customer now supports agent proficiency levels from 0 to 10, up from 1 to 5. With agent proficiency-based routing, contact centers can match each contact to an agent with the right level of expertise in a required skill, helping to reduce transfers and handle…",
+   "thumbnail": null
+  },
+  {
    "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
    "published": "2026-12-29T19:50:00+00:00",
@@ -204,13 +211,6 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
    "published": "2026-12-22T08:00:00+00:00",
    "summary": "AWS Organizations now supports Multi-party approval for changes to the primary email address of your organizations’s management account. Until now, only the root user could change this email address, so whoever held the root user credentials could change it alone. With this…",
-   "thumbnail": null
-  },
-  {
-   "title": "Amazon VPC now supports custom rule limits for individual security groups",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
-   "published": "2026-12-21T23:31:00+00:00",
-   "summary": "Amazon Virtual Private Cloud (Amazon VPC) now lets you configure the maximum number of inbound or outbound rules for each security group. This way, you can set up different rule limits on different security groups. A security group acts as a virtual firewall for your EC2…",
    "thumbnail": null
   }
  ]

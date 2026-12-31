@@ -4,6 +4,27 @@
  "role": "videos",
  "items": [
   {
+   "title": "How Agentic Data Will Get You to Your Destination | Cloud Report at re:Invent",
+   "url": "https://www.youtube.com/watch?v=1UFODOjBX1I",
+   "published": "2026-12-31T05:26:51+00:00",
+   "summary": "In this clip from the Cloud Report desk at re:Invent 2026, Jay and Fiona are joined by the AWS Context team to showcase how AWS Context gives agents a shared understanding of how your business works, giving you and your team better results. Want your agents to understand your…",
+   "thumbnail": "https://i2.ytimg.com/vi/1UFODOjBX1I/hqdefault.jpg"
+  },
+  {
+   "title": "Itʼs a Bird, itʼs a Plane... it's your Package! | In The Field at re:Invent",
+   "url": "https://www.youtube.com/watch?v=RmMM8GSyofI",
+   "published": "2026-12-30T21:53:50+00:00",
+   "summary": "Farmer Todd left the homestead to talk with real AWS partners and customers at AWS re:Invent 2026. In this segment, Rachel Frick shows him the full simulated experience of creating, selling, and delivering a product on amazon.com with tools powered by AWS. If you want to join in…",
+   "thumbnail": "https://i3.ytimg.com/vi/RmMM8GSyofI/hqdefault.jpg"
+  },
+  {
+   "title": "When You Wish Upon A Cloud | In The Field at re:Invent",
+   "url": "https://www.youtube.com/watch?v=wzgaqOnl3z8",
+   "published": "2026-12-30T21:53:34+00:00",
+   "summary": "Farmer Todd left the homestead to talk with real AWS partners and customers at AWS re:Invent 2026. In this segment, he is joined by the Disney Imagineering crew (and some talkative Anzellans) as they showcase their latest interactive animatronics, powered by AWS. If you want to…",
+   "thumbnail": "https://i4.ytimg.com/vi/wzgaqOnl3z8/hqdefault.jpg"
+  },
+  {
    "title": "Is Your Arena Suffering From Buffering? | Cloud Report at re:Invent",
    "url": "https://www.youtube.com/watch?v=4a6UW8PkemA",
    "published": "2026-12-30T04:15:10+00:00",
@@ -86,27 +107,6 @@
    "published": "2026-12-22T19:00:37+00:00",
    "summary": "High JVM memory pressure can slow down your Amazon OpenSearch Service cluster, block writes, or crash nodes. Enrique shows how to check JVM memory pressure in OpenSearch Dashboards and Amazon CloudWatch, clear the field data cache, and optimize your cluster configuration. 0:00…",
    "thumbnail": "https://i4.ytimg.com/vi/kAZeU9FD5SQ/hqdefault.jpg"
-  },
-  {
-   "title": "How do I make sure that a CodeDeploy agent runs on my EC2 instance provisioned by CloudFormation?",
-   "url": "https://www.youtube.com/watch?v=PJ4dD5WHQIE",
-   "published": "2026-12-17T19:00:05+00:00",
-   "summary": "When an Amazon EC2 instance that CloudFormation provisions doesn't have the CodeDeploy agent running, your deployments can fail. Suyash shows how to configure a CloudFormation template that installs the agent with cfn-init, waits for a success signal, and creates the deployment…",
-   "thumbnail": "https://i1.ytimg.com/vi/PJ4dD5WHQIE/hqdefault.jpg"
-  },
-  {
-   "title": "Each Amazon Bedrock model has its own quota",
-   "url": "https://www.youtube.com/shorts/tWxWkaEScPU",
-   "published": "2026-12-17T17:30:04+00:00",
-   "summary": "Each Amazon Bedrock model has its own quotas in each AWS Region, mostly in tokens per minute. Find yours in the Service Quotas console under Amazon Bedrock, and request an increase from the Cross-Region InvokeModel tokens per minute quota for your model. 📖 Learn more…",
-   "thumbnail": "https://i1.ytimg.com/vi/tWxWkaEScPU/hqdefault.jpg"
-  },
-  {
-   "title": "AI Models Take An Eye Exam. One FAILS.",
-   "url": "https://www.youtube.com/watch?v=1yuWfJYXQdE",
-   "published": "2026-12-17T08:08:33+00:00",
-   "summary": "Same images, different AI models. Who wins? Allison Pryor runs Bedrock vision models head-to-head live, comparing accuracy, speed and cost, and shows a sneaky picture trick that keeps them on their toes. Plus the coolest re:Invent drops, including Amazon Ergo, and Ozan Cihangir…",
-   "thumbnail": "https://i2.ytimg.com/vi/1yuWfJYXQdE/hqdefault.jpg"
   }
  ]
 }
