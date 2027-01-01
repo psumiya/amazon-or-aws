@@ -4,6 +4,34 @@
  "role": "videos",
  "items": [
   {
+   "title": "Meet Rad the Robot | GenerAIly Speaking",
+   "url": "https://www.youtube.com/watch?v=pI87TqoEZng",
+   "published": "2027-01-01T05:42:26+00:00",
+   "summary": "In this clip from GenerAIly Speaking, learn how Jeremy built Rad, an agentic AI companion robot, with Strands Agents, Amazon Bedrock, and AWS IoT Greengrass. Build your first agent with Strands Agents (open source, from AWS): https://go.aws/3WkiJwi Check out Amazon Bedrock here…",
+   "thumbnail": "https://i1.ytimg.com/vi/pI87TqoEZng/hqdefault.jpg"
+  },
+  {
+   "title": "Beyond Agentic Reasoning with Calibrated Decisions | GenerAIly Speaking",
+   "url": "https://www.youtube.com/watch?v=Kn3ngqw96ZM",
+   "published": "2027-01-01T05:41:34+00:00",
+   "summary": "Decisions, decisions, decisions. In this clip from GenerAIly Speaking, Jay and Bharathi are joined by Michael Reinhold as he explains what Decision models are, how they compare to Large Language Models, and when you should “decide” to use them. Introduction to Strands Decider…",
+   "thumbnail": "https://i4.ytimg.com/vi/Kn3ngqw96ZM/hqdefault.jpg"
+  },
+  {
+   "title": "Level up before you graduate | Cloud Report",
+   "url": "https://www.youtube.com/watch?v=dYyXG0bpDFU",
+   "published": "2027-01-01T02:34:10+00:00",
+   "summary": "In this recent episode of Cloud Report, Chris and Fiona learn about Builder Center. It's the home base for student builders - free to join, and it's where you learn, share what you're building, and connect with other builders. Students earn real rewards. Self-declare as a…",
+   "thumbnail": "https://i1.ytimg.com/vi/dYyXG0bpDFU/hqdefault.jpg"
+  },
+  {
+   "title": "Building an AI Agent to Measure a Fake Livestream | GameDay Rapid Rewind",
+   "url": "https://www.youtube.com/watch?v=Ke0r_qz_9-0",
+   "published": "2027-01-01T02:30:22+00:00",
+   "summary": "Unicorn.Rentals is going live but their production team needs more than a blinking “LIVE” light to know the show is actually working. In this recent AWS GameDay (that was in no way inspired by any other livestream show about GameDays), participants helped the Unicorn.Rentals…",
+   "thumbnail": "https://i4.ytimg.com/vi/Ke0r_qz_9-0/hqdefault.jpg"
+  },
+  {
    "title": "How Agentic Data Will Get You to Your Destination | Cloud Report at re:Invent",
    "url": "https://www.youtube.com/watch?v=1UFODOjBX1I",
    "published": "2026-12-31T05:26:51+00:00",
@@ -79,34 +107,6 @@
    "published": "2026-12-23T22:35:50+00:00",
    "summary": "Most teams use agents for isolated tasks. The bigger opportunity is a whole business process, and that means deciding who owns the outcome, where human judgment matters most, and how to measure the result. In this episode, Brooke Jamieson, Senior Developer Advocate at AWS, joins…",
    "thumbnail": "https://i2.ytimg.com/vi/mO_nohw6KPg/hqdefault.jpg"
-  },
-  {
-   "title": "What Will This Car Say About YOUR Driving? | In The Field at re:Invent",
-   "url": "https://www.youtube.com/watch?v=ZFbQMoCTHv0",
-   "published": "2026-12-23T15:46:59+00:00",
-   "summary": "Farmer Todd left the homestead to talk with real AWS partners and customers at AWS re:Invent 2026. In this segment, he meets up with Volkswagen to see how myVW puts essential tools and information at the owner’s fingertips, including model-specific resources, support, vehicle…",
-   "thumbnail": "https://i3.ytimg.com/vi/ZFbQMoCTHv0/hqdefault.jpg"
-  },
-  {
-   "title": "Pitch Perfect Soccer Stats in Real Time | Cloud Report at re:Invent",
-   "url": "https://www.youtube.com/watch?v=_qzPAyVHr8E",
-   "published": "2026-12-23T15:46:30+00:00",
-   "summary": "What happens when a football match becomes data? See how Bundesliga and AWS turn hundreds of millions of tracking points into real-time football intelligence, personalized AI experiences and, ultimately, an entirely new broadcast where the real match comes alive in a virtual…",
-   "thumbnail": "https://i4.ytimg.com/vi/_qzPAyVHr8E/hqdefault.jpg"
-  },
-  {
-   "title": "We Launched a Rocket Game in Seconds | Cloud Report at re:Invent",
-   "url": "https://www.youtube.com/watch?v=muqem-zmGRo",
-   "published": "2026-12-23T15:46:07+00:00",
-   "summary": "Fear not - launching an app no longer needs to feel like rocket science! In this Cloud Report segment from the expo hall at re:Invent 2026, the team demonstrates how the reimagined AWS Amplify is purpose-built for agentic development. Developers can simply describe what they…",
-   "thumbnail": "https://i2.ytimg.com/vi/muqem-zmGRo/hqdefault.jpg"
-  },
-  {
-   "title": "How do I troubleshoot high JVM memory pressure on my OpenSearch Service cluster?",
-   "url": "https://www.youtube.com/watch?v=kAZeU9FD5SQ",
-   "published": "2026-12-22T19:00:37+00:00",
-   "summary": "High JVM memory pressure can slow down your Amazon OpenSearch Service cluster, block writes, or crash nodes. Enrique shows how to check JVM memory pressure in OpenSearch Dashboards and Amazon CloudWatch, clear the field data cache, and optimize your cluster configuration. 0:00…",
-   "thumbnail": "https://i4.ytimg.com/vi/kAZeU9FD5SQ/hqdefault.jpg"
   }
  ]
 }

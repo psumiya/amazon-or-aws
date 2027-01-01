@@ -11,6 +11,13 @@
    "thumbnail": null
   },
   {
+   "title": "Kimi K3.2 Flash now available on Amazon Bedrock",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/",
+   "published": "2026-12-30T20:33:00+00:00",
+   "summary": "Today, Kimi K3.2 Flash from Moonshot AI is available on Amazon Bedrock, expanding our open weight model portfolio with the security and governance that customers rely on. Customers using Amazon Bedrock can now run high-volume, latency-sensitive use cases such as document…",
+   "thumbnail": null
+  },
+  {
    "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
    "published": "2026-12-29T19:50:00+00:00",
@@ -204,13 +211,6 @@
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-post-quantum-tls/",
    "published": "2026-12-22T08:00:00+00:00",
    "summary": "Amazon Simple Email Service (SES) now supports hybrid post-quantum key exchange using ML-KEM for TLS 1.3 connections to SES endpoints. This helps protect your email and API traffic against \"harvest now, decrypt later\" attacks, where encrypted traffic is recorded today and…",
-   "thumbnail": null
-  },
-  {
-   "title": "AWS Organizations now protects primary email with multi-party approval",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
-   "published": "2026-12-22T08:00:00+00:00",
-   "summary": "AWS Organizations now supports Multi-party approval for changes to the primary email address of your organizations’s management account. Until now, only the root user could change this email address, so whoever held the root user credentials could change it alone. With this…",
    "thumbnail": null
   }
  ]
